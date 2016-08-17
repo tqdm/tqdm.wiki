@@ -1,0 +1,1 @@
+![](http://hitt.herokuapp.com/tqdm/tqdm.svg) <sup>(Since 19 May 2016)</sup>
