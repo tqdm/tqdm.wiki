@@ -1,5 +1,3 @@
-# `tqdm` ports in other languages
-
 Here is a non-exhaustive list of `tqdm` ports in various languages, with partial mentions if official and development stage:
 
  - Python - [`tqdm/tqdm > `](https://github.com/tqdm/tqdm) `Official`
