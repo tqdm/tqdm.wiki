@@ -1,7 +1,9 @@
 Welcome to the tqdm wiki!
 
-The wiki is still in its infancy. You may nevertheless find interesting
-additional information by browsing it, like the list of
-[tqdm ports](https://github.com/tqdm/tqdm/wiki/tqdm-ports) in other languages.
+![](https://raw.githubusercontent.com/tqdm/tqdm/master/logo.png)
 
-Feel free to contribute!
+The wiki is still in its infancy. You may nevertheless find interesting
+additional information by browsing the pages on the right.
+
+Feel free to clone and contribute to this wiki, and open issues or
+pull requests on the main repository!
