@@ -1,4 +1,4 @@
-Here is a non-exhaustive list of `tqdm` ports in various languages, with partial mentions if official and development stage:
+Here is a non-exhaustive list of `tqdm` ports in various languages, with a partial mention if official and/or in development stage:
 
  - Python - [`tqdm/tqdm`](https://github.com/tqdm/tqdm)`>` `Official`
  - C++ - [`tqdm/tqdm.cpp`](https://github.com/tqdm/tqdm.cpp)`>` `Official` `Pre-Alpha`
