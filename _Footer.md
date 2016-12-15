@@ -1,1 +1,1 @@
-![](http://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&colorA=FFC107&colorB=2196F3) <sup>(Since 19 May 2016)</sup>
+[![](http://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&colorA=FFC107&colorB=2196F3)](http://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&a=plot) <sup>(Since 19 May 2016)</sup>
