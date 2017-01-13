@@ -1,1 +1,1 @@
-[![](http://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&colorA=FFC107&colorB=2196F3)](http://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&a=plot) <sup>(Since 19 May 2016)</sup>
+[![tqdm-hits](http://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&colorA=FFC107&colorB=2196F3)](http://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&a=plot&r=https://github.com/tqdm/tqdm&l=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif&colorA=FFC107&colorB=2196F3) <sup>(Since 19 May 2016)</sup>
