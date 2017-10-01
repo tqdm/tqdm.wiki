@@ -70,11 +70,10 @@ precompute this by ourselves:
 def process_content_with_progress2(inputpath, blocksize=1024):
     # Preprocess the total files count
     filecounter = 0
-    for dirpath, dirs, files in tqdm(os.walk(inputpath)):
-        for filename in files:
-            filecounter += 1
+    for filepath in walkdir(inputpath):
+        filecounter += 1
 
-    for filepath in tqdm(walkdir(inputpath), total=filecounter):
+    for filepath in tqdm(walkdir(inputpath), total=filecounter, unit="files"):
         with open(filepath, 'rb') as fh:
             buf = 1
             while (buf):
@@ -85,46 +84,45 @@ def process_content_with_progress2(inputpath, blocksize=1024):
 `process_content_with_progress2()` is better than the naive approach because
 now we have predictive information:
 
-`50%|████████████            | 2/4 [00:00<00:00,  4.06it/s]`
+`50%|████████████            | 2/4 [00:00<00:00,  4.06files/s]`
 
-However, the progress is not smooth: it increments in steps, 1 step being
-1 file processed. The problem is that we do not just walk through files tree,
-but we process the files contents. Thus, if we stumble upon one very large file
+However, the progress is not smooth: it increments in steps.
+The problem is that we do not just walk through files tree,
+but we process the file's contents. Thus, if we stumble upon one very large file
 which takes a great deal more time to process than other smaller files,
 the progress bar
 will still consider that file is of equal processing weight.
 
-To fix this, we should use another indicator than the files count: the total
-sum of all files sizes. This would be more pertinent since the data we
+To fix this, we should use another indicator than the file count: the total
+sum of all file sizes. This would be more pertinent since the data we
 process is the files' content, so there is a direct relation between size and
 content.
 
 Below we implement this approach using a manually updated `tqdm` bar, where
-`tqdm` will work on size, while the `for` loop works on files paths:
+`tqdm` will work on size, while the `for` loop works on file paths:
 
 ``` python
 def process_content_with_progress3(inputpath, blocksize=1024):
     # Preprocess the total files sizes
     sizecounter = 0
-    for dirpath, dirs, files in tqdm(os.walk(inputpath)):
-        for filename in files:
-            fullpath = os.path.abspath(os.path.join(dirpath, filename))
-            sizecounter += os.stat(fullpath).st_size
+    for filepath in tqdm(walkdir(inputpath), unit="files"):
+        sizecounter += os.stat(filepath).st_size
 
-    # Load tqdm with size counter instead of files counter
-    with tqdm(total=sizecounter, unit='B', unit_scale=True) as pbar:
-        for dirpath, dirs, files in os.walk(inputpath):
-            for filename in files:
-                fullpath = os.path.abspath(os.path.join(dirpath, filename))
-                with open(fullpath, 'rb') as fh:
-                    buf = 1
-                    while (buf):
-                        buf = fh.read(blocksize)
-                        dosomething(buf)
-                        if buf: pbar.update(len(buf))
+    # Load tqdm with size counter instead of file counter
+    with tqdm(total=sizecounter,
+              unit='B', unit_scale=True, unit_divisor=1024) as pbar:
+        for filepath in walkdir(inputpath):
+            with open(filepath, 'rb') as fh:
+                buf = 1
+                while (buf):
+                    buf = fh.read(blocksize)
+                    dosomething(buf)
+                    if buf:
+                        pbar.set_postfix(file=filepath[-10:], refresh=False)
+                        pbar.update(len(buf))
 ```
 
 And here is the result: a much smoother progress bar with meaningful
 predicted time and statistics:
 
-`47%|████████████             | 152K/321K [00:03<00:03, 46.2KB/s]`
+`47%|███████████            | 152K/321K [00:03<00:03, 46.2KB/s, file=_world.csv]`
