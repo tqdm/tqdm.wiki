@@ -1,0 +1,85 @@
+#!/usr/bin/env python
+"""Get releases for a GitHub repository via its API.
+
+Usage:
+    releases [--help | options] <repo>
+
+Arguments:
+  <repo>  : `user/repository` or `org/repository`
+
+Options:
+  -l TOKEN, --login TOKEN     : `user:TOKEN`|`TOKEN` for private API login.
+      Will look for $GITHUB_API_TOKEN if not specified
+  -u URL, --url URL           : default:
+      https://api.github.com/repos/{REPO}/releases
+  -o OUT, --output OUT        : output file
+      re.sub(r'\W', '_', <repo>).FMT will be (re)written to disk
+  --log LVL      : logging level [default: INFO]
+"""
+from __future__ import print_function
+from argopt import argopt
+import re
+from os import getenv
+import json
+import logging
+try:
+    from urllib.request import Request, urlopen
+except ImportError:
+    from urllib2 import Request, urlopen
+from base64 import b64encode
+__author__ = "Casper da Costa-Luis <tqdm@caspersci.uk.to>"
+__licence__ = "MPLv2.0"
+__license__ = __licence__
+
+
+RE_NW = re.compile(r"\W+")
+
+
+def urlread_auth(url, login=None, decode=True):
+    request = Request(url)
+    if login:
+        request.add_header('Authorization',
+                           b'Basic ' + b64encode(login.encode()))
+    res = urlopen(request).read()
+    return res.decode() if decode else res
+
+
+def format_release(data):
+    data["body"] = data["body"].strip().replace("\r\n", "\n")
+    return "\n## [{tag_name}]({html_url})\n\n{body}".format(**data)
+
+
+def run(args):
+    log = logging.getLogger(__name__)
+    eg_link = args.url or \
+        "https://api.github.com/repos/{REPO}/releases"
+
+    login = args.login or getenv("GITHUB_API_TOKEN")
+    log.debug("url:" + eg_link)
+
+    eg_link = eg_link.format(REPO=args.repo)
+    repo_w = RE_NW.sub('_', args.repo)
+    eg_out = args.output or repo_w + ".md"
+    log.info("output:" + eg_out)
+
+    data = json.loads(urlread_auth(eg_link, login))
+    data = sorted(data, key=lambda i: i["created_at"], reverse=True)
+    log.debug(data)
+    with open(eg_out, "w") as fd:
+        fd.write("# %s Releases\n" % args.repo)
+        for i in data:
+            fd.write(format_release(i) + "\n")
+
+    log.info("total:%d" % len(data))
+
+
+def main():
+    args = argopt(__doc__).parse_args()
+    logging.basicConfig(level=getattr(logging, args.log, logging.INFO))
+    log = logging.getLogger(__name__)
+    log.debug(args)
+    return run(args) or 0
+
+
+if __name__ == "__main__":
+    main()
