@@ -33,6 +33,7 @@ __license__ = __licence__
 
 
 RE_NW = re.compile(r"\W+")
+RE_ISSUES = re.compile("(#)([0-9]+)", flags=re.M)
 
 
 def urlread_auth(url, login=None, decode=True):
@@ -44,8 +45,14 @@ def urlread_auth(url, login=None, decode=True):
     return res.decode() if decode else res
 
 
-def format_release(data):
-    data["body"] = data["body"].strip().replace("\r\n", "\n")
+def filter_release(data):
+    return [i for i in data if i["body"].strip() and not i["draft"]]
+
+
+def format_release(data, repo):
+    data["body"] = RE_ISSUES.sub(
+        r"[\1\2](https://github.com/%s/issues/\2)" % repo,
+        data["body"].strip().replace("\r\n", "\n"))
     return "\n## [{tag_name}]({html_url})\n\n{body}".format(**data)
 
 
@@ -62,13 +69,14 @@ def run(args):
     eg_out = args.output or repo_w + ".md"
     log.info("output:" + eg_out)
 
-    data = json.loads(urlread_auth(eg_link, login))
-    data = sorted(data, key=lambda i: i["created_at"], reverse=True)
+    data = filter_release(json.loads(urlread_auth(eg_link, login)))
+    data = sorted(data, key=lambda i: i["published_at"], reverse=True)
     log.debug(data)
     with open(eg_out, "w") as fd:
-        fd.write("# %s Releases\n" % args.repo)
+        fd.write("# [{repo}](https://github.com/{repo}) Releases\n".format(
+            repo=args.repo))
         for i in data:
-            fd.write(format_release(i) + "\n")
+            fd.write(format_release(i, args.repo) + "\n")
 
     log.info("total:%d" % len(data))
 

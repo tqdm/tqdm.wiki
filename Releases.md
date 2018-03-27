@@ -1,34 +1,34 @@
-# tqdm/tqdm Releases
+# [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
 ## [v4.19.6](https://github.com/tqdm/tqdm/releases/tag/v4.19.6)
 
 - CLI improvements
-    + `--bytes` implies `--unit B --unit_scale --unit_divisor 1024` (#503)
-    + allow hyphens in CLI arguments (#511)
-- synchronisation: fix for `sem_open` on `aarch64` (#513)
+    + `--bytes` implies `--unit B --unit_scale --unit_divisor 1024` ([#503](https://github.com/tqdm/tqdm/issues/503))
+    + allow hyphens in CLI arguments ([#511](https://github.com/tqdm/tqdm/issues/511))
+- synchronisation: fix for `sem_open` on `aarch64` ([#513](https://github.com/tqdm/tqdm/issues/513))
 - framework update
     + CI/tests, year 2018, py37, badges, documentation
 
 ## [v4.19.5](https://github.com/tqdm/tqdm/releases/tag/v4.19.5)
 
-- multiprocess/lock fixes (#457)
-- `set_description` in notebook (#345 -> #475)
-- minor tidy (#476)
+- multiprocess/lock fixes ([#457](https://github.com/tqdm/tqdm/issues/457))
+- `set_description` in notebook ([#345](https://github.com/tqdm/tqdm/issues/345) -> [#475](https://github.com/tqdm/tqdm/issues/475))
+- minor tidy ([#476](https://github.com/tqdm/tqdm/issues/476))
 - documentation updates
 
 ## [v4.19.4](https://github.com/tqdm/tqdm/releases/tag/v4.19.4)
 
-- fix `Lock:NotImplementedError` on certain systems (#466 -> #468)
-- use recursive locks (#469 -> #468)
+- fix `Lock:NotImplementedError` on certain systems ([#466](https://github.com/tqdm/tqdm/issues/466) -> [#468](https://github.com/tqdm/tqdm/issues/468))
+- use recursive locks ([#469](https://github.com/tqdm/tqdm/issues/469) -> [#468](https://github.com/tqdm/tqdm/issues/468))
     - fix deadlocks
-- tidy (#448)
-- `flush()` on `moveto()` (#398 -> #399, #420, #467)
+- tidy ([#448](https://github.com/tqdm/tqdm/issues/448))
+- `flush()` on `moveto()` ([#398](https://github.com/tqdm/tqdm/issues/398) -> [#399](https://github.com/tqdm/tqdm/issues/399), [#420](https://github.com/tqdm/tqdm/issues/420), [#467](https://github.com/tqdm/tqdm/issues/467))
 - update tests and benchmarks
 
 ## [v4.19.2](https://github.com/tqdm/tqdm/releases/tag/v4.19.2)
 
-- `flush()` on `refresh()` (#459 from #317)
-- status printer updates (#331)
+- `flush()` on `refresh()` ([#459](https://github.com/tqdm/tqdm/issues/459) from [#317](https://github.com/tqdm/tqdm/issues/317))
+- status printer updates ([#331](https://github.com/tqdm/tqdm/issues/331))
     + use `sp()` in `refresh()`
     + remove redundant `clear():nomove=False`
 - misc minor documentation updates
@@ -36,86 +36,86 @@
 
 ## [v4.19.1](https://github.com/tqdm/tqdm/releases/tag/v4.19.1)
 
-- `rate_(no)inv(_fmt)` (#72, b228bc3)
-- `__repr__()` tidy (#389)
-- fix `write()` before initialisation `AttributeError: _lock` (#457)
+- `rate_(no)inv(_fmt)` ([#72](https://github.com/tqdm/tqdm/issues/72), b228bc3)
+- `__repr__()` tidy ([#389](https://github.com/tqdm/tqdm/issues/389))
+- fix `write()` before initialisation `AttributeError: _lock` ([#457](https://github.com/tqdm/tqdm/issues/457))
 - `man` pages
 - documentation updates
 
 ## [v4.18.0](https://github.com/tqdm/tqdm/releases/tag/v4.18.0)
 
-- Thread safety! (#285 -> #291 -> #329, #407, #417)
-- Ease redirection of `sys.stdout`/`stderr` (#422)
-- Minor internal stream bugfix (#439)
-- `AttributeError` fixes (#323, #324, #418)
+- Thread safety! ([#285](https://github.com/tqdm/tqdm/issues/285) -> [#291](https://github.com/tqdm/tqdm/issues/291) -> [#329](https://github.com/tqdm/tqdm/issues/329), [#407](https://github.com/tqdm/tqdm/issues/407), [#417](https://github.com/tqdm/tqdm/issues/417))
+- Ease redirection of `sys.stdout`/`stderr` ([#422](https://github.com/tqdm/tqdm/issues/422))
+- Minor internal stream bugfix ([#439](https://github.com/tqdm/tqdm/issues/439))
+- `AttributeError` fixes ([#323](https://github.com/tqdm/tqdm/issues/323), [#324](https://github.com/tqdm/tqdm/issues/324), [#418](https://github.com/tqdm/tqdm/issues/418))
 
 Related to:
 
-- Misc bugs (#334)
-- `concurrent.futures` (#97)
-- Multi-`tqdm` (#143)
-- `flush()` and `refresh()` (#331)
-- Newline on `refresh()` (#361)
-- Nested trees (#384)
-- Manually positioned nested bars clearing (#385)
+- Misc bugs ([#334](https://github.com/tqdm/tqdm/issues/334))
+- `concurrent.futures` ([#97](https://github.com/tqdm/tqdm/issues/97))
+- Multi-`tqdm` ([#143](https://github.com/tqdm/tqdm/issues/143))
+- `flush()` and `refresh()` ([#331](https://github.com/tqdm/tqdm/issues/331))
+- Newline on `refresh()` ([#361](https://github.com/tqdm/tqdm/issues/361))
+- Nested trees ([#384](https://github.com/tqdm/tqdm/issues/384))
+- Manually positioned nested bars clearing ([#385](https://github.com/tqdm/tqdm/issues/385))
 
 ## [v4.17.1](https://github.com/tqdm/tqdm/releases/tag/v4.17.1)
 
-- initialise `n` even when disabled (#438)
-- better unicode detection (#437)
-- `__repr__()` bugfix (#441)
+- initialise `n` even when disabled ([#438](https://github.com/tqdm/tqdm/issues/438))
+- better unicode detection ([#437](https://github.com/tqdm/tqdm/issues/437))
+- `__repr__()` bugfix ([#441](https://github.com/tqdm/tqdm/issues/441))
 
 ## [v4.17.0](https://github.com/tqdm/tqdm/releases/tag/v4.17.0)
 
-- easier redirect of `stdout` (#426 -> #431)
+- easier redirect of `stdout` ([#426](https://github.com/tqdm/tqdm/issues/426) -> [#431](https://github.com/tqdm/tqdm/issues/431))
     - `cls.external_write_mode() @contextmanager`
-- `refresh=True` for `set_description`/`update`(`_str`) (#317 -> #377)
+- `refresh=True` for `set_description`/`update`(`_str`) ([#317](https://github.com/tqdm/tqdm/issues/317) -> [#377](https://github.com/tqdm/tqdm/issues/377))
 
 ## [v4.16.0](https://github.com/tqdm/tqdm/releases/tag/v4.16.0)
 
-- more formatting control (#347 -> #362)
+- more formatting control ([#347](https://github.com/tqdm/tqdm/issues/347) -> [#362](https://github.com/tqdm/tqdm/issues/362))
     - `set_postfix_str()`, `set_description_str()`
     - move `": "` to `bar_format`
-    - complements #266, #270
-- better CLI support (e.g. hyphenated paths) (#421 #423 -> #424)
-- more unit tests (#411)
+    - complements [#266](https://github.com/tqdm/tqdm/issues/266), [#270](https://github.com/tqdm/tqdm/issues/270)
+- better CLI support (e.g. hyphenated paths) ([#421](https://github.com/tqdm/tqdm/issues/421) [#423](https://github.com/tqdm/tqdm/issues/423) -> [#424](https://github.com/tqdm/tqdm/issues/424))
+- more unit tests ([#411](https://github.com/tqdm/tqdm/issues/411))
     - upgrade to pypy2/3-5.8.0
     - add py37-dev
 - doc updates
 
 ## [v4.15.0](https://github.com/tqdm/tqdm/releases/tag/v4.15.0)
 
-- minor fixes (#395)
-- minor documentation updates (#400, #401, #412)
-- better `pandas` support (#351 -> #409)
-- Jupyter notebook fix (#352, #369 -> #373, #405)
-- optimise `setcheckinterval`/`setswitchinterval` (#376)
-- add `unit_scale` (#273, #295 -> #378)
+- minor fixes ([#395](https://github.com/tqdm/tqdm/issues/395))
+- minor documentation updates ([#400](https://github.com/tqdm/tqdm/issues/400), [#401](https://github.com/tqdm/tqdm/issues/401), [#412](https://github.com/tqdm/tqdm/issues/412))
+- better `pandas` support ([#351](https://github.com/tqdm/tqdm/issues/351) -> [#409](https://github.com/tqdm/tqdm/issues/409))
+- Jupyter notebook fix ([#352](https://github.com/tqdm/tqdm/issues/352), [#369](https://github.com/tqdm/tqdm/issues/369) -> [#373](https://github.com/tqdm/tqdm/issues/373), [#405](https://github.com/tqdm/tqdm/issues/405))
+- optimise `setcheckinterval`/`setswitchinterval` ([#376](https://github.com/tqdm/tqdm/issues/376))
+- add `unit_scale` ([#273](https://github.com/tqdm/tqdm/issues/273), [#295](https://github.com/tqdm/tqdm/issues/295) -> [#378](https://github.com/tqdm/tqdm/issues/378))
 
 ## [v4.14.0](https://github.com/tqdm/tqdm/releases/tag/v4.14.0)
 
-- add `unit_divisor` #354 -> #356 
+- add `unit_divisor` [#354](https://github.com/tqdm/tqdm/issues/354) -> [#356](https://github.com/tqdm/tqdm/issues/356) 
 - update examples
 
 ## [v4.13.0](https://github.com/tqdm/tqdm/releases/tag/v4.13.0)
 
-- support unknown systems https://github.com/warner/magic-wormhole/issues/158, #76, #344 -> #390
-- support nested/multi-bars better #384, #285, #329 -> #385
-- ease redirection of output (default: `sys.stderr` -> `None`) https://github.com/xonsh/xonsh/issues/2058, #329, #275 -> #293
+- support unknown systems https://github.com/warner/magic-wormhole/issues/158, [#76](https://github.com/tqdm/tqdm/issues/76), [#344](https://github.com/tqdm/tqdm/issues/344) -> [#390](https://github.com/tqdm/tqdm/issues/390)
+- support nested/multi-bars better [#384](https://github.com/tqdm/tqdm/issues/384), [#285](https://github.com/tqdm/tqdm/issues/285), [#329](https://github.com/tqdm/tqdm/issues/329) -> [#385](https://github.com/tqdm/tqdm/issues/385)
+- ease redirection of output (default: `sys.stderr` -> `None`) https://github.com/xonsh/xonsh/issues/2058, [#329](https://github.com/tqdm/tqdm/issues/329), [#275](https://github.com/tqdm/tqdm/issues/275) -> [#293](https://github.com/tqdm/tqdm/issues/293)
     + add [examples/redirect_print.py](https://github.com/tqdm/tqdm/blob/master/examples/redirect_print.py)
 - minor documentation updates
 
 ## [v4.12.0](https://github.com/tqdm/tqdm/releases/tag/v4.12.0)
 
-- fix monitor race condition #338 -> #339
-- add explicit NetBSD support #344
+- fix monitor race condition [#338](https://github.com/tqdm/tqdm/issues/338) -> [#339](https://github.com/tqdm/tqdm/issues/339)
+- add explicit NetBSD support [#344](https://github.com/tqdm/tqdm/issues/344)
 - documentation tidy
 
 ## [v4.11.2](https://github.com/tqdm/tqdm/releases/tag/v4.11.2)
 
-- thread safety #332
-- address `DeprecationWarning` #319 -> #326
-- version extra #328 -> #330
+- thread safety [#332](https://github.com/tqdm/tqdm/issues/332)
+- address `DeprecationWarning` [#319](https://github.com/tqdm/tqdm/issues/319) -> [#326](https://github.com/tqdm/tqdm/issues/326)
+- version extra [#328](https://github.com/tqdm/tqdm/issues/328) -> [#330](https://github.com/tqdm/tqdm/issues/330)
   - security fix
   - add non-master branch name
 - minor safety
@@ -123,26 +123,26 @@ Related to:
 
 ## [v4.11.1](https://github.com/tqdm/tqdm/releases/tag/v4.11.1)
 
-Officially support Python 3.6, addressing #333
+Officially support Python 3.6, addressing [#333](https://github.com/tqdm/tqdm/issues/333)
 
 ## [v4.11.0](https://github.com/tqdm/tqdm/releases/tag/v4.11.0)
 
-- `postfix` argument added #266->#270 
+- `postfix` argument added [#266](https://github.com/tqdm/tqdm/issues/266)->[#270](https://github.com/tqdm/tqdm/issues/270) 
 - fix tests for
-  - `numpy` #272->#302
-  - `PyPy3` #318->#325
+  - `numpy` [#272](https://github.com/tqdm/tqdm/issues/272)->[#302](https://github.com/tqdm/tqdm/issues/302)
+  - `PyPy3` [#318](https://github.com/tqdm/tqdm/issues/318)->[#325](https://github.com/tqdm/tqdm/issues/325)
 - `7z` extraction example script
-- new logo #315 
+- new logo [#315](https://github.com/tqdm/tqdm/issues/315) 
 - hit counter with logo colours and stats
 - documentation updates
 - safer `setup.py` `Makefile` emulation
-- better github contributions integrations and Code of Conduct #310
+- better github contributions integrations and Code of Conduct [#310](https://github.com/tqdm/tqdm/issues/310)
 
 ## [v4.10.0](https://github.com/tqdm/tqdm/releases/tag/v4.10.0)
 
-- fix maxinterval to adjust miniters to mininterval #249
-- minor bugfixes (eg #288)
-- misc optimisations, unit tests, and benchmarks (eg #298)
+- fix maxinterval to adjust miniters to mininterval [#249](https://github.com/tqdm/tqdm/issues/249)
+- minor bugfixes (eg [#288](https://github.com/tqdm/tqdm/issues/288))
+- misc optimisations, unit tests, and benchmarks (eg [#298](https://github.com/tqdm/tqdm/issues/298))
 - documentation updates
 
 ## [v4.9.0](https://github.com/tqdm/tqdm/releases/tag/v4.9.0)
@@ -152,22 +152,22 @@ Officially support Python 3.6, addressing #333
   - kill on KeyboardInterrupt + instant refresh
   - low performance overhead, option to disable
 - new CLI argument: `--bytes` to count chars
-- disable automatically on non-TTY (#281)
-- fixed `refresh()` and `clear()` if disabled (#286)
+- disable automatically on non-TTY ([#281](https://github.com/tqdm/tqdm/issues/281))
+- fixed `refresh()` and `clear()` if disabled ([#286](https://github.com/tqdm/tqdm/issues/286))
 - misc fixes
 - documentation
 - unit tests
 - optimisations, style fixes
 - codacy badge
 - safety and warning suppression
-- ignore coverall failures (#283)
-- fix broken link in README (#262)
-- Fix `time()` in `refresh()` + avoid `write()` races (#264)
-- Fix `__repr__()` #269
-- Fix `update(0)` causing `ZeroDivisionError` (on first call) #268
-- Faster simple bar for perf test (#257)
-- cleaner `tqdm_notebook` exit when not run in a notebook (#267)
-- Disable coveralls because of duplicate comments on github (#263)
+- ignore coverall failures ([#283](https://github.com/tqdm/tqdm/issues/283))
+- fix broken link in README ([#262](https://github.com/tqdm/tqdm/issues/262))
+- Fix `time()` in `refresh()` + avoid `write()` races ([#264](https://github.com/tqdm/tqdm/issues/264))
+- Fix `__repr__()` [#269](https://github.com/tqdm/tqdm/issues/269)
+- Fix `update(0)` causing `ZeroDivisionError` (on first call) [#268](https://github.com/tqdm/tqdm/issues/268)
+- Faster simple bar for perf test ([#257](https://github.com/tqdm/tqdm/issues/257))
+- cleaner `tqdm_notebook` exit when not run in a notebook ([#267](https://github.com/tqdm/tqdm/issues/267))
+- Disable coveralls because of duplicate comments on github ([#263](https://github.com/tqdm/tqdm/issues/263))
 - Migrate codecov config -> codecov.yml
 
 ## [v4.8.4](https://github.com/tqdm/tqdm/releases/tag/v4.8.4)
