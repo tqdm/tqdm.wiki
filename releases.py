@@ -14,6 +14,7 @@ Options:
       https://api.github.com/repos/{REPO}/releases
   -o OUT, --output OUT        : output file
       re.sub(r'\W', '_', <repo>).FMT will be (re)written to disk
+  -d, --downloads             : Also add download links
   --log LVL      : logging level [default: INFO]
 """
 from __future__ import print_function
@@ -50,10 +51,18 @@ def filter_release(data):
     return [i for i in data if i["body"].strip() and not i["draft"]]
 
 
-def format_release(data, repo):
+def format_release(data, repo, assets=False):
     data["body"] = RE_ISSUES.sub(
         r"[\1\2](https://github.com/%s/issues/\2)" % repo,
         data["body"].strip().replace("\r\n", "\n"))
+
+    if assets:
+        assets = "\n".join([
+            "- [{name}]({browser_download_url})".format(**i)
+            for i in data["assets"]])
+        if assets:
+            data["body"] += "\n\n### Downloads\n\n" + assets
+
     return "\n## [{tag_name}]({html_url})\n\n{body}".format(**data)
 
 
@@ -90,7 +99,7 @@ def run(args):
         fd.write("# [{repo}](https://github.com/{repo}) Releases\n".format(
             repo=args.repo))
         for i in data:
-            fd.write(format_release(i, args.repo) + "\n")
+            fd.write(format_release(i, args.repo, args.downloads) + "\n")
 
     log.info("total:%d" % len(data))
 
