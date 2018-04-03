@@ -27,6 +27,7 @@ try:
 except ImportError:
     from urllib2 import Request, urlopen
 from base64 import b64encode
+from tqdm import tqdm
 __author__ = "Casper da Costa-Luis <tqdm@caspersci.uk.to>"
 __licence__ = "MPLv2.0"
 __license__ = __licence__
@@ -59,7 +60,7 @@ def format_release(data, repo):
 def run(args):
     log = logging.getLogger(__name__)
     eg_link = args.url or \
-        "https://api.github.com/repos/{REPO}/releases"
+        "https://api.github.com/repos/{REPO}/releases?page="
 
     login = args.login or getenv("GITHUB_API_TOKEN")
     log.debug("url:" + eg_link)
@@ -69,7 +70,20 @@ def run(args):
     eg_out = args.output or repo_w + ".md"
     log.info("output:" + eg_out)
 
-    data = filter_release(json.loads(urlread_auth(eg_link, login)))
+    data = []
+    page = 1
+    with tqdm(desc="Querying GitHub API", unit=" pages") as t:
+        with tqdm(unit=" releases") as r:
+            while True:
+                new = json.loads(urlread_auth(eg_link + str(page), login))
+                if not new:
+                    break
+                data.extend(filter_release(new))
+                r.update(len(new))
+                page += 1
+                t.update()
+    tqdm.write("")
+
     data = sorted(data, key=lambda i: i["published_at"], reverse=True)
     log.debug(data)
     with open(eg_out, "w") as fd:

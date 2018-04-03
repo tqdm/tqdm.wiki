@@ -1,5 +1,22 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.20.0](https://github.com/tqdm/tqdm/releases/tag/v4.20.0)
+
+- `pandas` wrapper: remove `*args` and add better `total` handling ([#244](https://github.com/tqdm/tqdm/issues/244), [#299](https://github.com/tqdm/tqdm/issues/299), [#322](https://github.com/tqdm/tqdm/issues/322), [#366](https://github.com/tqdm/tqdm/issues/366) -> [#524](https://github.com/tqdm/tqdm/issues/524))
+- document windows unicode know issues ([#454](https://github.com/tqdm/tqdm/issues/454))
+- suppress `RuntimeError: Set changed size during iteration` -> `TqdmSynchronisationWarning` ([#481](https://github.com/tqdm/tqdm/issues/481))
+
+## [v4.19.9](https://github.com/tqdm/tqdm/releases/tag/v4.19.9)
+
+- fix monitor thread termination and update tests ([#527](https://github.com/tqdm/tqdm/issues/527))
+
+## [v4.19.8](https://github.com/tqdm/tqdm/releases/tag/v4.19.8)
+
+- fix monitoring thread issues
+  + avoid uninitialised instance manipulation ([#493](https://github.com/tqdm/tqdm/issues/493))
+  + fix thread starting `RuntimeError` ([#522](https://github.com/tqdm/tqdm/issues/522) -> [#523](https://github.com/tqdm/tqdm/issues/523))
+- these release notes ([#529](https://github.com/tqdm/tqdm/issues/529))
+
 ## [v4.19.6](https://github.com/tqdm/tqdm/releases/tag/v4.19.6)
 
 - CLI improvements
@@ -262,3 +279,73 @@ Officially support Python 3.6, addressing [#333](https://github.com/tqdm/tqdm/is
 - better VTE support
 - dev versioning
 - tests
+
+## [v4.2.0](https://github.com/tqdm/tqdm/releases/tag/v4.2.0)
+
+- MPL licence!
+- slightly updated logo
+- update examples
+- `update(0)` allowed
+- better VTE support
+  - ascii fallback when unicode not available
+
+## [v4.0.0](https://github.com/tqdm/tqdm/releases/tag/v4.0.0)
+
+- automate `nested`
+  - deprecate `nested`
+  - add manual override control with `position`
+- documentation and example updates, coverage and tests
+- make `leave==True` by default (was `False`)
+
+## [v3.8.0](https://github.com/tqdm/tqdm/releases/tag/v3.8.0)
+
+- update(n<1) raises error
+- sanitise and update examples and README
+- fix setup.py encoding error
+- remove py32 from Travis
+- changelog more accessible from README
+
+## [v3.7.1](https://github.com/tqdm/tqdm/releases/tag/v3.7.1)
+
+- Added more OS support (FreeBSD, Solaris/SunOS)
+- Added Python3.5 support and tests
+- Added IronPython2.7 support
+- Fix Makefile management for Python3
+- Added relative timing for tests
+- More stable smoothed ETA
+- Refactoring _everything_ into one big `tqdm` class for even more subclassing fun
+
+## [v3.6.0](https://github.com/tqdm/tqdm/releases/tag/v3.6.0)
+
+Added support for "restarting" a progressbar after a long pause without making the iteration rate go haywire. Simply call the `unpause()` method on the `tqdm` instance that is about to be restarted. Can also start `tqdm` skipping a number of steps specified by `initial` (without bias-ing ETA).
+
+## [v3.5.0](https://github.com/tqdm/tqdm/releases/tag/v3.5.0)
+
+- Fully customisable output format using the `bar_format` keyword argument.
+  - Valid strings: bar, n, n_fmt, total, total_fmt, percentage, rate, rate_fmt, elapsed, remaining, l_bar, r_bar, desc
+  - Example: `bar_format='{desc}{bar}{rate:03.3d}'`
+  - Default: '{l_bar}{bar}{r_bar}', where l_bar is '{desc}{percentage:3.0f}%|' and r_bar is '| {n_fmt}/{total_fmt} [{elapsed_str}<{remaining_str}, {rate_fmt}]'.
+- Solaris, FreeBSD support mentioned
+- Link redirects circumvented
+
+## [v3.3.0](https://github.com/tqdm/tqdm/releases/tag/v3.3.0)
+
+- Support added for pandas `apply` => `progress_apply`
+- 80-char width when running interactive `help()`
+- update examples using `with` syntax
+
+## [v3.1.4](https://github.com/tqdm/tqdm/releases/tag/v3.1.4)
+
+Added `smoothing` and `maxinterval` features for smooth progress bar and rate for unconstant, variable changes in update times, and abstracted gui to its own class and file.
+
+Also added a performance test to prevent performance regressions.
+
+## [v2.2.4](https://github.com/tqdm/tqdm/releases/tag/v2.2.4)
+
+Added the dynamic management of the bar on window resize, plus a better internal testing/build workflow using `python setup.py make [alias]`.
+
+## [v2.0.0](https://github.com/tqdm/tqdm/releases/tag/v2.0.0)
+
+First public release of the next generation of tqdm, with lots of new features, more speed, more unit testing, more coverage (100% yeah!), more beer and coffee.
+
+This release can also be downloaded on [PyPi here](https://pypi.python.org/pypi/tqdm/2.0.0).
