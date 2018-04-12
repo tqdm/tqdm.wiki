@@ -1,5 +1,14 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.22.0](https://github.com/tqdm/tqdm/releases/tag/v4.22.0)
+
+- allow direct non-string assignment to `postfix` member (lists, dicts, etc) ([#382] -> [#534])
+- documentation updates
+- unit tests
+
+[#382]: https://github.com/tqdm/tqdm/issues/382
+[#534]: https://github.com/tqdm/tqdm/issues/534
+
 ## [v4.21.0](https://github.com/tqdm/tqdm/releases/tag/v4.21.0)
 
 - fix [#532] `write()` with manual `position`
