@@ -1,5 +1,22 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.23.0](https://github.com/tqdm/tqdm/releases/tag/v4.23.0)
+
+- Fix `disable=True` where`iterable` has no `len()` and is not `None`  ([#539])
+- Add `ncols` to specify `tqdm_notebook` bar width ([#276] -> [#292])
+- allow custom `pandas` `total` ([#364] -> [#535])
+- Add `progress_apply` for `pandas.(Series|DataFrame).(rolling|expanding)` ([#530] -> [#537])
+- unit tests, pep8 tidy
+- `postfix` non-`dict` documentation note
+
+[#539]: https://github.com/tqdm/tqdm/issues/539
+[#276]: https://github.com/tqdm/tqdm/issues/276
+[#292]: https://github.com/tqdm/tqdm/issues/292
+[#364]: https://github.com/tqdm/tqdm/issues/364
+[#535]: https://github.com/tqdm/tqdm/issues/535
+[#530]: https://github.com/tqdm/tqdm/issues/530
+[#537]: https://github.com/tqdm/tqdm/issues/537
+
 ## [v4.22.0](https://github.com/tqdm/tqdm/releases/tag/v4.22.0)
 
 - allow direct non-string assignment to `postfix` member (lists, dicts, etc) ([#382] -> [#534])
