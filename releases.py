@@ -111,8 +111,9 @@ def run(args):
 
 def main():
     args = argopt(__doc__).parse_args()
-    logging.basicConfig(level=getattr(logging, args.log, logging.INFO),
-            format="%(levelname)s:%(module)s:%(lineno)d:%(message)s")
+    logging.basicConfig(
+        level=getattr(logging, args.log, logging.INFO),
+        format="%(levelname)s:%(module)s:%(lineno)d:%(message)s")
     log = logging.getLogger(__name__)
     log.debug(args)
     return run(args) or 0

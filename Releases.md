@@ -1,5 +1,19 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.23.1](https://github.com/tqdm/tqdm/releases/tag/v4.23.1)
+
+- fix `AttributeError`s ([#546])
+    + `pos`  on initialisation ([#323], [#510] -> [#544])
+    + `fp` on `write()` ([#383])
+- fix py34 CI
+- update documentation
+
+[#546]: https://github.com/tqdm/tqdm/issues/546
+[#323]: https://github.com/tqdm/tqdm/issues/323
+[#510]: https://github.com/tqdm/tqdm/issues/510
+[#544]: https://github.com/tqdm/tqdm/issues/544
+[#383]: https://github.com/tqdm/tqdm/issues/383
+
 ## [v4.23.0](https://github.com/tqdm/tqdm/releases/tag/v4.23.0)
 
 - Fix `disable=True` where`iterable` has no `len()` and is not `None`  ([#539])
