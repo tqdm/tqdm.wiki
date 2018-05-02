@@ -1,5 +1,15 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.23.2](https://github.com/tqdm/tqdm/releases/tag/v4.23.2)
+
+- minor import syntax fix [#496]
+- re-fix nested overlaps [#477]
+- update documentation and examples
+- code tidy and abstraction
+
+[#496]: https://github.com/tqdm/tqdm/issues/496
+[#477]: https://github.com/tqdm/tqdm/issues/477
+
 ## [v4.23.1](https://github.com/tqdm/tqdm/releases/tag/v4.23.1)
 
 - fix `AttributeError`s ([#546])
