@@ -1,5 +1,11 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.23.3](https://github.com/tqdm/tqdm/releases/tag/v4.23.3)
+
+- suppress 10 second warning (refix [#323])
+
+[#323]: https://github.com/tqdm/tqdm/issues/323
+
 ## [v4.23.2](https://github.com/tqdm/tqdm/releases/tag/v4.23.2)
 
 - minor import syntax fix [#496]
