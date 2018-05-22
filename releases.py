@@ -36,6 +36,8 @@ __license__ = __licence__
 
 RE_NW = re.compile(r"\W+")
 RE_ISSUES = re.compile(r"(?<!\[)(#)([\d]+)(?![\]\d])", flags=re.M)
+RE_ISSUES_EXT = re.compile(
+    r"(?<!\[)([\w-]+\/[\w-]+)(#)([\d]+)(?![\]\d])", flags=re.M)
 
 
 def urlread_auth(url, login=None, decode=True):
@@ -54,11 +56,16 @@ def filter_release(data):
 def format_release(data, repo, assets=False):
     data["body"] = data["body"].strip().replace("\r\n", "\n")
     issues = RE_ISSUES.findall(data["body"])
+    issues += RE_ISSUES_EXT.findall(data["body"])
     if issues:
+        data["body"] = RE_ISSUES_EXT.sub(r"[\1\2\3]", data["body"])
         data["body"] = RE_ISSUES.sub(r"[\1\2]", data["body"])
         data["body"] += "\n\n" + '\n'.join(
             ("[{i[0]}{i[1]}]: " +
              "https://github.com/{repo}/issues/{i[1]}").format(repo=repo, i=i)
+            if len(i) == 2 else
+            ("[{i[0]}{i[1]}{i[2]}]: " +
+             "https://github.com/{i[0]}/issues/{i[2]}").format(i=i)
             for i in issues)
 
     if assets:
