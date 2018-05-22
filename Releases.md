@@ -1,5 +1,19 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.23.4](https://github.com/tqdm/tqdm/releases/tag/v4.23.4)
+
+- Support pandas 0.23.0 `core.groupby` module layout ([#555] -> [#554])
+- Add python_requires to help pip ([#557])
+- minor maintenance updates
+  + CI updates: drop travis py33 due to `tox` ([tox-dev/tox#648])
+  + minor code tidy
+
+[#555]: https://github.com/tqdm/tqdm/issues/555
+[#554]: https://github.com/tqdm/tqdm/issues/554
+[#557]: https://github.com/tqdm/tqdm/issues/557
+[#648]: https://github.com/tqdm/tqdm/issues/648
+[tox-dev/tox#648]: https://github.com/tox-dev/tox/issues/648
+
 ## [v4.23.3](https://github.com/tqdm/tqdm/releases/tag/v4.23.3)
 
 - suppress 10 second warning (refix [#323])
