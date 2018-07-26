@@ -1,5 +1,24 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.24.0](https://github.com/tqdm/tqdm/releases/tag/v4.24.0)
+
+- `autonotebook` submodule for automatic selection of notebook/CLI bar ([#443], [#508])
+    + update/add `pandas()` example documentation ([#474])
+- `NameError:IntProgress` changed to a more helpful `ImportError` ([#187], [#451], [#558])
+- support `bool()` cast when `disable=True` ([#574])
+- fix `format_sizeof` hundreds rounding ([#579] -> [#581])
+- ensure URLs in documentation are secure (`https`)
+
+[#443]: https://github.com/tqdm/tqdm/issues/443
+[#508]: https://github.com/tqdm/tqdm/issues/508
+[#474]: https://github.com/tqdm/tqdm/issues/474
+[#187]: https://github.com/tqdm/tqdm/issues/187
+[#451]: https://github.com/tqdm/tqdm/issues/451
+[#558]: https://github.com/tqdm/tqdm/issues/558
+[#574]: https://github.com/tqdm/tqdm/issues/574
+[#579]: https://github.com/tqdm/tqdm/issues/579
+[#581]: https://github.com/tqdm/tqdm/issues/581
+
 ## [v4.23.4](https://github.com/tqdm/tqdm/releases/tag/v4.23.4)
 
 - Support pandas 0.23.0 `core.groupby` module layout ([#555] -> [#554])
