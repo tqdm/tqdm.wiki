@@ -1,5 +1,22 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.25.0](https://github.com/tqdm/tqdm/releases/tag/v4.25.0)
+
+- stop monitor on shutdown ([#571], [#572])
+- fix `find_packages()` for submodules ([#593])
+    + properly add `autonotebook` ([#586], 1cf3393)
+- ignore ANSI escape codes in the bar length calculation ([#450], [#591] -> [#592])
+- update documentation ([#243])
+
+[#571]: https://github.com/tqdm/tqdm/issues/571
+[#572]: https://github.com/tqdm/tqdm/issues/572
+[#593]: https://github.com/tqdm/tqdm/issues/593
+[#586]: https://github.com/tqdm/tqdm/issues/586
+[#450]: https://github.com/tqdm/tqdm/issues/450
+[#591]: https://github.com/tqdm/tqdm/issues/591
+[#592]: https://github.com/tqdm/tqdm/issues/592
+[#243]: https://github.com/tqdm/tqdm/issues/243
+
 ## [v4.24.0](https://github.com/tqdm/tqdm/releases/tag/v4.24.0)
 
 - `autonotebook` submodule for automatic selection of notebook/CLI bar ([#443], [#508])
