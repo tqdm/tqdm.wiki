@@ -1,5 +1,22 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.26.0](https://github.com/tqdm/tqdm/releases/tag/v4.26.0)
+
+- fix `smoothing` ([#566] -> [#601])
+- `pandas` updates
+    + address the `FutureWarning` in `pandas`, drop `pandas` test in py34, add in py37 ([#603])
+    + support `pandas` `axis='index' or 'columns'` ([#570])
+- minor documentation updates ([#597], [#600], [#606])
+    + developer notes
+
+[#566]: https://github.com/tqdm/tqdm/issues/566
+[#601]: https://github.com/tqdm/tqdm/issues/601
+[#603]: https://github.com/tqdm/tqdm/issues/603
+[#570]: https://github.com/tqdm/tqdm/issues/570
+[#597]: https://github.com/tqdm/tqdm/issues/597
+[#600]: https://github.com/tqdm/tqdm/issues/600
+[#606]: https://github.com/tqdm/tqdm/issues/606
+
 ## [v4.25.0](https://github.com/tqdm/tqdm/releases/tag/v4.25.0)
 
 - stop monitor on shutdown ([#571], [#572])
