@@ -1,5 +1,30 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.27.0](https://github.com/tqdm/tqdm/releases/tag/v4.27.0)
+
+- fix `str.isnumeric` [#605]
+- fix `WeakSet` `KeyError` [#548], [#553], [#596] -> [#607]
+- stop `tqdm_notebook` description truncation [#582] -> [#599]
+- include `unit_scale` for `rate` [#608]
+- add `auto` -> nowarning `autonotebook`
+- add better postfix numeric formatting [#621]
+- minor refactoring [#609] -> [#616]
+- update documentation
+- add unit tests
+- fix py26 CI
+
+[#605]: https://github.com/tqdm/tqdm/issues/605
+[#548]: https://github.com/tqdm/tqdm/issues/548
+[#553]: https://github.com/tqdm/tqdm/issues/553
+[#596]: https://github.com/tqdm/tqdm/issues/596
+[#607]: https://github.com/tqdm/tqdm/issues/607
+[#582]: https://github.com/tqdm/tqdm/issues/582
+[#599]: https://github.com/tqdm/tqdm/issues/599
+[#608]: https://github.com/tqdm/tqdm/issues/608
+[#621]: https://github.com/tqdm/tqdm/issues/621
+[#609]: https://github.com/tqdm/tqdm/issues/609
+[#616]: https://github.com/tqdm/tqdm/issues/616
+
 ## [v4.26.0](https://github.com/tqdm/tqdm/releases/tag/v4.26.0)
 
 - fix `smoothing` ([#566] -> [#601])
