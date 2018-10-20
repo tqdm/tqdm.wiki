@@ -1,5 +1,15 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.28.0](https://github.com/tqdm/tqdm/releases/tag/v4.28.0)
+
+- remove installation of man pages by default ([#460], [#628])
+- CLI:add `--manpath` option ([#629])
+- documentation additions and fixes
+
+[#460]: https://github.com/tqdm/tqdm/issues/460
+[#628]: https://github.com/tqdm/tqdm/issues/628
+[#629]: https://github.com/tqdm/tqdm/issues/629
+
 ## [v4.27.0](https://github.com/tqdm/tqdm/releases/tag/v4.27.0)
 
 - fix `str.isnumeric` [#605]
