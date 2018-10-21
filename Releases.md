@@ -1,5 +1,14 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.28.1](https://github.com/tqdm/tqdm/releases/tag/v4.28.1)
+
+- fix `--manpath` file not found
+- expose `main():argv`
+- add unit tests
+- release framework tidy
+  + update .`gitattributes`
+  + remove deprecated `make`/`dist` options
+
 ## [v4.28.0](https://github.com/tqdm/tqdm/releases/tag/v4.28.0)
 
 - remove installation of man pages by default ([#460], [#628])
