@@ -1,6 +1,6 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
-## [v4.28.1](https://github.com/tqdm/tqdm/releases/tag/v4.28.1)
+## [v4.28.1](https://github.com/tqdm/tqdm/releases/tag/v4.28.1) <small><small>(2018-10-21)</small></small>
 
 - fix `--manpath` file not found
 - expose `main():argv`
@@ -9,7 +9,7 @@
   + update .`gitattributes`
   + remove deprecated `make`/`dist` options
 
-## [v4.28.0](https://github.com/tqdm/tqdm/releases/tag/v4.28.0)
+## [v4.28.0](https://github.com/tqdm/tqdm/releases/tag/v4.28.0) <small><small>(2018-10-20)</small></small>
 
 - remove installation of man pages by default ([#460], [#628])
 - CLI:add `--manpath` option ([#629])
@@ -19,7 +19,7 @@
 [#628]: https://github.com/tqdm/tqdm/issues/628
 [#629]: https://github.com/tqdm/tqdm/issues/629
 
-## [v4.27.0](https://github.com/tqdm/tqdm/releases/tag/v4.27.0)
+## [v4.27.0](https://github.com/tqdm/tqdm/releases/tag/v4.27.0) <small><small>(2018-10-15)</small></small>
 
 - fix `str.isnumeric` [#605]
 - fix `WeakSet` `KeyError` [#548], [#553], [#596] -> [#607]
@@ -44,7 +44,7 @@
 [#609]: https://github.com/tqdm/tqdm/issues/609
 [#616]: https://github.com/tqdm/tqdm/issues/616
 
-## [v4.26.0](https://github.com/tqdm/tqdm/releases/tag/v4.26.0)
+## [v4.26.0](https://github.com/tqdm/tqdm/releases/tag/v4.26.0) <small><small>(2018-09-11)</small></small>
 
 - fix `smoothing` ([#566] -> [#601])
 - `pandas` updates
@@ -61,7 +61,7 @@
 [#600]: https://github.com/tqdm/tqdm/issues/600
 [#606]: https://github.com/tqdm/tqdm/issues/606
 
-## [v4.25.0](https://github.com/tqdm/tqdm/releases/tag/v4.25.0)
+## [v4.25.0](https://github.com/tqdm/tqdm/releases/tag/v4.25.0) <small><small>(2018-08-20)</small></small>
 
 - stop monitor on shutdown ([#571], [#572])
 - fix `find_packages()` for submodules ([#593])
@@ -78,7 +78,7 @@
 [#592]: https://github.com/tqdm/tqdm/issues/592
 [#243]: https://github.com/tqdm/tqdm/issues/243
 
-## [v4.24.0](https://github.com/tqdm/tqdm/releases/tag/v4.24.0)
+## [v4.24.0](https://github.com/tqdm/tqdm/releases/tag/v4.24.0) <small><small>(2018-07-26)</small></small>
 
 - `autonotebook` submodule for automatic selection of notebook/CLI bar ([#443], [#508])
     + update/add `pandas()` example documentation ([#474])
@@ -97,7 +97,7 @@
 [#579]: https://github.com/tqdm/tqdm/issues/579
 [#581]: https://github.com/tqdm/tqdm/issues/581
 
-## [v4.23.4](https://github.com/tqdm/tqdm/releases/tag/v4.23.4)
+## [v4.23.4](https://github.com/tqdm/tqdm/releases/tag/v4.23.4) <small><small>(2018-05-22)</small></small>
 
 - Support pandas 0.23.0 `core.groupby` module layout ([#555] -> [#554])
 - Add python_requires to help pip ([#557])
@@ -111,13 +111,13 @@
 [#648]: https://github.com/tqdm/tqdm/issues/648
 [tox-dev/tox#648]: https://github.com/tox-dev/tox/issues/648
 
-## [v4.23.3](https://github.com/tqdm/tqdm/releases/tag/v4.23.3)
+## [v4.23.3](https://github.com/tqdm/tqdm/releases/tag/v4.23.3) <small><small>(2018-05-22)</small></small>
 
 - suppress 10 second warning (refix [#323])
 
 [#323]: https://github.com/tqdm/tqdm/issues/323
 
-## [v4.23.2](https://github.com/tqdm/tqdm/releases/tag/v4.23.2)
+## [v4.23.2](https://github.com/tqdm/tqdm/releases/tag/v4.23.2) <small><small>(2018-05-02)</small></small>
 
 - minor import syntax fix [#496]
 - re-fix nested overlaps [#477]
@@ -127,7 +127,7 @@
 [#496]: https://github.com/tqdm/tqdm/issues/496
 [#477]: https://github.com/tqdm/tqdm/issues/477
 
-## [v4.23.1](https://github.com/tqdm/tqdm/releases/tag/v4.23.1)
+## [v4.23.1](https://github.com/tqdm/tqdm/releases/tag/v4.23.1) <small><small>(2018-04-25)</small></small>
 
 - fix `AttributeError`s ([#546])
     + `pos`  on initialisation ([#323], [#510] -> [#544])
@@ -141,7 +141,7 @@
 [#544]: https://github.com/tqdm/tqdm/issues/544
 [#383]: https://github.com/tqdm/tqdm/issues/383
 
-## [v4.23.0](https://github.com/tqdm/tqdm/releases/tag/v4.23.0)
+## [v4.23.0](https://github.com/tqdm/tqdm/releases/tag/v4.23.0) <small><small>(2018-04-15)</small></small>
 
 - Fix `disable=True` where`iterable` has no `len()` and is not `None`  ([#539])
 - Add `ncols` to specify `tqdm_notebook` bar width ([#276] -> [#292])
@@ -158,7 +158,7 @@
 [#530]: https://github.com/tqdm/tqdm/issues/530
 [#537]: https://github.com/tqdm/tqdm/issues/537
 
-## [v4.22.0](https://github.com/tqdm/tqdm/releases/tag/v4.22.0)
+## [v4.22.0](https://github.com/tqdm/tqdm/releases/tag/v4.22.0) <small><small>(2018-04-11)</small></small>
 
 - allow direct non-string assignment to `postfix` member (lists, dicts, etc) ([#382] -> [#534])
 - documentation updates
@@ -167,7 +167,7 @@
 [#382]: https://github.com/tqdm/tqdm/issues/382
 [#534]: https://github.com/tqdm/tqdm/issues/534
 
-## [v4.21.0](https://github.com/tqdm/tqdm/releases/tag/v4.21.0)
+## [v4.21.0](https://github.com/tqdm/tqdm/releases/tag/v4.21.0) <small><small>(2018-04-08)</small></small>
 
 - fix [#532] `write()` with manual `position`
   + more robust free position finding
@@ -182,7 +182,7 @@
 
 [#532]: https://github.com/tqdm/tqdm/issues/532
 
-## [v4.20.0](https://github.com/tqdm/tqdm/releases/tag/v4.20.0)
+## [v4.20.0](https://github.com/tqdm/tqdm/releases/tag/v4.20.0) <small><small>(2018-04-03)</small></small>
 
 - `pandas` wrapper: remove `*args` and add better `total` handling ([#244], [#299], [#322], [#366] -> [#524])
 - document windows unicode know issues ([#454])
@@ -196,13 +196,13 @@
 [#454]: https://github.com/tqdm/tqdm/issues/454
 [#481]: https://github.com/tqdm/tqdm/issues/481
 
-## [v4.19.9](https://github.com/tqdm/tqdm/releases/tag/v4.19.9)
+## [v4.19.9](https://github.com/tqdm/tqdm/releases/tag/v4.19.9) <small><small>(2018-03-27)</small></small>
 
 - fix monitor thread termination and update tests ([#527])
 
 [#527]: https://github.com/tqdm/tqdm/issues/527
 
-## [v4.19.8](https://github.com/tqdm/tqdm/releases/tag/v4.19.8)
+## [v4.19.8](https://github.com/tqdm/tqdm/releases/tag/v4.19.8) <small><small>(2018-03-27)</small></small>
 
 - fix monitoring thread issues
   + avoid uninitialised instance manipulation ([#493])
@@ -214,7 +214,7 @@
 [#523]: https://github.com/tqdm/tqdm/issues/523
 [#529]: https://github.com/tqdm/tqdm/issues/529
 
-## [v4.19.6](https://github.com/tqdm/tqdm/releases/tag/v4.19.6)
+## [v4.19.6](https://github.com/tqdm/tqdm/releases/tag/v4.19.6) <small><small>(2018-02-27)</small></small>
 
 - CLI improvements
     + `--bytes` implies `--unit B --unit_scale --unit_divisor 1024` ([#503])
@@ -227,7 +227,7 @@
 [#511]: https://github.com/tqdm/tqdm/issues/511
 [#513]: https://github.com/tqdm/tqdm/issues/513
 
-## [v4.19.5](https://github.com/tqdm/tqdm/releases/tag/v4.19.5)
+## [v4.19.5](https://github.com/tqdm/tqdm/releases/tag/v4.19.5) <small><small>(2017-12-10)</small></small>
 
 - multiprocess/lock fixes ([#457])
 - `set_description` in notebook ([#345] -> [#475])
@@ -239,7 +239,7 @@
 [#475]: https://github.com/tqdm/tqdm/issues/475
 [#476]: https://github.com/tqdm/tqdm/issues/476
 
-## [v4.19.4](https://github.com/tqdm/tqdm/releases/tag/v4.19.4)
+## [v4.19.4](https://github.com/tqdm/tqdm/releases/tag/v4.19.4) <small><small>(2017-10-15)</small></small>
 
 - fix `Lock:NotImplementedError` on certain systems ([#466] -> [#468])
 - use recursive locks ([#469] -> [#468])
@@ -258,7 +258,7 @@
 [#420]: https://github.com/tqdm/tqdm/issues/420
 [#467]: https://github.com/tqdm/tqdm/issues/467
 
-## [v4.19.2](https://github.com/tqdm/tqdm/releases/tag/v4.19.2)
+## [v4.19.2](https://github.com/tqdm/tqdm/releases/tag/v4.19.2) <small><small>(2017-10-08)</small></small>
 
 - `flush()` on `refresh()` ([#459] from [#317])
 - status printer updates ([#331])
@@ -271,7 +271,7 @@
 [#317]: https://github.com/tqdm/tqdm/issues/317
 [#331]: https://github.com/tqdm/tqdm/issues/331
 
-## [v4.19.1](https://github.com/tqdm/tqdm/releases/tag/v4.19.1)
+## [v4.19.1](https://github.com/tqdm/tqdm/releases/tag/v4.19.1) <small><small>(2017-10-03)</small></small>
 
 - `rate_(no)inv(_fmt)` ([#72], b228bc3)
 - `__repr__()` tidy ([#389])
@@ -283,7 +283,7 @@
 [#389]: https://github.com/tqdm/tqdm/issues/389
 [#457]: https://github.com/tqdm/tqdm/issues/457
 
-## [v4.18.0](https://github.com/tqdm/tqdm/releases/tag/v4.18.0)
+## [v4.18.0](https://github.com/tqdm/tqdm/releases/tag/v4.18.0) <small><small>(2017-09-30)</small></small>
 
 - Thread safety! ([#285] -> [#291] -> [#329], [#407], [#417])
 - Ease redirection of `sys.stdout`/`stderr` ([#422])
@@ -318,7 +318,7 @@ Related to:
 [#384]: https://github.com/tqdm/tqdm/issues/384
 [#385]: https://github.com/tqdm/tqdm/issues/385
 
-## [v4.17.1](https://github.com/tqdm/tqdm/releases/tag/v4.17.1)
+## [v4.17.1](https://github.com/tqdm/tqdm/releases/tag/v4.17.1) <small><small>(2017-09-26)</small></small>
 
 - initialise `n` even when disabled ([#438])
 - better unicode detection ([#437])
@@ -328,7 +328,7 @@ Related to:
 [#437]: https://github.com/tqdm/tqdm/issues/437
 [#441]: https://github.com/tqdm/tqdm/issues/441
 
-## [v4.17.0](https://github.com/tqdm/tqdm/releases/tag/v4.17.0)
+## [v4.17.0](https://github.com/tqdm/tqdm/releases/tag/v4.17.0) <small><small>(2017-09-20)</small></small>
 
 - easier redirect of `stdout` ([#426] -> [#431])
     - `cls.external_write_mode() @contextmanager`
@@ -339,7 +339,7 @@ Related to:
 [#317]: https://github.com/tqdm/tqdm/issues/317
 [#377]: https://github.com/tqdm/tqdm/issues/377
 
-## [v4.16.0](https://github.com/tqdm/tqdm/releases/tag/v4.16.0)
+## [v4.16.0](https://github.com/tqdm/tqdm/releases/tag/v4.16.0) <small><small>(2017-09-20)</small></small>
 
 - more formatting control ([#347] -> [#362])
     - `set_postfix_str()`, `set_description_str()`
@@ -360,7 +360,7 @@ Related to:
 [#424]: https://github.com/tqdm/tqdm/issues/424
 [#411]: https://github.com/tqdm/tqdm/issues/411
 
-## [v4.15.0](https://github.com/tqdm/tqdm/releases/tag/v4.15.0)
+## [v4.15.0](https://github.com/tqdm/tqdm/releases/tag/v4.15.0) <small><small>(2017-07-29)</small></small>
 
 - minor fixes ([#395])
 - minor documentation updates ([#400], [#401], [#412])
@@ -384,7 +384,7 @@ Related to:
 [#295]: https://github.com/tqdm/tqdm/issues/295
 [#378]: https://github.com/tqdm/tqdm/issues/378
 
-## [v4.14.0](https://github.com/tqdm/tqdm/releases/tag/v4.14.0)
+## [v4.14.0](https://github.com/tqdm/tqdm/releases/tag/v4.14.0) <small><small>(2017-07-29)</small></small>
 
 - add `unit_divisor` [#354] -> [#356] 
 - update examples
@@ -392,7 +392,7 @@ Related to:
 [#354]: https://github.com/tqdm/tqdm/issues/354
 [#356]: https://github.com/tqdm/tqdm/issues/356
 
-## [v4.13.0](https://github.com/tqdm/tqdm/releases/tag/v4.13.0)
+## [v4.13.0](https://github.com/tqdm/tqdm/releases/tag/v4.13.0) <small><small>(2017-05-29)</small></small>
 
 - support unknown systems https://github.com/warner/magic-wormhole/issues/158, [#76], [#344] -> [#390]
 - support nested/multi-bars better [#384], [#285], [#329] -> [#385]
@@ -411,7 +411,7 @@ Related to:
 [#275]: https://github.com/tqdm/tqdm/issues/275
 [#293]: https://github.com/tqdm/tqdm/issues/293
 
-## [v4.12.0](https://github.com/tqdm/tqdm/releases/tag/v4.12.0)
+## [v4.12.0](https://github.com/tqdm/tqdm/releases/tag/v4.12.0) <small><small>(2017-05-29)</small></small>
 
 - fix monitor race condition [#338] -> [#339]
 - add explicit NetBSD support [#344]
@@ -421,7 +421,7 @@ Related to:
 [#339]: https://github.com/tqdm/tqdm/issues/339
 [#344]: https://github.com/tqdm/tqdm/issues/344
 
-## [v4.11.2](https://github.com/tqdm/tqdm/releases/tag/v4.11.2)
+## [v4.11.2](https://github.com/tqdm/tqdm/releases/tag/v4.11.2) <small><small>(2017-01-24)</small></small>
 
 - thread safety [#332]
 - address `DeprecationWarning` [#319] -> [#326]
@@ -437,13 +437,13 @@ Related to:
 [#328]: https://github.com/tqdm/tqdm/issues/328
 [#330]: https://github.com/tqdm/tqdm/issues/330
 
-## [v4.11.1](https://github.com/tqdm/tqdm/releases/tag/v4.11.1)
+## [v4.11.1](https://github.com/tqdm/tqdm/releases/tag/v4.11.1) <small><small>(2017-01-23)</small></small>
 
 Officially support Python 3.6, addressing [#333]
 
 [#333]: https://github.com/tqdm/tqdm/issues/333
 
-## [v4.11.0](https://github.com/tqdm/tqdm/releases/tag/v4.11.0)
+## [v4.11.0](https://github.com/tqdm/tqdm/releases/tag/v4.11.0) <small><small>(2017-01-12)</small></small>
 
 - `postfix` argument added [#266]->[#270] 
 - fix tests for
@@ -465,7 +465,7 @@ Officially support Python 3.6, addressing [#333]
 [#315]: https://github.com/tqdm/tqdm/issues/315
 [#310]: https://github.com/tqdm/tqdm/issues/310
 
-## [v4.10.0](https://github.com/tqdm/tqdm/releases/tag/v4.10.0)
+## [v4.10.0](https://github.com/tqdm/tqdm/releases/tag/v4.10.0) <small><small>(2016-11-12)</small></small>
 
 - fix maxinterval to adjust miniters to mininterval [#249]
 - minor bugfixes (eg [#288])
@@ -476,7 +476,7 @@ Officially support Python 3.6, addressing [#333]
 [#288]: https://github.com/tqdm/tqdm/issues/288
 [#298]: https://github.com/tqdm/tqdm/issues/298
 
-## [v4.9.0](https://github.com/tqdm/tqdm/releases/tag/v4.9.0)
+## [v4.9.0](https://github.com/tqdm/tqdm/releases/tag/v4.9.0) <small><small>(2016-10-31)</small></small>
 
 - monitoring thread to automatically to adjust `miniters` and avoid exceeding `maxinterval`
   - test race conditions
@@ -512,7 +512,7 @@ Officially support Python 3.6, addressing [#333]
 [#267]: https://github.com/tqdm/tqdm/issues/267
 [#263]: https://github.com/tqdm/tqdm/issues/263
 
-## [v4.8.4](https://github.com/tqdm/tqdm/releases/tag/v4.8.4)
+## [v4.8.4](https://github.com/tqdm/tqdm/releases/tag/v4.8.4) <small><small>(2016-08-17)</small></small>
 
 - 14% overhead reduction
 - fix exception when closing `tqdm_notebook` without a `total`
@@ -526,12 +526,12 @@ Officially support Python 3.6, addressing [#333]
 - faster CI builds
 - misc documentation update and link to wiki
 
-## [v4.8.1](https://github.com/tqdm/tqdm/releases/tag/v4.8.1)
+## [v4.8.1](https://github.com/tqdm/tqdm/releases/tag/v4.8.1) <small><small>(2016-07-25)</small></small>
 
 - custom tqdm warning/exceptions
 - tests now multiprocessed and include pandas
 
-## [v4.8.0](https://github.com/tqdm/tqdm/releases/tag/v4.8.0)
+## [v4.8.0](https://github.com/tqdm/tqdm/releases/tag/v4.8.0) <small><small>(2016-07-25)</small></small>
 
 - `tqdm.pandas` classmethod replaces `tqdm_pandas` function (deprecated)
 - `ipython` aliased imports fixes
@@ -540,13 +540,13 @@ Officially support Python 3.6, addressing [#333]
 - examples update
 - test fixes and updates
 
-## [v4.7.6](https://github.com/tqdm/tqdm/releases/tag/v4.7.6)
+## [v4.7.6](https://github.com/tqdm/tqdm/releases/tag/v4.7.6) <small><small>(2016-06-30)</small></small>
 
 - support for pandas series
 - support for numpy arrays
 - tidy & coverage
 
-## [v4.7.4](https://github.com/tqdm/tqdm/releases/tag/v4.7.4)
+## [v4.7.4](https://github.com/tqdm/tqdm/releases/tag/v4.7.4) <small><small>(2016-06-04)</small></small>
 
 - `pandas.DataFrame.apply` support
 - `tqdm_notebook.write()`
@@ -557,7 +557,7 @@ Officially support Python 3.6, addressing [#333]
 - documentation tidy
 - more & faster tests
 
-## [v4.7.0](https://github.com/tqdm/tqdm/releases/tag/v4.7.0)
+## [v4.7.0](https://github.com/tqdm/tqdm/releases/tag/v4.7.0) <small><small>(2016-05-15)</small></small>
 
 - CLI custom delimiter support
 - More robust CLI argument parsing
@@ -569,21 +569,21 @@ Officially support Python 3.6, addressing [#333]
 - doc updates, badges
   - pyversions, doi, licence, github
 
-## [v4.6.2](https://github.com/tqdm/tqdm/releases/tag/v4.6.2)
+## [v4.6.2](https://github.com/tqdm/tqdm/releases/tag/v4.6.2) <small><small>(2016-05-15)</small></small>
 
 - Fix warnings due to IPython/Jupyter widget
 
-## [v4.6.1](https://github.com/tqdm/tqdm/releases/tag/v4.6.1)
+## [v4.6.1](https://github.com/tqdm/tqdm/releases/tag/v4.6.1) <small><small>(2016-05-15)</small></small>
 
 - add IPython/Jupyter support
 - fix `{bar}` length breaking display when using custom `bar_format`
 - add a no inversion rate formatting for `bar_format` (i.e., always show `it/s` and never `s/it`)
 
-## [v4.5.0](https://github.com/tqdm/tqdm/releases/tag/v4.5.0)
+## [v4.5.0](https://github.com/tqdm/tqdm/releases/tag/v4.5.0) <small><small>(2016-04-25)</small></small>
 
 - print messages within (nested) loops using `tqdm.write(...)`
 
-## [v4.4.3](https://github.com/tqdm/tqdm/releases/tag/v4.4.3)
+## [v4.4.3](https://github.com/tqdm/tqdm/releases/tag/v4.4.3) <small><small>(2016-04-24)</small></small>
 
 - remove `docopt` dependency for CLI
 - re-added `update(0)` ability to trigger refresh
@@ -594,7 +594,7 @@ Officially support Python 3.6, addressing [#333]
 - tests
 - documentation
 
-## [v4.4.1](https://github.com/tqdm/tqdm/releases/tag/v4.4.1)
+## [v4.4.1](https://github.com/tqdm/tqdm/releases/tag/v4.4.1) <small><small>(2016-04-22)</small></small>
 
 - Module execution in CLI pipes!
   - `tqdm` executable
@@ -605,7 +605,7 @@ Officially support Python 3.6, addressing [#333]
 - dev versioning
 - tests
 
-## [v4.2.0](https://github.com/tqdm/tqdm/releases/tag/v4.2.0)
+## [v4.2.0](https://github.com/tqdm/tqdm/releases/tag/v4.2.0) <small><small>(2016-04-22)</small></small>
 
 - MPL licence!
 - slightly updated logo
@@ -614,7 +614,7 @@ Officially support Python 3.6, addressing [#333]
 - better VTE support
   - ascii fallback when unicode not available
 
-## [v4.0.0](https://github.com/tqdm/tqdm/releases/tag/v4.0.0)
+## [v4.0.0](https://github.com/tqdm/tqdm/releases/tag/v4.0.0) <small><small>(2016-02-04)</small></small>
 
 - automate `nested`
   - deprecate `nested`
@@ -622,7 +622,7 @@ Officially support Python 3.6, addressing [#333]
 - documentation and example updates, coverage and tests
 - make `leave==True` by default (was `False`)
 
-## [v3.8.0](https://github.com/tqdm/tqdm/releases/tag/v3.8.0)
+## [v3.8.0](https://github.com/tqdm/tqdm/releases/tag/v3.8.0) <small><small>(2016-01-31)</small></small>
 
 - update(n<1) raises error
 - sanitise and update examples and README
@@ -630,7 +630,7 @@ Officially support Python 3.6, addressing [#333]
 - remove py32 from Travis
 - changelog more accessible from README
 
-## [v3.7.1](https://github.com/tqdm/tqdm/releases/tag/v3.7.1)
+## [v3.7.1](https://github.com/tqdm/tqdm/releases/tag/v3.7.1) <small><small>(2016-01-13)</small></small>
 
 - Added more OS support (FreeBSD, Solaris/SunOS)
 - Added Python3.5 support and tests
@@ -640,11 +640,11 @@ Officially support Python 3.6, addressing [#333]
 - More stable smoothed ETA
 - Refactoring _everything_ into one big `tqdm` class for even more subclassing fun
 
-## [v3.6.0](https://github.com/tqdm/tqdm/releases/tag/v3.6.0)
+## [v3.6.0](https://github.com/tqdm/tqdm/releases/tag/v3.6.0) <small><small>(2015-12-31)</small></small>
 
 Added support for "restarting" a progressbar after a long pause without making the iteration rate go haywire. Simply call the `unpause()` method on the `tqdm` instance that is about to be restarted. Can also start `tqdm` skipping a number of steps specified by `initial` (without bias-ing ETA).
 
-## [v3.5.0](https://github.com/tqdm/tqdm/releases/tag/v3.5.0)
+## [v3.5.0](https://github.com/tqdm/tqdm/releases/tag/v3.5.0) <small><small>(2015-12-31)</small></small>
 
 - Fully customisable output format using the `bar_format` keyword argument.
   - Valid strings: bar, n, n_fmt, total, total_fmt, percentage, rate, rate_fmt, elapsed, remaining, l_bar, r_bar, desc
@@ -653,23 +653,23 @@ Added support for "restarting" a progressbar after a long pause without making t
 - Solaris, FreeBSD support mentioned
 - Link redirects circumvented
 
-## [v3.3.0](https://github.com/tqdm/tqdm/releases/tag/v3.3.0)
+## [v3.3.0](https://github.com/tqdm/tqdm/releases/tag/v3.3.0) <small><small>(2015-12-31)</small></small>
 
 - Support added for pandas `apply` => `progress_apply`
 - 80-char width when running interactive `help()`
 - update examples using `with` syntax
 
-## [v3.1.4](https://github.com/tqdm/tqdm/releases/tag/v3.1.4)
+## [v3.1.4](https://github.com/tqdm/tqdm/releases/tag/v3.1.4) <small><small>(2015-11-28)</small></small>
 
 Added `smoothing` and `maxinterval` features for smooth progress bar and rate for unconstant, variable changes in update times, and abstracted gui to its own class and file.
 
 Also added a performance test to prevent performance regressions.
 
-## [v2.2.4](https://github.com/tqdm/tqdm/releases/tag/v2.2.4)
+## [v2.2.4](https://github.com/tqdm/tqdm/releases/tag/v2.2.4) <small><small>(2015-11-08)</small></small>
 
 Added the dynamic management of the bar on window resize, plus a better internal testing/build workflow using `python setup.py make [alias]`.
 
-## [v2.0.0](https://github.com/tqdm/tqdm/releases/tag/v2.0.0)
+## [v2.0.0](https://github.com/tqdm/tqdm/releases/tag/v2.0.0) <small><small>(2015-10-11)</small></small>
 
 First public release of the next generation of tqdm, with lots of new features, more speed, more unit testing, more coverage (100% yeah!), more beer and coffee.
 

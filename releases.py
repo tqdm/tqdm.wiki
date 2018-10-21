@@ -14,7 +14,7 @@ Options:
       https://api.github.com/repos/{REPO}/releases
   -o OUT, --output OUT        : output file
       re.sub(r'\W', '_', <repo>).FMT will be (re)written to disk
-  -d, --downloads             : Also add download links
+  -d TYPE, --downloads TYPE   : Download links type [default: none]|full|ext
   --log LVL      : logging level [default: INFO]
 """
 from __future__ import print_function
@@ -53,7 +53,16 @@ def filter_release(data):
     return [i for i in data if i["body"].strip() and not i["draft"]]
 
 
-def format_release(data, repo, assets=False):
+def filter_asset(data):
+    data["name"] = data["name"].rsplit('.', 1)[-1]
+    return data
+
+
+def format_release(data, repo, assets='none'):
+    """
+    assets  : str, [default: none]|full|ext
+      Use 'ext' for just file extensions.
+    """
     data["body"] = data["body"].strip().replace("\r\n", "\n")
     issues = RE_ISSUES.findall(data["body"])
     issues += RE_ISSUES_EXT.findall(data["body"])
@@ -67,15 +76,20 @@ def format_release(data, repo, assets=False):
             ("[{i[0]}{i[1]}{i[2]}]: " +
              "https://github.com/{i[0]}/issues/{i[2]}").format(i=i)
             for i in issues)
+    assets = assets.lower()
+    if assets != 'none':
+        assets = "|".join([
+            "[{name}]({browser_download_url})".format(
+                **(filter_asset(i) if assets == 'ext' else i))
+            for i in sorted(data["assets"], key=lambda i:i["name"])])
+        data["assets"] = assets + "\n\n" if assets else ""
+    else:
+        data["assets"] = ""
+    data["published_at"] = data["published_at"][:10]
 
-    if assets:
-        assets = "\n".join([
-            "- [{name}]({browser_download_url})".format(**i)
-            for i in data["assets"]])
-        if assets:
-            data["body"] += "\n\n### Downloads\n\n" + assets
-
-    return "\n## [{tag_name}]({html_url})\n\n{body}".format(**data)
+    return ("\n## [{tag_name}]({html_url})"
+            " <small><small>({published_at})</small></small>"
+            "\n{assets}\n{body}").format(**data)
 
 
 def run(args):
