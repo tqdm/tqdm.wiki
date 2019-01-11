@@ -1,5 +1,36 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.29.1](https://github.com/tqdm/tqdm/releases/tag/v4.29.1) <small><small>(2019-01-11)</small></small>
+
+- fix `classmethod` lock bug ([#617]: [#457] -> [#658])
+- add unit test to prevent regression
+
+[#617]: https://github.com/tqdm/tqdm/issues/617
+[#457]: https://github.com/tqdm/tqdm/issues/457
+[#658]: https://github.com/tqdm/tqdm/issues/658
+
+## [v4.29.0](https://github.com/tqdm/tqdm/releases/tag/v4.29.0) <small><small>(2019-01-06)</small></small>
+
+- Avoid global multiprocessing locks ([#611] -> [#617])
+- Add support for infinite iterables ([#651])
+- Fix missing attr pos when used in multi-threaded environment ([#573])
+- Do not join `TMonitor` if it is the current thread ([#613] -> [#641])
+- Add OpenBSD NIX support ([#638])
+- Unit tests, general documentation fixes and tidying (e.g. [#642])
+- CI travis improvements
+  + `py37-dev` -> `py37` ([#622])
+  + fix `py26`
+
+[#611]: https://github.com/tqdm/tqdm/issues/611
+[#617]: https://github.com/tqdm/tqdm/issues/617
+[#651]: https://github.com/tqdm/tqdm/issues/651
+[#573]: https://github.com/tqdm/tqdm/issues/573
+[#613]: https://github.com/tqdm/tqdm/issues/613
+[#641]: https://github.com/tqdm/tqdm/issues/641
+[#638]: https://github.com/tqdm/tqdm/issues/638
+[#642]: https://github.com/tqdm/tqdm/issues/642
+[#622]: https://github.com/tqdm/tqdm/issues/622
+
 ## [v4.28.1](https://github.com/tqdm/tqdm/releases/tag/v4.28.1) <small><small>(2018-10-21)</small></small>
 
 - fix `--manpath` file not found
