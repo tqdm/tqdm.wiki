@@ -12,11 +12,17 @@ Here, have some impressive background:
 
 ### stats
 
-- over 19 million downloads (`pypinfo` for `tqdm>=2.0.0`),
-  which is *half as much as* `matplotlib`
+- over 19 million downloads (`pypinfo` for `tqdm>=2.0.0`) which is *half as much as* `matplotlib`
+    + (PyPI Downloads: ![tqdm](https://img.shields.io/pypi/dm/tqdm.svg?label=tqdm) vs
+      ![matplotlib](https://img.shields.io/pypi/dm/matplotlib.svg?label=matplotlib))
 - [~300k code inclusions](https://github.com/search?q=tqdm&type=Code)
-- [sourcerank 22](https://libraries.io/pypi/tqdm) so in the
+    + [~23k dependent repos](https://github.com/tqdm/tqdm/network/dependents)
+    + ![~7k dependant libraries](https://img.shields.io/librariesio/dependent-repos/pypi/tqdm.svg?label=dependent%20libs&logo=koding&logoColor=white)
+- [![sourcerank 22](https://img.shields.io/librariesio/sourcerank/pypi/tqdm.svg?logo=koding&logoColor=white)](https://libraries.io/pypi/tqdm) so in the
 [world's top 20](https://libraries.io/search?order=desc&platforms=PyPI&sort=rank)
+- [![~9k stars](https://img.shields.io/github/stars/tqdm/tqdm.svg?logo=github&logoColor=white)](https://github.com/tqdm/tqdm/stargazers)
+- [![~500k documentation hits](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&style=social&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif)](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&a=plot&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif&style=social
+)
 
 ### blogs
 
