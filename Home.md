@@ -38,3 +38,4 @@ Here, have some impressive background:
 - [many ports](https://github.com/search?q=tqdm&type=Repositories)
 - music (?)
   [robclewley/TqdmAudioRicker](https://github.com/robclewley/TqdmAudioRicker)
+- Want to spread the news? [#247 recognition](https://github.com/tqdm/tqdm/issues/247)
