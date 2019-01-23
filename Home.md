@@ -18,6 +18,7 @@ Here, have some impressive background:
 - [~300k code inclusions](https://github.com/search?q=tqdm&type=Code)
     + [~23k dependent repos](https://github.com/tqdm/tqdm/network/dependents)
     + ![~7k dependant libraries](https://img.shields.io/librariesio/dependent-repos/pypi/tqdm.svg?label=dependent%20libs&logo=koding&logoColor=white)
+    + [~30 tagged topics](https://github.com/topics/tqdm)
 - [![sourcerank 22](https://img.shields.io/librariesio/sourcerank/pypi/tqdm.svg?logo=koding&logoColor=white)](https://libraries.io/pypi/tqdm) so in the
 [world's top 20](https://libraries.io/search?order=desc&platforms=PyPI&sort=rank)
 - [![~9k stars](https://img.shields.io/github/stars/tqdm/tqdm.svg?logo=github&logoColor=white)](https://github.com/tqdm/tqdm/stargazers)
