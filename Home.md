@@ -12,7 +12,7 @@ Here, have some impressive background:
 
 ### stats
 
-- over 19 million downloads (`pypinfo` for `tqdm>=2.0.0`) which is *half as much as* `matplotlib`
+- over 20 million downloads (`pypinfo` for `tqdm>=2.0.0`) which is *half as much as* `matplotlib`
     + (PyPI Downloads: ![tqdm](https://img.shields.io/pypi/dm/tqdm.svg?label=tqdm) vs
       ![matplotlib](https://img.shields.io/pypi/dm/matplotlib.svg?label=matplotlib))
 - [~300k code inclusions](https://github.com/search?q=tqdm&type=Code)
@@ -23,17 +23,53 @@ Here, have some impressive background:
 [world's top 20](https://libraries.io/search?order=desc&platforms=PyPI&sort=rank)
 - [![~9k stars](https://img.shields.io/github/stars/tqdm/tqdm.svg?logo=github&logoColor=white)](https://github.com/tqdm/tqdm/stargazers)
     + [star history](https://timqian.com/star-history/#tqdm/tqdm)
-- [![~500k documentation hits](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&style=social&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif)](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&a=plot&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif&style=social
-)
-- [#1 trending on GitHub (Dec 2015)](https://github.com/nihey/trending-history/blob/master/histories/Python.md)
+    + [#1 trending on GitHub (Dec 2015)](https://github.com/nihey/trending-history/blob/master/histories/Python.md)
+- Estimated cost: ![OpenHub](https://www.openhub.net/p/tqdm/widgets/project_thin_badge?format=gif)
+- [![~500k documentation hits](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&style=social&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif)](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&a=plot&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif&style=social)
 
 ### blogs
 
 - accidentally responsible for
   https://twitter.com/WikimediaItalia/status/914448810117545985
-- http://www.metafilter.com/161265/An-alternative-to-an-eternally-spinning-wheel#6644017
+- inspired a poem/song: http://www.metafilter.com/161265/An-alternative-to-an-eternally-spinning-wheel#6644017
 - http://blog.rtwilson.com/my-top-5-new-python-modules-of-2015/
 - https://github.com/IliaGavrilov/Machine_Learning_libraries_and_Python_3.6_tricks
+
+### publications
+
+- Miller, Preston; Bryce, Chapin (2017). Python Digital Forensics Cookbook:
+  Effective Python recipes for digital investigations. Packt Publishing Ltd.
+  ISBN 9781783987474.
+- Van Boxel, Dan (2017). Hands-On Deep Learning with TensorFlow. Packt
+  Publishing. ISBN 9781787125827.
+- Nandy, Abhishek; Biswas, Manisha (2018). "Reinforcement Learning with Keras,
+  TensorFlow, and ChainerRL". Reinforcement Learning : With Open AI, TensorFlow
+  and Keras Using Python. Apress. pp. 129–153.
+  [doi:10.1007/978-1-4842-3285-9_5](https://doi.org/10.1007/978-1-4842-3285-9_5).
+  ISBN 9781484232859.
+- Stein, Helge S.; Guevarra, Dan; Newhouse, Paul F.; Soedarmadji, Edwin;
+  Gregoire, John M. (2019). "Machine learning of optical properties of
+  materials – predicting spectra from images and images from spectra". Chemical
+  Science. 10 (1): 47–55.
+  [doi:10.1039/C8SC03077D](https://doi.org/10.1039/C8SC03077D).
+- Cook, Neil J.; Scholz, Aleks; Jayawardhana, Ray (28 November 2017). "Very
+  Low-mass Stars and Brown Dwarfs in Upper Scorpius Using Gaia DR1: Mass
+  Function, Disks, and Kinematics". The Astronomical Journal. 154 (6): 256.
+  arXiv:1710.11625. Bibcode:2017AJ....154..256C.
+  [doi:10.3847/1538-3881/aa9751](https://doi.org/10.3847/1538-3881/aa9751).
+- Madhikar, Pranav; Åström, Jan; Westerholm, Jan; Karttunen, Mikko (November
+  2018). "CellSim3D: GPU accelerated software for simulations of cellular growth
+  and division in three dimensions". Computer Physics Communications. 232:
+  206–213. Bibcode:2018CoPhC.232..206M.
+  [doi:10.1016/j.cpc.2018.05.024](https://doi.org/10.1016/j.cpc.2018.05.024).
+- Palmer, Geraint I.; Knight, Vincent A.; Harper, Paul R.; Hawa, Asyl L. (20 May
+  2018). "Ciw: An open-source discrete event simulation library". Journal of
+  Simulation: 1–15.
+  [doi:10.1080/17477778.2018.1473909](https://doi.org/10.1080/17477778.2018.1473909).
+- Knight, Vincent et al. (31 August 2016). "An open reproducible framework for
+  the study of the iterated prisoner's dilemma". Journal of Open Research
+  Software. 4. [doi:10.5334/jors.125](https://doi.org/10.5334/jors.125). ISSN
+  2049-9647.
 
 ### misc
 
