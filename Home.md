@@ -33,6 +33,8 @@ Here, have some impressive background:
   https://twitter.com/WikimediaItalia/status/914448810117545985
 - inspired a poem/song: http://www.metafilter.com/161265/An-alternative-to-an-eternally-spinning-wheel#6644017
 - http://blog.rtwilson.com/my-top-5-new-python-modules-of-2015/
+- https://dominikschmidt.xyz/python-modules-tqdm-imageio-seaborn/
+- https://pythontips.com/2018/06/03/top-14-most-famous-python-libraries-frameworks/
 - https://github.com/IliaGavrilov/Machine_Learning_libraries_and_Python_3.6_tricks
 
 ### publications
