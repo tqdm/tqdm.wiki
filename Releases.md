@@ -1,5 +1,71 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.31.0](https://github.com/tqdm/tqdm/releases/tag/v4.31.0) <small><small>(2019-02-09)</small></small>
+
+- Write bytes to `stdout`/`stderr` in py2 (https://bugs.python.org/issue21363, [#589] -> [#598])
+  - Add `write_bytes` parameter for py2/3 default override
+- support custom bar characters vias `ascii` parameter ([#223] -> [#227])
+  - implement, document and test custom bar spinners
+- support custom `bar_format` with unknown `total` ([#282] -> [#284])
+- fix `TypeError` when `unit_scale` and unknown `total`
+- document `format_dict`
+- expose `elapsed_s`, `remaining_s` to `bar_format`
+- add `unit` option to `bar_format` ([#368])
+- auto `README.rst` generation framework
+  - add notes in `CONTRIBUTING.md`
+- update tests
+- update documentation
+- misc code tidy
+
+[#589]: https://github.com/tqdm/tqdm/issues/589
+[#598]: https://github.com/tqdm/tqdm/issues/598
+[#223]: https://github.com/tqdm/tqdm/issues/223
+[#227]: https://github.com/tqdm/tqdm/issues/227
+[#282]: https://github.com/tqdm/tqdm/issues/282
+[#284]: https://github.com/tqdm/tqdm/issues/284
+[#368]: https://github.com/tqdm/tqdm/issues/368
+
+## [v4.30.0](https://github.com/tqdm/tqdm/releases/tag/v4.30.0) <small><small>(2019-01-26)</small></small>
+
+- avoid moving when `leave=False`
+- generalise nested bar tests
+- add `display()` helper function
+- add and expose `format_dict` ([#562], [#482], [#494], [#656])
+     + allow arbitrary keyword arguments for `format_meter`
+     + document `format_dict` overriding
+     + add tests for overriding
+     + related: [#660] [#172] [#587]
+- add and tidy developer documentation
+- fix py3 CLI pipe decoding error ([#663])
+- framework overhaul (developing, testing, Travis CI updates)
+- tidy code and style (flake8)
+- `setup.py` refactor
+    + `setup.py make`
+        * add support for multi-line commands
+        * tidy and efficiency
+    + replace `setup.py`'s built-in `make` -> `py-make>=0.1.9` ([#290])
+    + add `requirements-dev.txt` and `extras_require[dev]`
+- add, update and tidy tests
+- include interactive Jupyter demonstration ([#652] -> [#659])
+- update documentation
+    + add FAQ about py2 pipes ([#359])
+    + add badges
+    + update examples
+    + update authors
+
+[#562]: https://github.com/tqdm/tqdm/issues/562
+[#482]: https://github.com/tqdm/tqdm/issues/482
+[#494]: https://github.com/tqdm/tqdm/issues/494
+[#656]: https://github.com/tqdm/tqdm/issues/656
+[#660]: https://github.com/tqdm/tqdm/issues/660
+[#172]: https://github.com/tqdm/tqdm/issues/172
+[#587]: https://github.com/tqdm/tqdm/issues/587
+[#663]: https://github.com/tqdm/tqdm/issues/663
+[#290]: https://github.com/tqdm/tqdm/issues/290
+[#652]: https://github.com/tqdm/tqdm/issues/652
+[#659]: https://github.com/tqdm/tqdm/issues/659
+[#359]: https://github.com/tqdm/tqdm/issues/359
+
 ## [v4.29.1](https://github.com/tqdm/tqdm/releases/tag/v4.29.1) <small><small>(2019-01-11)</small></small>
 
 - fix `classmethod` lock bug ([#617]: [#457] -> [#658])
