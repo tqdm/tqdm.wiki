@@ -1,5 +1,16 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.31.1](https://github.com/tqdm/tqdm/releases/tag/v4.31.1) <small><small>(2019-02-10)</small></small>
+
+- fix `file.encoding==None` caused by [#598] ([#673] -> [#676])
+  + add tests
+- tidy code, update authors and tests
+  + add `setup.py` test to CI
+
+[#598]: https://github.com/tqdm/tqdm/issues/598
+[#673]: https://github.com/tqdm/tqdm/issues/673
+[#676]: https://github.com/tqdm/tqdm/issues/676
+
 ## [v4.31.0](https://github.com/tqdm/tqdm/releases/tag/v4.31.0) <small><small>(2019-02-09)</small></small>
 
 - Write bytes to `stdout`/`stderr` in py2 (https://bugs.python.org/issue21363, [#589] -> [#598])

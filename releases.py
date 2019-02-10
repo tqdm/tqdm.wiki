@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Get releases for a GitHub repository via its API.
+r"""Get releases for a GitHub repository via its API.
 
 Usage:
     releases [--help | options] <repo>
