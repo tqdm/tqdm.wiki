@@ -37,6 +37,7 @@ Here, have some impressive background:
 - https://dominikschmidt.xyz/python-modules-tqdm-imageio-seaborn/
 - https://pythontips.com/2018/06/03/top-14-most-famous-python-libraries-frameworks/
 - https://github.com/IliaGavrilov/Machine_Learning_libraries_and_Python_3.6_tricks
+- Inspired a Jupyter-specific mod that plays chopped audio samples (demos include Rick & Morty and Flight of the bumblebee MIDI): https://github.com/robclewley/TqdmAudioRicker 
 
 ### publications
 
