@@ -77,6 +77,7 @@ Here, have some impressive background:
 
 ### misc
 
+- [PyData 2019 Slides](https://tqdm.github.io/PyData2019/slides.html)
 - [many ports](https://github.com/search?q=tqdm&type=Repositories)
 - music (?)
   [robclewley/TqdmAudioRicker](https://github.com/robclewley/TqdmAudioRicker)
