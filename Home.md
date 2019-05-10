@@ -16,7 +16,7 @@ Here, have some impressive background:
     + (PyPI Downloads: ![tqdm](https://img.shields.io/pypi/dm/tqdm.svg?label=tqdm) vs
       ![matplotlib](https://img.shields.io/pypi/dm/matplotlib.svg?label=matplotlib))
 - [~300k code inclusions](https://github.com/search?q=tqdm&type=Code)
-    + [~23k dependent repos](https://github.com/tqdm/tqdm/network/dependents)
+    + [~32k dependent repos](https://github.com/tqdm/tqdm/network/dependents)
     + ![~7k dependant libraries](https://img.shields.io/librariesio/dependent-repos/pypi/tqdm.svg?label=dependent%20libs&logo=koding&logoColor=white)
     + [~30 tagged topics](https://github.com/topics/tqdm)
 - [![sourcerank 22](https://img.shields.io/librariesio/sourcerank/pypi/tqdm.svg?logo=koding&logoColor=white)](https://libraries.io/pypi/tqdm) so in the
@@ -37,7 +37,7 @@ Here, have some impressive background:
 - https://dominikschmidt.xyz/python-modules-tqdm-imageio-seaborn/
 - https://pythontips.com/2018/06/03/top-14-most-famous-python-libraries-frameworks/
 - https://github.com/IliaGavrilov/Machine_Learning_libraries_and_Python_3.6_tricks
-- Inspired a Jupyter-specific mod that plays chopped audio samples (demos include Rick & Morty and Flight of the bumblebee MIDI): https://github.com/robclewley/TqdmAudioRicker 
+- Inspired a Jupyter-specific mod that plays chopped audio samples (demos include Rick & Morty and Flight of the bumblebee MIDI): https://github.com/robclewley/TqdmAudioRicker
 
 ### publications
 
