@@ -1,5 +1,47 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.32.0](https://github.com/tqdm/tqdm/releases/tag/v4.32.0) <small><small>(2019-05-13)</small></small>
+
+- support `unit_scale` in `notebook`
+- support negative update ([#432], [#545])
+- add `reset()` function ([#547], [#545])
+- add `[python setup.py] make run`
+- add and update documentation
+  - example of dynamic usage ([#735], [#545], [#547], [#432], [#374])
+  - note writing issues ([#737])
+  - update badges
+  - add [PyData2019 slides link](https://tqdm.github.io/PyData2019/slides.html)
+  - add [JOSS paper](https://github.com/openjournals/joss-papers/blob/joss.01277/joss.01277/10.21105.joss.01277.pdf)
+  - update manpages
+  - add docker install
+  - add snapcraft install
+  - notebooks: add binder, rename RMOTR => notebooks.ai ([#679])
+  - prettify and unify contributors/maintainers/authors
+- CI and release framework updates
+  - add snapcraft snaps ([#647])
+  - add travis auto-deployment ([#685])
+    + PyPI releases
+    + docker devel/releases
+  - update deployment dev docs
+  - fix travis deploy pymake
+  - update .gitinore
+  - add & update unit tests
+  - automate more documentation
+
+[#432]: https://github.com/tqdm/tqdm/issues/432
+[#545]: https://github.com/tqdm/tqdm/issues/545
+[#547]: https://github.com/tqdm/tqdm/issues/547
+[#545]: https://github.com/tqdm/tqdm/issues/545
+[#735]: https://github.com/tqdm/tqdm/issues/735
+[#545]: https://github.com/tqdm/tqdm/issues/545
+[#547]: https://github.com/tqdm/tqdm/issues/547
+[#432]: https://github.com/tqdm/tqdm/issues/432
+[#374]: https://github.com/tqdm/tqdm/issues/374
+[#737]: https://github.com/tqdm/tqdm/issues/737
+[#679]: https://github.com/tqdm/tqdm/issues/679
+[#647]: https://github.com/tqdm/tqdm/issues/647
+[#685]: https://github.com/tqdm/tqdm/issues/685
+
 ## [v4.31.1](https://github.com/tqdm/tqdm/releases/tag/v4.31.1) <small><small>(2019-02-10)</small></small>
 
 - fix `file.encoding==None` caused by [#598] ([#673] -> [#676])
