@@ -1,5 +1,11 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.32.1](https://github.com/tqdm/tqdm/releases/tag/v4.32.1) <small><small>(2019-05-13)</small></small>
+
+- fix `notebook` with unknown `total` ([#743])
+
+[#743]: https://github.com/tqdm/tqdm/issues/743
+
 ## [v4.32.0](https://github.com/tqdm/tqdm/releases/tag/v4.32.0) <small><small>(2019-05-13)</small></small>
 
 - support `unit_scale` in `notebook`
