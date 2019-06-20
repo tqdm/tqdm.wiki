@@ -1,5 +1,34 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.32.2](https://github.com/tqdm/tqdm/releases/tag/v4.32.2) <small><small>(2019-06-18)</small></small>
+
+- fix 'Set changed size during iteration' ([#481] -> [#700], [#754])
+- add `tqdm.autonotebook` check for `$VSCODE_PID` ([#747] -> [#751])
+- fix missing `multiprocessing` in Jython ([#698])
+- make `bool(tqdm(iter))` consistent with `bool(iter)` ([#353] -> [#694])
+- add and update unit tests
+- add and update documentation & framework
+  + update notable contributors list
+  + update usage docstrings ([#714], [#715])
+  + add funding
+  + add `awesome-python` badge
+  + trove classifier update
+  + update demo notebook badges
+  + add JOSS DOI
+  + add Zenodo metadata
+  + move unnecessary root clutter
+
+[#481]: https://github.com/tqdm/tqdm/issues/481
+[#700]: https://github.com/tqdm/tqdm/issues/700
+[#754]: https://github.com/tqdm/tqdm/issues/754
+[#747]: https://github.com/tqdm/tqdm/issues/747
+[#751]: https://github.com/tqdm/tqdm/issues/751
+[#698]: https://github.com/tqdm/tqdm/issues/698
+[#353]: https://github.com/tqdm/tqdm/issues/353
+[#694]: https://github.com/tqdm/tqdm/issues/694
+[#714]: https://github.com/tqdm/tqdm/issues/714
+[#715]: https://github.com/tqdm/tqdm/issues/715
+
 ## [v4.32.1](https://github.com/tqdm/tqdm/releases/tag/v4.32.1) <small><small>(2019-05-13)</small></small>
 
 - fix `notebook` with unknown `total` ([#743])
