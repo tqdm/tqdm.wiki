@@ -22,7 +22,7 @@ Here, have some impressive background:
 - [![sourcerank 22](https://img.shields.io/librariesio/sourcerank/pypi/tqdm.svg?logo=koding&logoColor=white)](https://libraries.io/pypi/tqdm) so in the
 [world's top 20](https://libraries.io/search?order=desc&platforms=PyPI&sort=rank)
 - [![~11k stars](https://img.shields.io/github/stars/tqdm/tqdm.svg?logo=github&logoColor=white)](https://github.com/tqdm/tqdm/stargazers)
-    + [star history](https://timqian.com/star-history/#tqdm/tqdm)
+    + [star history](https://star-history.t9t.io/#tqdm/tqdm)
     + [#1 trending on GitHub (Dec 2015)](https://github.com/nihey/trending-history/blob/master/histories/Python.md)
     + [#1 rated `tag:progressbar` on GitHub](https://github.com/topics/progressbar)
 - Estimated cost: ![OpenHub](https://www.openhub.net/p/tqdm/widgets/project_thin_badge?format=gif)
@@ -30,6 +30,8 @@ Here, have some impressive background:
 
 ### blogs
 
+- [![awesome-python](https://awesome.re/mentioned-badge.svg)](https://github.com/vinta/awesome-python)
+- mentioned in [awesome-jupyter](https://github.com/markusschanta/awesome-jupyter)
 - accidentally responsible for
   https://twitter.com/WikimediaItalia/status/914448810117545985
 - inspired a poem/song: http://www.metafilter.com/161265/An-alternative-to-an-eternally-spinning-wheel#6644017
@@ -41,6 +43,9 @@ Here, have some impressive background:
 
 ### publications
 
+- da Costa-Luis, Casper (2019). "`tqdm`: A Fast, Extensible Progress Meter for
+  Python and CLI," Journal of Open Source Software. 4(37), 1277.
+  [doi:10.21105/joss.01277](https://doi.org/10.21105/joss.01277)
 - Miller, Preston; Bryce, Chapin (2017). Python Digital Forensics Cookbook:
   Effective Python recipes for digital investigations. Packt Publishing Ltd.
   ISBN 9781783987474.
