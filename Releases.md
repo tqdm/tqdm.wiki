@@ -1,5 +1,20 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.33.0](https://github.com/tqdm/tqdm/releases/tag/v4.33.0) <small><small>(2019-08-08)</small></small>
+
+- fix `pandas==0.25` API change ([#780])
+- add contributor badges (`sourcerer`)
+- fix py26 travis CI
+- metadata fixes
+  + `.zenodo.json`
+  + `CODEOWNERS`
+- GitHub package registry docker deployment
+- minor linting
+- documentation updates ([#773])
+
+[#780]: https://github.com/tqdm/tqdm/issues/780
+[#773]: https://github.com/tqdm/tqdm/issues/773
+
 ## [v4.32.2](https://github.com/tqdm/tqdm/releases/tag/v4.32.2) <small><small>(2019-06-18)</small></small>
 
 - fix 'Set changed size during iteration' ([#481] -> [#700], [#754])
