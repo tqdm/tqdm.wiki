@@ -1,5 +1,22 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.34.0](https://github.com/tqdm/tqdm/releases/tag/v4.34.0) <small><small>(2019-08-18)</small></small>
+
+- add `leave=None` convenience option for `leave = position == 0`
+- ensure nested completed bars respect `leave=True` ([#230])
+- ensure nested bars are cleared before being moved up ([#795])
+- support both ` ` and `=` syntax for CLI options ([#761] -> [#774])
+- misc documentation updates ([#778], [#782])
+- fix/update tests
+- update GitHub docker package deployment
+
+[#230]: https://github.com/tqdm/tqdm/issues/230
+[#795]: https://github.com/tqdm/tqdm/issues/795
+[#761]: https://github.com/tqdm/tqdm/issues/761
+[#774]: https://github.com/tqdm/tqdm/issues/774
+[#778]: https://github.com/tqdm/tqdm/issues/778
+[#782]: https://github.com/tqdm/tqdm/issues/782
+
 ## [v4.33.0](https://github.com/tqdm/tqdm/releases/tag/v4.33.0) <small><small>(2019-08-08)</small></small>
 
 - fix `pandas==0.25` API change ([#780])
