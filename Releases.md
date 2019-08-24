@@ -1,5 +1,15 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.35.0](https://github.com/tqdm/tqdm/releases/tag/v4.35.0) <small><small>(2019-08-24)</small></small>
+
+- add `{bar}` format specifier ([#623] -> [#799])
+  + `[width][type]`
+- add tests and documentation
+- update performance tests
+
+[#623]: https://github.com/tqdm/tqdm/issues/623
+[#799]: https://github.com/tqdm/tqdm/issues/799
+
 ## [v4.34.0](https://github.com/tqdm/tqdm/releases/tag/v4.34.0) <small><small>(2019-08-18)</small></small>
 
 - add `leave=None` convenience option for `leave = position == 0`
