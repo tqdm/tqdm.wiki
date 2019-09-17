@@ -1,5 +1,50 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.36.0](https://github.com/tqdm/tqdm/releases/tag/v4.36.0) <small><small>(2019-09-17)</small></small>
+
+- expose more custom format params
+- potential thread safety fix ([#548])
+- update submodule architecture ([#198] -> [#800])
+  + backward-compatibility
+  + expose `utils`
+  + rename `main` -> `cli`
+  + add/fix tests
+  + fix minor cached var optimisation
+  + `gui` partial upgrade ([#790])
+  + `notebook` upgrade ([#790])
+    * support `{bar}` in `bar_format` ([#594])
+    * inherit methods including `set_*(refresh)` ([#740] -> [#741])
+  + ready for `contrib` releases ([#252])
+- support custom `bar_format` with unknown `total`
+- fix `tqdm_notebook` red block on explicit `file=None` ([#791])
+- update notebook to fully support custom `bar_format` ([#594], [#649])
+- misc tidy
+  + warnings
+  + linting
+  + update submodule contribution guide ([#252])
+  + parallel `(py)make test`
+  + fix Zenodo metadata
+- update documentation
+  + `pandas`, `notebook`, `gui` ([#245])
+  + indentation
+  + update multiprocessing and multithreading examples ([#796])
+
+[#548]: https://github.com/tqdm/tqdm/issues/548
+[#198]: https://github.com/tqdm/tqdm/issues/198
+[#800]: https://github.com/tqdm/tqdm/issues/800
+[#790]: https://github.com/tqdm/tqdm/issues/790
+[#790]: https://github.com/tqdm/tqdm/issues/790
+[#594]: https://github.com/tqdm/tqdm/issues/594
+[#740]: https://github.com/tqdm/tqdm/issues/740
+[#741]: https://github.com/tqdm/tqdm/issues/741
+[#252]: https://github.com/tqdm/tqdm/issues/252
+[#791]: https://github.com/tqdm/tqdm/issues/791
+[#594]: https://github.com/tqdm/tqdm/issues/594
+[#649]: https://github.com/tqdm/tqdm/issues/649
+[#252]: https://github.com/tqdm/tqdm/issues/252
+[#245]: https://github.com/tqdm/tqdm/issues/245
+[#796]: https://github.com/tqdm/tqdm/issues/796
+
 ## [v4.35.0](https://github.com/tqdm/tqdm/releases/tag/v4.35.0) <small><small>(2019-08-24)</small></small>
 
 - add `{bar}` format specifier ([#623] -> [#799])
