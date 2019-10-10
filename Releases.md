@@ -1,5 +1,9 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.36.1](https://github.com/tqdm/tqdm/releases/tag/v4.36.1) <small><small>(2019-09-20)</small></small>
+
+- fix CLI entrypoint
+
 ## [v4.36.0](https://github.com/tqdm/tqdm/releases/tag/v4.36.0) <small><small>(2019-09-17)</small></small>
 
 - expose more custom format params
