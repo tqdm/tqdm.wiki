@@ -1,5 +1,31 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.37.0](https://github.com/tqdm/tqdm/releases/tag/v4.37.0) <small><small>(2019-10-31)</small></small>
+
+- potential future pandas fix ([#824])
+- better unicode widechar support ([#803] -> [#410], [#805])
+- fix example/tqdm_wget unknown total ([#826])
+- add `stacklevel=2` to warnings ([#821])
+- misc framework updates
+  + snapcraft version fix
+  + update issue/pr templates ([#830])
+  + update unit tests
+- misc documentation updates
+  + update parallel (multiprocessing, ThreadPoolExecutor) example ([#407])
+  + add slides, video images
+  + add CII Best Practices badge
+  + add repology badge
+  + update badge icons
+
+[#824]: https://github.com/tqdm/tqdm/issues/824
+[#803]: https://github.com/tqdm/tqdm/issues/803
+[#410]: https://github.com/tqdm/tqdm/issues/410
+[#805]: https://github.com/tqdm/tqdm/issues/805
+[#826]: https://github.com/tqdm/tqdm/issues/826
+[#821]: https://github.com/tqdm/tqdm/issues/821
+[#830]: https://github.com/tqdm/tqdm/issues/830
+[#407]: https://github.com/tqdm/tqdm/issues/407
+
 ## [v4.36.1](https://github.com/tqdm/tqdm/releases/tag/v4.36.1) <small><small>(2019-09-20)</small></small>
 
 - fix CLI entrypoint
@@ -702,7 +728,7 @@ Related to:
 - thread safety [#332]
 - address `DeprecationWarning` [#319] -> [#326]
 - version extra [#328] -> [#330]
-  - security fix
+  - security fix ([CVE-2016-10075](https://nvd.nist.gov/vuln/detail/CVE-2016-10075))
   - add non-master branch name
 - minor safety
 - minor documentation and comments
