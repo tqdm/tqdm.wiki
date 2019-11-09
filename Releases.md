@@ -1,5 +1,29 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.38.0](https://github.com/tqdm/tqdm/releases/tag/v4.38.0) <small><small>(2019-11-09)</small></small>
+
+- support `lock_args` for e.g. non-blocking intermediate writes ([#838] -> [#839])
+  + use `self.refresh()` in more places
+  + add and update performance tests
+  + support args for `TqdmDefaultWriteLock.acquire()`
+- fix colorama on win ([#678], [#764])
+- framework updates
+  + CI cleanup
+    * move to stages (check/test/deploy)
+    * auto deploy notes
+    * deploy only on parent repo
+    * separate docker deploy
+  + update documentation sync/generation
+- update examples
+- update documentation
+- add and update tests
+- misc tidy and linting
+
+[#838]: https://github.com/tqdm/tqdm/issues/838
+[#839]: https://github.com/tqdm/tqdm/issues/839
+[#678]: https://github.com/tqdm/tqdm/issues/678
+[#764]: https://github.com/tqdm/tqdm/issues/764
+
 ## [v4.37.0](https://github.com/tqdm/tqdm/releases/tag/v4.37.0) <small><small>(2019-10-31)</small></small>
 
 - potential future pandas fix ([#824])
