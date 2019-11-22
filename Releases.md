@@ -1,5 +1,29 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.39.0](https://github.com/tqdm/tqdm/releases/tag/v4.39.0) <small><small>(2019-11-22)</small></small>
+
+- add `pandas` builtin operations check ([#843] <- [#697])
+- avoid unnecessary `dedent` ([#837])
+- remove unneeded bar logic
+- misc code tidy
+- update documentation
+  + document default argument overriding ([#370])
+  + add missing `isatty()` ([#713])
+  + update badges
+  + add code of conduct
+- update framework
+  + clean CI stages
+  + update CI default `py3.6` => `py3.7`
+  + automate snap releases ([#686] <- [#685])
+
+[#843]: https://github.com/tqdm/tqdm/issues/843
+[#697]: https://github.com/tqdm/tqdm/issues/697
+[#837]: https://github.com/tqdm/tqdm/issues/837
+[#370]: https://github.com/tqdm/tqdm/issues/370
+[#713]: https://github.com/tqdm/tqdm/issues/713
+[#686]: https://github.com/tqdm/tqdm/issues/686
+[#685]: https://github.com/tqdm/tqdm/issues/685
+
 ## [v4.38.0](https://github.com/tqdm/tqdm/releases/tag/v4.38.0) <small><small>(2019-11-09)</small></small>
 
 - support `lock_args` for e.g. non-blocking intermediate writes ([#838] -> [#839])
