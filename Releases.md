@@ -1,5 +1,45 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.40.2](https://github.com/tqdm/tqdm/releases/tag/v4.40.2) <small><small>(2019-12-11)</small></small>
+
+- fix `pandas` unhashable func ([#862] -> [#863])
+  + add tests
+
+[#862]: https://github.com/tqdm/tqdm/issues/862
+[#863]: https://github.com/tqdm/tqdm/issues/863
+
+## [v4.40.1](https://github.com/tqdm/tqdm/releases/tag/v4.40.1) <small><small>(2019-12-11)</small></small>
+
+- fix floating point imprecision raising errors ([#859])
+- fix auto gh releases ([travis-ci/dpl#914](https://github.com/travis-ci/dpl/issues/914))
+- update CONTRIBUTING ([#84 (comment)](https://github.com/tqdm/tqdm/issues/84#issuecomment-167516992))
+
+[#859]: https://github.com/tqdm/tqdm/issues/859
+
+## [v4.40.0](https://github.com/tqdm/tqdm/releases/tag/v4.40.0) <small><small>(2019-12-01)</small></small>
+
+- officially support `float` for `n` and `total` ([#802])
+  + `notebook`: use `FloatProgress` <= `IntProgress` ([#471], [#456])
+  + allow imprecision (`n <= total + epsilon`) ([#849])
+- fix unicode bar format arguments ([#803] -> [#851])
+- add `contrib` submodule ([#815])
+- add `wrapattr`, `utils.CallbackIOWrapper`, `contrib.DummyTqdmFile` ([#84] -> [#844])
+- update tests
+- update documentation
+- tidy automatic `snap` deployments
+- minor doc update ([#854])
+
+[#802]: https://github.com/tqdm/tqdm/issues/802
+[#471]: https://github.com/tqdm/tqdm/issues/471
+[#456]: https://github.com/tqdm/tqdm/issues/456
+[#849]: https://github.com/tqdm/tqdm/issues/849
+[#803]: https://github.com/tqdm/tqdm/issues/803
+[#851]: https://github.com/tqdm/tqdm/issues/851
+[#815]: https://github.com/tqdm/tqdm/issues/815
+[#84]: https://github.com/tqdm/tqdm/issues/84
+[#844]: https://github.com/tqdm/tqdm/issues/844
+[#854]: https://github.com/tqdm/tqdm/issues/854
+
 ## [v4.39.0](https://github.com/tqdm/tqdm/releases/tag/v4.39.0) <small><small>(2019-11-22)</small></small>
 
 - add `pandas` builtin operations check ([#843] <- [#697])
