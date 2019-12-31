@@ -15,18 +15,18 @@ Here, have some impressive background:
 - over 20 million downloads (`pypinfo` for `tqdm>=2.0.0`) which is *half as much as* `matplotlib`
     + (PyPI Downloads: ![tqdm](https://img.shields.io/pypi/dm/tqdm.svg?label=tqdm) vs
       ![matplotlib](https://img.shields.io/pypi/dm/matplotlib.svg?label=matplotlib))
-- [~377k code inclusions](https://github.com/search?q=tqdm&type=Code)
-    + [~38k dependent repos](https://github.com/tqdm/tqdm/network/dependents)
-    + ![~9k dependant libraries](https://img.shields.io/librariesio/dependent-repos/pypi/tqdm.svg?label=dependent%20libs&logo=koding&logoColor=white)
-    + [~30 tagged topics](https://github.com/topics/tqdm)
-- [![sourcerank 22](https://img.shields.io/librariesio/sourcerank/pypi/tqdm.svg?logo=koding&logoColor=white)](https://libraries.io/pypi/tqdm) so in the
+- [~677k code inclusions](https://github.com/search?q=tqdm&type=Code)
+    + [~56k dependent repos](https://github.com/tqdm/tqdm/network/dependents)
+    + ![~13k dependant libraries](https://img.shields.io/librariesio/dependent-repos/pypi/tqdm.svg?label=dependent%20libs&logo=koding&logoColor=white)
+    + [~40 tagged topics](https://github.com/topics/tqdm)
+- [![sourcerank 24](https://img.shields.io/librariesio/sourcerank/pypi/tqdm.svg?logo=koding&logoColor=white)](https://libraries.io/pypi/tqdm) so in the
 [world's top 20](https://libraries.io/search?order=desc&platforms=PyPI&sort=rank)
-- [![~11k stars](https://img.shields.io/github/stars/tqdm/tqdm.svg?logo=github&logoColor=white)](https://github.com/tqdm/tqdm/stargazers)
+- [![~13k stars](https://img.shields.io/github/stars/tqdm/tqdm.svg?logo=github&logoColor=white)](https://github.com/tqdm/tqdm/stargazers)
     + [star history](https://star-history.t9t.io/#tqdm/tqdm)
     + [#1 trending on GitHub (Dec 2015)](https://github.com/nihey/trending-history/blob/master/histories/Python.md)
     + [#1 rated `tag:progressbar` on GitHub](https://github.com/topics/progressbar)
 - Estimated cost: ![OpenHub](https://www.openhub.net/p/tqdm/widgets/project_thin_badge?format=gif)
-- [![~740k documentation hits](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&style=social&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif)](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&a=plot&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif&style=social)
+- [![~800k documentation hits](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&style=social&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif)](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&a=plot&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif&style=social)
 
 ### blogs
 
