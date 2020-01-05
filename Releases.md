@@ -1,5 +1,13 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.41.1](https://github.com/tqdm/tqdm/releases/tag/v4.41.1) <small><small>(2020-01-05)</small></small>
+
+- `keras` module tidy and fixes
+  + fix `batch_size=None` ([#869])
+  + add missing `pop('size')`
+
+[#869]: https://github.com/tqdm/tqdm/issues/869
+
 ## [v4.41.0](https://github.com/tqdm/tqdm/releases/tag/v4.41.0) <small><small>(2019-12-20)</small></small>
 
 - trim on `ncols` overflow with ANSI handling ([#850], [#716] <- [#690])
