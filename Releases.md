@@ -1,5 +1,32 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.42.0](https://github.com/tqdm/tqdm/releases/tag/v4.42.0) <small><small>(2020-01-25)</small></small>
+
+- `notebook`: update `disable=None` behaviour ([#880])
+- `tqdm.keras`: support `tensorflow.keras` as well as `keras` ([#885])
+- add `contrib` ([#882])
+  + `tenumerate` ([#840] <- [#480], [#402])
+  + `tzip` <= `zip`
+  + `tmap` <= `map`
+  + add `concurrent` module
+    * `thread_map` <= `concurrent.futures.ThreadPoolExecutor.map`
+    * `process_map` <= `concurrent.futures.ProcessPoolExecutor.map`
+  + add `itertools` module ([#225]) stub
+    * `product`
+- add & update tests
+- add & update documentation
+  + [README](https://github.com/tqdm/tqdm#tqdm)
+  + [examples/](https://github.com/tqdm/tqdm/tree/master/examples)
+- update CI framework
+
+[#880]: https://github.com/tqdm/tqdm/issues/880
+[#885]: https://github.com/tqdm/tqdm/issues/885
+[#882]: https://github.com/tqdm/tqdm/issues/882
+[#840]: https://github.com/tqdm/tqdm/issues/840
+[#480]: https://github.com/tqdm/tqdm/issues/480
+[#402]: https://github.com/tqdm/tqdm/issues/402
+[#225]: https://github.com/tqdm/tqdm/issues/225
+
 ## [v4.41.1](https://github.com/tqdm/tqdm/releases/tag/v4.41.1) <small><small>(2020-01-05)</small></small>
 
 - `keras` module tidy and fixes
