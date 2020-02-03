@@ -1,5 +1,14 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.42.1](https://github.com/tqdm/tqdm/releases/tag/v4.42.1) <small><small>(2020-02-03)</small></small>
+
+- support `pandas==1.0.0` ([#780], [#555])
+- minor metadata updates
+- minor CI test update
+
+[#780]: https://github.com/tqdm/tqdm/issues/780
+[#555]: https://github.com/tqdm/tqdm/issues/555
+
 ## [v4.42.0](https://github.com/tqdm/tqdm/releases/tag/v4.42.0) <small><small>(2020-01-25)</small></small>
 
 - `notebook`: update `disable=None` behaviour ([#880])
