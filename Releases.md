@@ -1,5 +1,23 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.43.0](https://github.com/tqdm/tqdm/releases/tag/v4.43.0) <small><small>(2020-02-19)</small></small>
+
+- fix `notebook` exceptions ([#669] <- [#650])
+  + `set_description()` when `disable=True`
+- `contrib.concurrent`: avoid unnecessary `len(iterable)` ([#893])
+- update documentation
+  + clarify etymology ([#895])
+  + fix minor typo ([#890])
+  + update contributors and years
+- update tests
+- fix CI tests for PRs
+
+[#669]: https://github.com/tqdm/tqdm/issues/669
+[#650]: https://github.com/tqdm/tqdm/issues/650
+[#893]: https://github.com/tqdm/tqdm/issues/893
+[#895]: https://github.com/tqdm/tqdm/issues/895
+[#890]: https://github.com/tqdm/tqdm/issues/890
+
 ## [v4.42.1](https://github.com/tqdm/tqdm/releases/tag/v4.42.1) <small><small>(2020-02-03)</small></small>
 
 - support `pandas==1.0.0` ([#780], [#555])
