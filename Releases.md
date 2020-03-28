@@ -1,5 +1,20 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.44.0](https://github.com/tqdm/tqdm/releases/tag/v4.44.0) <small><small>(2020-03-28)</small></small>
+
+- add automatic `nrows` and expose for manual override ([#918] -> [#924])
+- expose and warn about small `chunksize` in `tqdm.contrib.concurrent.process_map` ([#912])
+- fix py2 file stream comparison ([#727] -> [#730])
+- deprecate `utils._environ_cols_wrapper`
+- add and update tests
+- add documentation
+
+[#918]: https://github.com/tqdm/tqdm/issues/918
+[#924]: https://github.com/tqdm/tqdm/issues/924
+[#912]: https://github.com/tqdm/tqdm/issues/912
+[#727]: https://github.com/tqdm/tqdm/issues/727
+[#730]: https://github.com/tqdm/tqdm/issues/730
+
 ## [v4.43.0](https://github.com/tqdm/tqdm/releases/tag/v4.43.0) <small><small>(2020-02-19)</small></small>
 
 - fix `notebook` exceptions ([#669] <- [#650])
