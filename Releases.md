@@ -1,5 +1,12 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.44.1](https://github.com/tqdm/tqdm/releases/tag/v4.44.1) <small><small>(2020-03-29)</small></small>
+
+- fix `_utils` `ImportError` => `DeprecationWarning` ([#928] <- [#927])
+
+[#928]: https://github.com/tqdm/tqdm/issues/928
+[#927]: https://github.com/tqdm/tqdm/issues/927
+
 ## [v4.44.0](https://github.com/tqdm/tqdm/releases/tag/v4.44.0) <small><small>(2020-03-28)</small></small>
 
 - add automatic `nrows` and expose for manual override ([#918] -> [#924])
