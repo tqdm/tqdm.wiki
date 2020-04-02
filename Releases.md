@@ -1,5 +1,22 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.45.0](https://github.com/tqdm/tqdm/releases/tag/v4.45.0) <small><small>(2020-04-02)</small></small>
+
+- propagate and `close()` on exceptions ([#926] <- [#548])
+- fix nested `clear()`
+- rework nested `close()` ([#930] <- [#924] <- [#918], [#677])
+  + reduces screen flicker/blank space at the cost of ordering
+- update all documentation & demos
+- add and update tests
+- dev framework: add pre-commit helper
+
+[#926]: https://github.com/tqdm/tqdm/issues/926
+[#548]: https://github.com/tqdm/tqdm/issues/548
+[#930]: https://github.com/tqdm/tqdm/issues/930
+[#924]: https://github.com/tqdm/tqdm/issues/924
+[#918]: https://github.com/tqdm/tqdm/issues/918
+[#677]: https://github.com/tqdm/tqdm/issues/677
+
 ## [v4.44.1](https://github.com/tqdm/tqdm/releases/tag/v4.44.1) <small><small>(2020-03-29)</small></small>
 
 - fix `_utils` `ImportError` => `DeprecationWarning` ([#928] <- [#927])
