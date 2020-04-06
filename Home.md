@@ -84,6 +84,6 @@ Here, have some impressive background:
 
 - [PyData 2019 Slides](https://tqdm.github.io/PyData2019/slides.html)
 - [many ports](https://github.com/search?q=tqdm&type=Repositories)
-- music (?)
+- audio accessibility and fun / musical version (sample or MIDI based)
   [robclewley/TqdmAudioRicker](https://github.com/robclewley/TqdmAudioRicker)
 - Want to spread the news? [#247 recognition](https://github.com/tqdm/tqdm/issues/247)
