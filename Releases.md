@@ -1,5 +1,21 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.46.0](https://github.com/tqdm/tqdm/releases/tag/v4.46.0) <small><small>(2020-05-03)</small></small>
+
+- add `contrib.telegram` [#949] <- [#948]
+- add `bash` tab completion and `--comppath` [#946], [#947] <- [#858]
+- fix exception safety in `external_write_mode` [#940]
+- add `requests` examples ([#242])
+- update documentation
+
+[#949]: https://github.com/tqdm/tqdm/issues/949
+[#948]: https://github.com/tqdm/tqdm/issues/948
+[#946]: https://github.com/tqdm/tqdm/issues/946
+[#947]: https://github.com/tqdm/tqdm/issues/947
+[#858]: https://github.com/tqdm/tqdm/issues/858
+[#940]: https://github.com/tqdm/tqdm/issues/940
+[#242]: https://github.com/tqdm/tqdm/issues/242
+
 ## [v4.45.0](https://github.com/tqdm/tqdm/releases/tag/v4.45.0) <small><small>(2020-04-02)</small></small>
 
 - propagate and `close()` on exceptions ([#926] <- [#548])
