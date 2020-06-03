@@ -1,5 +1,19 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.46.1](https://github.com/tqdm/tqdm/releases/tag/v4.46.1) <small><small>(2020-06-03)</small></small>
+
+- fix missing `sys.setcheckinterval` in py3.9 ([#978])
+- fix `keras.TqdmCallback` compatibility with `tensorflow==2.2.0` ([#979])
+- update documentation
+  + correct `contrib.concurrent` correct `max_workers` ([#977])
+  + drop prominent mention of `xrange` ([#965])
+- minor linting
+
+[#978]: https://github.com/tqdm/tqdm/issues/978
+[#979]: https://github.com/tqdm/tqdm/issues/979
+[#977]: https://github.com/tqdm/tqdm/issues/977
+[#965]: https://github.com/tqdm/tqdm/issues/965
+
 ## [v4.46.0](https://github.com/tqdm/tqdm/releases/tag/v4.46.0) <small><small>(2020-05-03)</small></small>
 
 - add `contrib.telegram` [#949] <- [#948]
