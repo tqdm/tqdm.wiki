@@ -1,5 +1,33 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.47.0](https://github.com/tqdm/tqdm/releases/tag/v4.47.0) <small><small>(2020-06-28)</small></small>
+
+- add `contrib.discord` (similar to `contrib.telegram`) ([#976])
+- add `contrib.bells` to auto-enable all extras
+- add `contrib.utils_worker` for common slow tasks (e.g. web I/O)
+  + fix lazy large memory usage & discard unsent messages (unprocessed tasks)
+- fix slow notebook imports ([#955] <- [#709])
+- fix `gui` `TypeError` on unknown `len()` ([#971])
+- misc documentation/error message updates
+  + more succinct ImportError on missing `ipywidgets` ([#872])
+  + fix broken/deprecated link ([#981])
+  + add inline usage for `contrib.discord` and `contrib.telegram`
+- misc framework updates
+  + add official `py3.8` support ([#986])
+  + fix `snap` builds
+
+![contrib.discord](https://user-images.githubusercontent.com/10780059/82755091-62374c80-9dc9-11ea-88bb-fd8cafe854ff.png)
+
+![contrib.telegram](https://github.com/ermakovpetr/tg_tqdm/blob/master/tg_tqdm_how_it_work.gif?raw=true)
+
+[#976]: https://github.com/tqdm/tqdm/issues/976
+[#955]: https://github.com/tqdm/tqdm/issues/955
+[#709]: https://github.com/tqdm/tqdm/issues/709
+[#971]: https://github.com/tqdm/tqdm/issues/971
+[#872]: https://github.com/tqdm/tqdm/issues/872
+[#981]: https://github.com/tqdm/tqdm/issues/981
+[#986]: https://github.com/tqdm/tqdm/issues/986
+
 ## [v4.46.1](https://github.com/tqdm/tqdm/releases/tag/v4.46.1) <small><small>(2020-06-03)</small></small>
 
 - fix missing `sys.setcheckinterval` in py3.9 ([#978])
