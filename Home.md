@@ -12,21 +12,21 @@ Here, have some impressive background:
 
 ### stats
 
-- over 20 million downloads (`pypinfo` for `tqdm>=2.0.0`) which is *half as much as* `matplotlib`
+- over 130 million downloads (`pypinfo` for `tqdm>=2.0.0`) which is *half as much as* `matplotlib`
     + (PyPI Downloads: ![tqdm](https://img.shields.io/pypi/dm/tqdm.svg?label=tqdm) vs
       ![matplotlib](https://img.shields.io/pypi/dm/matplotlib.svg?label=matplotlib))
-- [~677k code inclusions](https://github.com/search?q=tqdm&type=Code)
-    + [~56k dependent repos](https://github.com/tqdm/tqdm/network/dependents)
+- [~1M code inclusions](https://github.com/search?q=tqdm&type=Code)
+    + [~83k dependent repos](https://github.com/tqdm/tqdm/network/dependents)
     + ![~13k dependant libraries](https://img.shields.io/librariesio/dependent-repos/pypi/tqdm.svg?label=dependent%20libs&logo=koding&logoColor=white)
     + [~40 tagged topics](https://github.com/topics/tqdm)
 - [![sourcerank 24](https://img.shields.io/librariesio/sourcerank/pypi/tqdm.svg?logo=koding&logoColor=white)](https://libraries.io/pypi/tqdm) so in the
-[world's top 20](https://libraries.io/search?order=desc&platforms=PyPI&sort=rank)
-- [![~13k stars](https://img.shields.io/github/stars/tqdm/tqdm.svg?logo=github&logoColor=white)](https://github.com/tqdm/tqdm/stargazers)
+[world's top 25](https://libraries.io/search?order=desc&platforms=PyPI&sort=rank)
+- [![~15k stars](https://img.shields.io/github/stars/tqdm/tqdm.svg?logo=github&logoColor=white)](https://github.com/tqdm/tqdm/stargazers)
     + [star history](https://star-history.t9t.io/#tqdm/tqdm)
     + [#1 trending on GitHub (Dec 2015)](https://github.com/nihey/trending-history/blob/master/histories/Python.md)
     + [#1 rated `tag:progressbar` on GitHub](https://github.com/topics/progressbar)
 - Estimated cost: ![OpenHub](https://www.openhub.net/p/tqdm/widgets/project_thin_badge?format=gif)
-- [![~800k documentation hits](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&style=social&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif)](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&a=plot&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif&style=social)
+- [![~1M documentation hits](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&style=social&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif)](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&a=plot&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif&style=social)
 
 ### blogs
 
@@ -79,6 +79,8 @@ Here, have some impressive background:
   the study of the iterated prisoner's dilemma". Journal of Open Research
   Software. 4. [doi:10.5334/jors.125](https://doi.org/10.5334/jors.125). ISSN
   2049-9647.
+
+... and many, many more. See e.g. <https://www.oreilly.com/search/?query=tqdm>.
 
 ### misc
 
