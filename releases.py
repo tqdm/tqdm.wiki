@@ -15,6 +15,7 @@ Options:
   -o OUT, --output OUT        : output file
       re.sub(r'\W', '_', <repo>).FMT will be (re)written to disk
   -d TYPE, --downloads TYPE   : Download links type [default: none]|full|ext
+      N.B.: `ext` also doubles list indentation for other markdown flavours
   --log LVL      : logging level [default: INFO]
 """
 from __future__ import print_function
@@ -34,10 +35,12 @@ __licence__ = "MPLv2.0"
 __license__ = __licence__
 
 
+log = logging.getLogger(__name__)
 RE_NW = re.compile(r"\W+")
 RE_ISSUES = re.compile(r"(?<!\[)(#)([\d]+)(?![\]\d])", flags=re.M)
 RE_ISSUES_EXT = re.compile(
     r"(?<!\[)([\w-]+\/[\w-]+)(#)([\d]+)(?![\]\d])", flags=re.M)
+RE_BULLET = re.compile(r"^( +)([-+*] )", flags=re.M)
 
 
 def urlread_auth(url, login=None, decode=True):
@@ -77,6 +80,9 @@ def format_release(data, repo, assets='none'):
              "https://github.com/{i[0]}/issues/{i[2]}").format(i=i)
             for i in issues)
     assets = assets.lower()
+    if assets == "ext":
+        log.debug("ext: also doubling list indentation")
+        data["body"] = RE_BULLET.sub(r"\1\1\2", data["body"])
     if assets != 'none':
         assets = "|".join([
             "[{name}]({browser_download_url})".format(
@@ -93,7 +99,6 @@ def format_release(data, repo, assets='none'):
 
 
 def run(args):
-    log = logging.getLogger(__name__)
     eg_link = args.url or \
         "https://api.github.com/repos/{REPO}/releases?page="
 
@@ -135,7 +140,6 @@ def main():
     logging.basicConfig(
         level=getattr(logging, args.log, logging.INFO),
         format="%(levelname)s:%(module)s:%(lineno)d:%(message)s")
-    log = logging.getLogger(__name__)
     log.debug(args)
     return run(args) or 0
 
