@@ -1,5 +1,9 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.48.2](https://github.com/tqdm/tqdm/releases/tag/v4.48.2) <small><small>(2020-08-03)</small></small>
+
+- fix `notebook` formatting
+
 ## [v4.48.1](https://github.com/tqdm/tqdm/releases/tag/v4.48.1) <small><small>(2020-08-03)</small></small>
 
 - fix ANSI escape codes breaking `tqdm.write` ([#692], [#777])
