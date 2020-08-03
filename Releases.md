@@ -1,5 +1,28 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.48.1](https://github.com/tqdm/tqdm/releases/tag/v4.48.1) <small><small>(2020-08-03)</small></small>
+
+- fix ANSI escape codes breaking `tqdm.write` ([#692], [#777])
+- fix long-lived strongref ([#1007], https://bugs.python.org/issue39093)
+- fix cli `--version` crash on missing `git/refs/heads` ([#635])
+- fix `contrib.tenumerate` ignoring `total` ([#1017])
+- fix potential deep => shallow `kwargs` copy issues
+- improve `notebook` display for unknown `total` ([#1015])
+- make `asyncio` inherit from `std` rather than `auto`
+- make `auto` multi-inherit from `autonotebook`, `asyncio` on Python3.5+
+- misc documentation & examples updates
+  + mention `docker-compose` requirements ([#771])
+- misc linting & tidy
+- misc minor testing framework updates
+
+[#692]: https://github.com/tqdm/tqdm/issues/692
+[#777]: https://github.com/tqdm/tqdm/issues/777
+[#1007]: https://github.com/tqdm/tqdm/issues/1007
+[#635]: https://github.com/tqdm/tqdm/issues/635
+[#1017]: https://github.com/tqdm/tqdm/issues/1017
+[#1015]: https://github.com/tqdm/tqdm/issues/1015
+[#771]: https://github.com/tqdm/tqdm/issues/771
+
 ## [v4.48.0](https://github.com/tqdm/tqdm/releases/tag/v4.48.0) <small><small>(2020-07-16)</small></small>
 
 - add `tqdm.asyncio` ([#1004], [#772], [#91] <- [#65])
