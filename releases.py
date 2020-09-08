@@ -1,4 +1,5 @@
 #!/usr/bin/env python
+# -*- coding: utf-8 -*-
 r"""Get releases for a GitHub repository via its API.
 
 Usage:
@@ -41,23 +42,23 @@ RE_ISSUES_EXT = re.compile(
     r"(?<!\[)([\w-]+\/[\w-]+)(#)([\d]+)(?![\]\d])", flags=re.M)
 RE_BULLET = re.compile(r"^( +)([-+*] )", flags=re.M)
 EMOJI_CLASSES = [
-    (":" + c + ": ", re.compile("\\b(" + r + ")\\b", flags=re.I))
+    (c + " ", re.compile("\\b(" + r + ")\\b", flags=re.I))
     for c, r in [
-        ("zap", "overhead|speed|perf(ormance)|time|optim(al|ise)"),  # perf
-        ("tada", "(expose|create)d?|new|(add|improv)(e(d|ments)?)?|support"),  # add
-        ("adhesive_bandage", "(bug)?fix(e[sd])?"),  # fix
-        ("warning", "deprecated?|warn(ing)?"),  # break
-        ("hammer_and_pick",  "re(work|factor)(ing)?|architecture"),  # mod
-        ("broom", "clean|tidy|lint(ing)?|remove"),  # tidy
-        ("hammer_and_wrench", (  # misc
+        ("⚡", "overhead|speed|perf(ormance)|time|optim(al|ise)"),  # perf
+        ("🧯", "(bug)?fix(e[sd])?"),  # fix
+        ("⚠️", "deprecated?|warn(ing)?"),  # break
+        ("⚒",  "re(work|factor)(ing)?|architecture"),  # mod
+        ("🧹", "clean|tidy|lint(ing)?|remove"),  # tidy
+        ("🛠", (  # misc
             "framework|verbos(e|ity)|log(g(ing|er)?)?"
             "|deploy(ments?|ing)?|maintenance|ci")),
-        ("blue_book", (  # doc
+        ("📘", (  # doc
             "doc(s?|uments?|umentation)|examples?|readme|contributi(ng|ons?)"
             "|licen[sc]e|metadata|badges?|logos?|pages?|demo(nstrations?|s?)?")),
-        ("construction", "safe(ty|r)?|secur(e|ity)"),  # safety
-        ("mag", "test(s|ing)?"),  # test
-        ("hammer", ".+"),  # default
+        ("⛑", "safe(ty|r)?|secur(e|ity)"),  # safety
+        ("🔍", "test(s|ing)?"),  # test
+        ("🎉", "(expose|create)d?|new|(add|improv)(e(d|ments)?)?|support"),  # add
+        ("🔨", ".+"),  # default
     ]]
 
 
