@@ -1,5 +1,31 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.49.0](https://github.com/tqdm/tqdm/releases/tag/v4.49.0) <small><small>(2020-09-12)</small></small>
+
+- 🎉 CLI: add `--tee` ([#1014] <- [#1013])
+- 🎉 CLI: add `--update` and `--update_to` ([#996] <- [#975])
+- 🎉 CLI: add `--null` ([#996])
+- 🔨 CLI: accept `-` instead of `_` in options (e.g. `--update-to`)
+- 🔨 make `update()` return `True` on `display` to ease efficient use of custom callbacks ([#845])
+- 🧯 fix `py>=3` CLI `--delim` encoding error
+- 🧯 fix `py>=3.5` version detection in `tqdm.auto` ([#1029] <- [#1028])
+- 🧯 fix final ETA when using `initial` ([#1021] <- [#689])
+- 📘 update documentation
+  + add & update custom callback examples
+  + improve help formatting of boolean CLI options
+- 🔍 add & update tests
+
+[#1014]: https://github.com/tqdm/tqdm/issues/1014
+[#1013]: https://github.com/tqdm/tqdm/issues/1013
+[#996]: https://github.com/tqdm/tqdm/issues/996
+[#975]: https://github.com/tqdm/tqdm/issues/975
+[#996]: https://github.com/tqdm/tqdm/issues/996
+[#845]: https://github.com/tqdm/tqdm/issues/845
+[#1029]: https://github.com/tqdm/tqdm/issues/1029
+[#1028]: https://github.com/tqdm/tqdm/issues/1028
+[#1021]: https://github.com/tqdm/tqdm/issues/1021
+[#689]: https://github.com/tqdm/tqdm/issues/689
+
 ## [v4.48.2](https://github.com/tqdm/tqdm/releases/tag/v4.48.2) <small><small>(2020-08-03)</small></small>
 
 - 🧯 fix `notebook` formatting
