@@ -1,5 +1,27 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.50.0](https://github.com/tqdm/tqdm/releases/tag/v4.50.0) <small><small>(2020-09-28)</small></small>
+
+- 🎉 add bar `colour` option ([#1040] <- [#450])
+  + for `notebook` as well as `std`/CLI
+  + plain text as well as hex (e.g. 'green' or '[#00]ff00')
+- 🎉 `notebook` improvements ([#1032] <- [#1031])
+  + split bar description into separate widget
+  + improve `reset()` (handle width and colour)
+- 🧯 fix exceptions when `file` is closed ([#1041], [#1036] <- [#1033])
+- 🔍 add & update tests
+- 📘 minor documentation updates
+- 🔨 move and configure issue/pr templates
+
+[#1040]: https://github.com/tqdm/tqdm/issues/1040
+[#450]: https://github.com/tqdm/tqdm/issues/450
+[#00]: https://github.com/tqdm/tqdm/issues/00
+[#1032]: https://github.com/tqdm/tqdm/issues/1032
+[#1031]: https://github.com/tqdm/tqdm/issues/1031
+[#1041]: https://github.com/tqdm/tqdm/issues/1041
+[#1036]: https://github.com/tqdm/tqdm/issues/1036
+[#1033]: https://github.com/tqdm/tqdm/issues/1033
+
 ## [v4.49.0](https://github.com/tqdm/tqdm/releases/tag/v4.49.0) <small><small>(2020-09-12)</small></small>
 
 - 🎉 CLI: add `--tee` ([#1014] <- [#1013])
