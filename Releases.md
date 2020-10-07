@@ -1,5 +1,19 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.50.1](https://github.com/tqdm/tqdm/releases/tag/v4.50.1) <small><small>(2020-10-07)</small></small>
+
+- 🧯 fix multiprocessing lock creation leak ([#982], [#936], [#759])
+  + fixes [#617] which introduced this bug (v4.29.0, released 2019-01-06, undiagnosed until now) where multiple threads could concurrently create and append process locks to a global list, then try to release them without first acquiring :imp:
+- ⚡ major test overhaul: fix, update, and speed up
+- 🛠 misc CI framework updates
+- 🧹 code linting
+- 🧹 minor documentation tidy
+
+[#982]: https://github.com/tqdm/tqdm/issues/982
+[#936]: https://github.com/tqdm/tqdm/issues/936
+[#759]: https://github.com/tqdm/tqdm/issues/759
+[#617]: https://github.com/tqdm/tqdm/issues/617
+
 ## [v4.50.0](https://github.com/tqdm/tqdm/releases/tag/v4.50.0) <small><small>(2020-09-28)</small></small>
 
 - 🎉 add bar `colour` option ([#1040] <- [#450])
