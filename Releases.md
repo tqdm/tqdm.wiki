@@ -1,5 +1,17 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.50.2](https://github.com/tqdm/tqdm/releases/tag/v4.50.2) <small><small>(2020-10-08)</small></small>
+
+- 🧯 fixed `platform.system()` causing `fork()` warnings ([#691])
+- 🧯 fixed `contrib.concurrent.process_map` pickling error with `threading.RLock` ([#920])
+- 📘 updated documentation & examples
+- 🛠 updated CI framework
+- 🔍 updated tests
+- 🧹 misc code tidy
+
+[#691]: https://github.com/tqdm/tqdm/issues/691
+[#920]: https://github.com/tqdm/tqdm/issues/920
+
 ## [v4.50.1](https://github.com/tqdm/tqdm/releases/tag/v4.50.1) <small><small>(2020-10-07)</small></small>
 
 - 🧯 fix multiprocessing lock creation leak ([#982], [#936], [#759])
