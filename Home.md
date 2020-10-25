@@ -12,13 +12,13 @@ Here, have some impressive background:
 
 ### stats
 
-- over 130 million downloads (`pypinfo` for `tqdm>=2.0.0`) which is *half as much as* `matplotlib`
-    + (PyPI Downloads: ![tqdm](https://img.shields.io/pypi/dm/tqdm.svg?label=tqdm) vs
+- over [190 million downloads](./Download-Stats)
+    + (PyPI Downloads: ![tqdm](https://img.shields.io/pypi/dm/tqdm.svg?label=tqdm) versus
       ![matplotlib](https://img.shields.io/pypi/dm/matplotlib.svg?label=matplotlib))
 - [~1M code inclusions](https://github.com/search?q=tqdm&type=Code)
-    + [~83k dependent repos](https://github.com/tqdm/tqdm/network/dependents)
+    + [~115k dependent repos](https://github.com/tqdm/tqdm/network/dependents)
     + ![~13k dependant libraries](https://img.shields.io/librariesio/dependent-repos/pypi/tqdm.svg?label=dependent%20libs&logo=koding&logoColor=white)
-    + [~40 tagged topics](https://github.com/topics/tqdm)
+    + [~52 tagged topics](https://github.com/topics/tqdm)
 - [![sourcerank 24](https://img.shields.io/librariesio/sourcerank/pypi/tqdm.svg?logo=koding&logoColor=white)](https://libraries.io/pypi/tqdm) so in the
 [world's top 25](https://libraries.io/search?order=desc&platforms=PyPI&sort=rank)
 - [![~15k stars](https://img.shields.io/github/stars/tqdm/tqdm.svg?logo=github&logoColor=white)](https://github.com/tqdm/tqdm/stargazers)
