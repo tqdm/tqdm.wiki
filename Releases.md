@@ -1,5 +1,29 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.52.0](https://github.com/tqdm/tqdm/releases/tag/v4.52.0) <small><small>(2020-11-16)</small></small>
+
+- 🔨 allow delaying `display()` to a different notebook cell ([#1059] <- [#909], [#954])
+  + add `notebook` argument `display=True` (use `display=False` with `display(tqdm_object.container)`)
+  + add `keras.TqdmCallback` support for initialiser arguments (use `display=False` with `tqdm_callback_object.display()`) ([#1059] <- [#1065])
+  + add documentation
+- 🛠 add CI on windows ([#507])
+- 🛠 enable CI on OSX
+- 🛠 migrate CI Travis => GHA
+  + add tests for MacOS & Windows
+  + add tests for py3.9 ([#1073])
+  + update documentation
+- 🔨 minify docker build
+- 🔍 update tests
+- 🧹 misc tidy
+
+[#1059]: https://github.com/tqdm/tqdm/issues/1059
+[#909]: https://github.com/tqdm/tqdm/issues/909
+[#954]: https://github.com/tqdm/tqdm/issues/954
+[#1059]: https://github.com/tqdm/tqdm/issues/1059
+[#1065]: https://github.com/tqdm/tqdm/issues/1065
+[#507]: https://github.com/tqdm/tqdm/issues/507
+[#1073]: https://github.com/tqdm/tqdm/issues/1073
+
 ## [v4.51.0](https://github.com/tqdm/tqdm/releases/tag/v4.51.0) <small><small>(2020-10-25)</small></small>
 
 - 🎉 add `{eta}` datetime `bar_format` argument ([#1055] <- [#1051])
