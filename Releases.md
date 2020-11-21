@@ -1,5 +1,32 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.53.0](https://github.com/tqdm/tqdm/releases/tag/v4.53.0) <small><small>(2020-11-21)</small></small>
+
+- 🔨 provide `get_new()` helper for mixed subclasses in nested mode ([#509])
+- 🧯 fix nested `asyncio` ([#1074])
+  + document async `break` hazard
+- 🔍 add tests
+- 🔨 drop py2.6/3.2/3.3 and distutils (no longer tested)
+  + drop py2.6 ([#502] <- [#620], [#127])
+  + drop `distutils` in favour of `setuptools`/`setup.cfg` ([#723], [#721])
+- 🛠 CI framework overhaul
+  + drop appveyor (Windows already tested by GHA)
+  + skip `devel` PRs
+  + automate linting comments on failure
+- 🔨 use `setuptools_scm` ([#722])
+  + fix & update tests
+  + fix & upgrade snap build
+  + update CONTRIBUTING docs
+
+[#509]: https://github.com/tqdm/tqdm/issues/509
+[#1074]: https://github.com/tqdm/tqdm/issues/1074
+[#502]: https://github.com/tqdm/tqdm/issues/502
+[#620]: https://github.com/tqdm/tqdm/issues/620
+[#127]: https://github.com/tqdm/tqdm/issues/127
+[#723]: https://github.com/tqdm/tqdm/issues/723
+[#721]: https://github.com/tqdm/tqdm/issues/721
+[#722]: https://github.com/tqdm/tqdm/issues/722
+
 ## [v4.52.0](https://github.com/tqdm/tqdm/releases/tag/v4.52.0) <small><small>(2020-11-16)</small></small>
 
 - 🔨 allow delaying `display()` to a different notebook cell ([#1059] <- [#909], [#954])
