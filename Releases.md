@@ -1,5 +1,14 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.54.0](https://github.com/tqdm/tqdm/releases/tag/v4.54.0) <small><small>(2020-11-27)</small></small>
+
+- 🔨 get rid of `get_new` ([#1085] <- [#1084], [#509])
+- 🛠 minor CI framework optimisations
+
+[#1085]: https://github.com/tqdm/tqdm/issues/1085
+[#1084]: https://github.com/tqdm/tqdm/issues/1084
+[#509]: https://github.com/tqdm/tqdm/issues/509
+
 ## [v4.53.0](https://github.com/tqdm/tqdm/releases/tag/v4.53.0) <small><small>(2020-11-21)</small></small>
 
 - 🔨 provide `get_new()` helper for mixed subclasses in nested mode ([#509])
