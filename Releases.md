@@ -1,5 +1,15 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.54.1](https://github.com/tqdm/tqdm/releases/tag/v4.54.1) <small><small>(2020-12-05)</small></small>
+
+- 🔨 drop `py3.4` (no longer tested) ([#1091])
+- 🛠 misc CI updates ([#1091])
+  + update `snap` build & deploy method
+  + bot releases
+
+[#1091]: https://github.com/tqdm/tqdm/issues/1091
+[#1091]: https://github.com/tqdm/tqdm/issues/1091
+
 ## [v4.54.0](https://github.com/tqdm/tqdm/releases/tag/v4.54.0) <small><small>(2020-11-27)</small></small>
 
 - 🔨 get rid of `get_new` ([#1085] <- [#1084], [#509])
