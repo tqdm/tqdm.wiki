@@ -1,5 +1,34 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.55.0](https://github.com/tqdm/tqdm/releases/tag/v4.55.0) <small><small>(2020-12-25)</small></small>
+
+- 🧯 fix ASCII notebook export ([#937], [#1035], [#1098])
+- 🧯 fix notebook gui-mode extra spaces ([#433], [#479], [#550], [#935])
+- 🔨 better ETA for early iterations ([#1101])
+- 🔨 better ETA for wildly varying iteration rates ([#1102])
+- 🔨 update submodule inheritance
+  + `tqdm.gui`
+  + `tqdm.notebook`
+  + `tqdm.contrib.telegram`
+  + `tqdm.contrib.discord`
+- 📘 documentation updates
+- 🔨 misc code optimisations
+- 🔍 add tests
+- 🛠 framework updates
+  + build
+  + CI & test
+- 🧹 misc code linting/formatting
+
+[#937]: https://github.com/tqdm/tqdm/issues/937
+[#1035]: https://github.com/tqdm/tqdm/issues/1035
+[#1098]: https://github.com/tqdm/tqdm/issues/1098
+[#433]: https://github.com/tqdm/tqdm/issues/433
+[#479]: https://github.com/tqdm/tqdm/issues/479
+[#550]: https://github.com/tqdm/tqdm/issues/550
+[#935]: https://github.com/tqdm/tqdm/issues/935
+[#1101]: https://github.com/tqdm/tqdm/issues/1101
+[#1102]: https://github.com/tqdm/tqdm/issues/1102
+
 ## [v4.54.1](https://github.com/tqdm/tqdm/releases/tag/v4.54.1) <small><small>(2020-12-05)</small></small>
 
 - 🔨 drop `py3.4` (no longer tested) ([#1091])
