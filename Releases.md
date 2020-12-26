@@ -4,15 +4,15 @@
 
 - 🧯 fix ASCII notebook export ([#937], [#1035], [#1098])
 - 🧯 fix notebook gui-mode extra spaces ([#433], [#479], [#550], [#935])
-- 🔨 better ETA for early iterations ([#1101])
-- 🔨 better ETA for wildly varying iteration rates ([#1102])
+- 🎉 better ETA for early iterations ([#1101])
+- 🎉 better ETA for wildly varying iteration rates ([#1102])
 - 🔨 update submodule inheritance
   + `tqdm.gui`
   + `tqdm.notebook`
   + `tqdm.contrib.telegram`
   + `tqdm.contrib.discord`
 - 📘 documentation updates
-- 🔨 misc code optimisations
+- ⚡ misc code optimisations
 - 🔍 add tests
 - 🛠 framework updates
   + build
@@ -31,7 +31,7 @@
 
 ## [v4.54.1](https://github.com/tqdm/tqdm/releases/tag/v4.54.1) <small><small>(2020-12-05)</small></small>
 
-- 🔨 drop `py3.4` (no longer tested) ([#1091])
+- ⚠️ drop `py3.4` (no longer tested) ([#1091])
 - 🛠 misc CI updates ([#1091])
   + update `snap` build & deploy method
   + bot releases
@@ -42,7 +42,7 @@
 ## [v4.54.0](https://github.com/tqdm/tqdm/releases/tag/v4.54.0) <small><small>(2020-11-27)</small></small>
 
 - 🔨 get rid of `get_new` ([#1085] <- [#1084], [#509])
-- 🛠 minor CI framework optimisations
+- ⚡ minor CI framework optimisations
 
 [#1085]: https://github.com/tqdm/tqdm/issues/1085
 [#1084]: https://github.com/tqdm/tqdm/issues/1084
@@ -50,11 +50,11 @@
 
 ## [v4.53.0](https://github.com/tqdm/tqdm/releases/tag/v4.53.0) <small><small>(2020-11-21)</small></small>
 
-- 🔨 provide `get_new()` helper for mixed subclasses in nested mode ([#509])
+- 🎉 provide `get_new()` helper for mixed subclasses in nested mode ([#509])
 - 🧯 fix nested `asyncio` ([#1074])
   + document async `break` hazard
 - 🔍 add tests
-- 🔨 drop py2.6/3.2/3.3 and distutils (no longer tested)
+- ⚠️ drop py2.6/3.2/3.3 and distutils (no longer tested)
   + drop py2.6 ([#502] <- [#620], [#127])
   + drop `distutils` in favour of `setuptools`/`setup.cfg` ([#723], [#721])
 - 🛠 CI framework overhaul
@@ -1143,7 +1143,7 @@ Related to:
 ## [v4.17.1](https://github.com/tqdm/tqdm/releases/tag/v4.17.1) <small><small>(2017-09-26)</small></small>
 
 - 🔨 initialise `n` even when disabled ([#438])
-- 🔨 better unicode detection ([#437])
+- 🎉 better unicode detection ([#437])
 - 🧯 `__repr__()` bugfix ([#441])
 
 [#438]: https://github.com/tqdm/tqdm/issues/438
@@ -1291,7 +1291,7 @@ Officially support Python 3.6, addressing [#333]
 
 - 🧯 fix maxinterval to adjust miniters to mininterval [#249]
 - 🧯 minor bugfixes (eg [#288])
-- 🔍 misc optimisations, unit tests, and benchmarks (eg [#298])
+- ⚡ misc optimisations, unit tests, and benchmarks (eg [#298])
 - 📘 documentation updates
 
 [#249]: https://github.com/tqdm/tqdm/issues/249
@@ -1310,7 +1310,7 @@ Officially support Python 3.6, addressing [#333]
 - 🧯 misc fixes
 - 📘 documentation
 - 🔍 unit tests
-- 🧯 optimisations, style fixes
+- ⚡ optimisations, style fixes
 - 📘 codacy badge
 - ⚠️ safety and warning suppression
 - 🔨 ignore coverall failures ([#283])

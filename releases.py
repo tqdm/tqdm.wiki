@@ -44,9 +44,9 @@ RE_BULLET = re.compile(r"^( +)([-+*] )", flags=re.M)
 EMOJI_CLASSES = [
     (c + " ", re.compile("\\b(" + r + ")\\b", flags=re.I))
     for c, r in [
-        ("⚡", "overhead|speed|perf(ormance)|time|optim(al|ise)"),  # perf
+        ("⚡", "overhead|speed|perf(ormance)|time|optim(al|is(e|ations?))"),  # perf
         ("🧯", "(bug)?fix(e[sd])?"),  # fix
-        ("⚠️", "deprecated?|warn(ing)?"),  # break
+        ("⚠️", "deprecated?|warn(ing)?|drop"),  # break
         ("⚒",  "re(work|factor)(ing)?|architecture"),  # mod
         ("🧹", "clean|tidy|lint(ing)?|remove"),  # tidy
         ("🛠", (  # misc
@@ -57,7 +57,7 @@ EMOJI_CLASSES = [
             "|licen[sc]e|metadata|badges?|logos?|pages?|demo(nstrations?|s?)?")),
         ("⛑", "safe(ty|r)?|secur(e|ity)"),  # safety
         ("🔍", "test(s|ing)?"),  # test
-        ("🎉", "(expose|create)d?|new|(add|improv)(e(d|ments)?)?|support"),  # add
+        ("🎉", "(expose|create)d?|new|(add|improv)(e(d|ments)?)?|support|provide|better"),  # add
         ("🔨", ".+"),  # default
     ]]
 
