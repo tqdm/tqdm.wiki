@@ -1,5 +1,12 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.55.1](https://github.com/tqdm/tqdm/releases/tag/v4.55.1) <small><small>(2021-01-02)</small></small>
+
+- 🧯 fix `(Rolling|Expanding).progress_apply()` on `pandas==1.2.0` ([#1106])
+- 📘 minor documentation updates
+
+[#1106]: https://github.com/tqdm/tqdm/issues/1106
+
 ## [v4.55.0](https://github.com/tqdm/tqdm/releases/tag/v4.55.0) <small><small>(2020-12-25)</small></small>
 
 - 🧯 fix ASCII notebook export ([#937], [#1035], [#1098])
