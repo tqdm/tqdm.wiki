@@ -1,5 +1,25 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.55.2](https://github.com/tqdm/tqdm/releases/tag/v4.55.2) <small><small>(2021-01-09)</small></small>
+
+- 🔍 update tests ([#1108])
+  + make pre-commit `pytest` quicker
+  + switch pre-commit from `make` to `python`
+  + add and update (auto) formatters & CI ([#1108], [#1093])
+- 📘 update contributing guidelines ([#1108])
+  + fix formatting
+  + test dependencies ([#1109])
+- 🔨 update `.gitignore`
+- 🧯 fix (auto & manual) formatting
+- 🧯 fix minor detected bugs
+- 🛠 misc build/CI framework upgrades
+
+[#1108]: https://github.com/tqdm/tqdm/issues/1108
+[#1108]: https://github.com/tqdm/tqdm/issues/1108
+[#1093]: https://github.com/tqdm/tqdm/issues/1093
+[#1108]: https://github.com/tqdm/tqdm/issues/1108
+[#1109]: https://github.com/tqdm/tqdm/issues/1109
+
 ## [v4.55.1](https://github.com/tqdm/tqdm/releases/tag/v4.55.1) <small><small>(2021-01-02)</small></small>
 
 - 🧯 fix `(Rolling|Expanding).progress_apply()` on `pandas==1.2.0` ([#1106])
