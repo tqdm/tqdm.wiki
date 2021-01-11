@@ -1,5 +1,16 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.56.0](https://github.com/tqdm/tqdm/releases/tag/v4.56.0) <small><small>(2021-01-11)</small></small>
+
+- 🎉 add `tqdm.tk` ([#1006])
+- 🎉 add `tqdm.rich`
+- 🎉 minor formatting improvements for `tqdm.gui`
+- 🧯 fix `display()` inheritance/override
+- 🔍 add tests
+- 📘 add documentation
+
+[#1006]: https://github.com/tqdm/tqdm/issues/1006
+
 ## [v4.55.2](https://github.com/tqdm/tqdm/releases/tag/v4.55.2) <small><small>(2021-01-09)</small></small>
 
 - 🔍 update tests ([#1108])
