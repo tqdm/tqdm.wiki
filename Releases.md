@@ -1,5 +1,20 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.56.1](https://github.com/tqdm/tqdm/releases/tag/v4.56.1) <small><small>(2021-02-09)</small></small>
+
+- 🧯 fix `repr()` & `format_dict` when disabled ([#1113] <- [#624])
+- 🔨 rename `__repr__()` => `__str__()`
+- 📘 minor documentation updates﻿ ([#1113])
+  + fix Binder demo notebook ([#1119])
+  + remove explicit Dockerfile
+  + move some images to external repo
+- 🔍 add & update tests
+
+[#1113]: https://github.com/tqdm/tqdm/issues/1113
+[#624]: https://github.com/tqdm/tqdm/issues/624
+[#1113]: https://github.com/tqdm/tqdm/issues/1113
+[#1119]: https://github.com/tqdm/tqdm/issues/1119
+
 ## [v4.56.0](https://github.com/tqdm/tqdm/releases/tag/v4.56.0) <small><small>(2021-01-11)</small></small>
 
 - 🎉 add `tqdm.tk` ([#1006])
