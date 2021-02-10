@@ -1,5 +1,15 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.56.2](https://github.com/tqdm/tqdm/releases/tag/v4.56.2) <small><small>(2021-02-10)</small></small>
+
+- 🧯 fix attribute errors when disabled ([#1126])
+  + `reset()` ([#1125])
+  + `unpause()`
+- 🔍 add tests
+
+[#1126]: https://github.com/tqdm/tqdm/issues/1126
+[#1125]: https://github.com/tqdm/tqdm/issues/1125
+
 ## [v4.56.1](https://github.com/tqdm/tqdm/releases/tag/v4.56.1) <small><small>(2021-02-09)</small></small>
 
 - 🧯 fix `repr()` & `format_dict` when disabled ([#1113] <- [#624])
