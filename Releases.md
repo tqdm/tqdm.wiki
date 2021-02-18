@@ -1,5 +1,21 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.57.0](https://github.com/tqdm/tqdm/releases/tag/v4.57.0) <small><small>(2021-02-18)</small></small>
+
+- 🎉 add line buffering for `DummyTqdmFile` ([#960])
+- 🧯 fix & update demo notebook ([#1127])
+- 🧯 fix py3 urllib examples ([#1127])
+- ⚠️ suppress deprecated `pandas` warnings ([#824], [#1094])
+- 🛠 misc framework updates
+- 🔍 misc tests updates
+- 🧹 misc code tidy
+
+[#960]: https://github.com/tqdm/tqdm/issues/960
+[#1127]: https://github.com/tqdm/tqdm/issues/1127
+[#1127]: https://github.com/tqdm/tqdm/issues/1127
+[#824]: https://github.com/tqdm/tqdm/issues/824
+[#1094]: https://github.com/tqdm/tqdm/issues/1094
+
 ## [v4.56.2](https://github.com/tqdm/tqdm/releases/tag/v4.56.2) <small><small>(2021-02-10)</small></small>
 
 - 🧯 fix attribute errors when disabled ([#1126])
