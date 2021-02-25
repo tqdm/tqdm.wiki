@@ -1,5 +1,17 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.58.0](https://github.com/tqdm/tqdm/releases/tag/v4.58.0) <small><small>(2021-02-25)</small></small>
+
+- 🎉 add start `delay` in seconds ([#836] <- [#1069], [#704])
+- 🔍 add tests
+- 🧹 misc code tidy ([#1130])
+- 📘 misc documentation updates
+
+[#836]: https://github.com/tqdm/tqdm/issues/836
+[#1069]: https://github.com/tqdm/tqdm/issues/1069
+[#704]: https://github.com/tqdm/tqdm/issues/704
+[#1130]: https://github.com/tqdm/tqdm/issues/1130
+
 ## [v4.57.0](https://github.com/tqdm/tqdm/releases/tag/v4.57.0) <small><small>(2021-02-18)</small></small>
 
 - 🎉 add line buffering for `DummyTqdmFile` ([#960])
