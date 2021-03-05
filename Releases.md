@@ -1,5 +1,26 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.59.0](https://github.com/tqdm/tqdm/releases/tag/v4.59.0) <small><small>(2021-03-05)</small></small>
+
+- 🎉 add `tqdm.dask.TqdmCallback` ([#1079], [#279] <- [#278])
+- 🎉 add `asyncio.gather()` ([#1136])
+- 🎉 add basic support for `length_hint` ([#1068])
+- 🔍 add & update tests
+- 📘 misc documentation updates ([#1132])
+  + update contributing guide
+  + update URLs
+  + bash completion: add missing `--delay`
+- 🧹 misc code tidy
+  - add `[notebook]` extra ([#1135])
+
+[#1079]: https://github.com/tqdm/tqdm/issues/1079
+[#279]: https://github.com/tqdm/tqdm/issues/279
+[#278]: https://github.com/tqdm/tqdm/issues/278
+[#1136]: https://github.com/tqdm/tqdm/issues/1136
+[#1068]: https://github.com/tqdm/tqdm/issues/1068
+[#1132]: https://github.com/tqdm/tqdm/issues/1132
+[#1135]: https://github.com/tqdm/tqdm/issues/1135
+
 ## [v4.58.0](https://github.com/tqdm/tqdm/releases/tag/v4.58.0) <small><small>(2021-02-25)</small></small>
 
 - 🎉 add start `delay` in seconds ([#836] <- [#1069], [#704])
