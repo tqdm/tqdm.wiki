@@ -1,5 +1,19 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.60.0](https://github.com/tqdm/tqdm/releases/tag/v4.60.0) <small><small>(2021-04-06)</small></small>
+
+- 🛠 add `contrib.logging` helpers for redirecting to `tqdm.write()` ([#1155] <- [#786])
+- 🎉 support `delay` in `notebook` ([#1142])
+- 🧯 fix `contrib.tmap`, `tzip` not using `tqdm_class` ([#1148])
+- 🔍 add `notebook` tests ([#1143])
+- 🧯 updates & misc minor fixes for documentation
+
+[#1155]: https://github.com/tqdm/tqdm/issues/1155
+[#786]: https://github.com/tqdm/tqdm/issues/786
+[#1142]: https://github.com/tqdm/tqdm/issues/1142
+[#1148]: https://github.com/tqdm/tqdm/issues/1148
+[#1143]: https://github.com/tqdm/tqdm/issues/1143
+
 ## [v4.59.0](https://github.com/tqdm/tqdm/releases/tag/v4.59.0) <small><small>(2021-03-05)</small></small>
 
 - 🎉 add `tqdm.dask.TqdmCallback` ([#1079], [#279] <- [#278])
