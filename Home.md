@@ -1,6 +1,6 @@
 Welcome to the tqdm wiki!
 
-![](https://raw.githubusercontent.com/tqdm/tqdm/master/logo.png)
+![](https://img.tqdm.ml/logo.png)
 
 The wiki is still in its infancy. You may nevertheless find interesting
 additional information by browsing the pages on the right.
@@ -26,7 +26,7 @@ Here, have some impressive background:
     + [#1 trending on GitHub (Dec 2015)](https://github.com/nihey/trending-history/blob/master/histories/Python.md)
     + [#1 rated `tag:progressbar` on GitHub](https://github.com/topics/progressbar)
 - Estimated cost: ![OpenHub](https://www.openhub.net/p/tqdm/widgets/project_thin_badge?format=gif)
-- [![~1M documentation hits](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&style=social&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif)](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&a=plot&r=https://github.com/tqdm/tqdm&l=https://caspersci.uk.to/images/tqdm.png&f=https://raw.githubusercontent.com/tqdm/tqdm/master/images/logo.gif&style=social)
+- [![~1M documentation hits](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&style=social&r=https://github.com/tqdm/tqdm&l=https://img.tqdm.ml/favicon.png&f=https://img.tqdm.ml/logo.gif)](https://caspersci.uk.to/cgi-bin/hits.cgi?q=tqdm&a=plot&r=https://github.com/tqdm/tqdm&l=https://img.tqdm.ml/favicon.png&f=https://img.tqdm.ml/logo.gif&style=social)
 
 ### blogs
 

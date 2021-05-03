@@ -31,7 +31,7 @@ except ImportError:
     from urllib2 import Request, urlopen
 from base64 import b64encode
 from tqdm import tqdm
-__author__ = "Casper da Costa-Luis <tqdm@caspersci.uk.to>"
+__author__ = "Casper da Costa-Luis <tqdm@cdcl.ml>"
 __licence__ = "MPLv2.0"
 __license__ = __licence__
 

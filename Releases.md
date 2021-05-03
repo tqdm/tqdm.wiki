@@ -393,9 +393,9 @@
   + add official `py3.8` support ([#986])
   + fix `snap` builds
 
-![contrib.discord](https://user-images.githubusercontent.com/10780059/82755091-62374c80-9dc9-11ea-88bb-fd8cafe854ff.png)
+![contrib.discord](https://img.tqdm.ml/screenshot-discord.png)
 
-![contrib.telegram](https://github.com/ermakovpetr/tg_tqdm/blob/master/tg_tqdm_how_it_work.gif?raw=true)
+![contrib.telegram](https://img.tqdm.ml/screenshot-telegram.gif)
 
 [#976]: https://github.com/tqdm/tqdm/issues/976
 [#955]: https://github.com/tqdm/tqdm/issues/955
