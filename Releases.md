@@ -1,5 +1,21 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.61.0](https://github.com/tqdm/tqdm/releases/tag/v4.61.0) <small><small>(2021-05-24)</small></small>
+
+- 🎉 `keras` support for `initial_epoch` ([#1150] <- [#1138])
+- 📘 misc documentation updates
+  + update & shorten URLs ([#1163])
+  + fix typos ([#1162])
+- 🧯 fix & update tests ([#1163])
+- 🛠 minor framework updates ([#1163])
+
+[#1150]: https://github.com/tqdm/tqdm/issues/1150
+[#1138]: https://github.com/tqdm/tqdm/issues/1138
+[#1163]: https://github.com/tqdm/tqdm/issues/1163
+[#1162]: https://github.com/tqdm/tqdm/issues/1162
+[#1163]: https://github.com/tqdm/tqdm/issues/1163
+[#1163]: https://github.com/tqdm/tqdm/issues/1163
+
 ## [v4.60.0](https://github.com/tqdm/tqdm/releases/tag/v4.60.0) <small><small>(2021-04-06)</small></small>
 
 - 🛠 add `contrib.logging` helpers for redirecting to `tqdm.write()` ([#1155] <- [#786])
