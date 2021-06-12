@@ -1,5 +1,17 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.61.1](https://github.com/tqdm/tqdm/releases/tag/v4.61.1) <small><small>(2021-06-12)</small></small>
+
+- 🧯 fix `utils._screen_shape_linux()` sometimes raising `ValueError` ([#1174])
+- 🛠 minor build/CI framework updates ([#1175])
+- 📘 minor documentation updates
+  - fix typo ([#1178])
+  - link to [merch](https://tqdm.github.io/merch)! :billed_cap: :shirt:
+
+[#1174]: https://github.com/tqdm/tqdm/issues/1174
+[#1175]: https://github.com/tqdm/tqdm/issues/1175
+[#1178]: https://github.com/tqdm/tqdm/issues/1178
+
 ## [v4.61.0](https://github.com/tqdm/tqdm/releases/tag/v4.61.0) <small><small>(2021-05-24)</small></small>
 
 - 🎉 `keras` support for `initial_epoch` ([#1150] <- [#1138])
