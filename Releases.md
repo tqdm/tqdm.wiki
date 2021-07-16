@@ -1,5 +1,25 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.61.2](https://github.com/tqdm/tqdm/releases/tag/v4.61.2) <small><small>(2021-07-16)</small></small>
+
+- 🔨 install `colorama` on Windows ([#1139], [#454])
+- 🎉 add telegram support for `leave=False` ([#1189])
+- 🎉 support `pandas==1.3.0` ([#1199])
+- 🧯 fix `keras` potential `AttributeError` ([#1184] <- [#1183])
+- 🧯 fix py3.10 `asyncio` tests ([#1176])
+- 🔨 flush `stdout`/`err` before first render ([#1177])
+- 🛠 misc minor build & test framework updates ([#1180])
+
+[#1139]: https://github.com/tqdm/tqdm/issues/1139
+[#454]: https://github.com/tqdm/tqdm/issues/454
+[#1189]: https://github.com/tqdm/tqdm/issues/1189
+[#1199]: https://github.com/tqdm/tqdm/issues/1199
+[#1184]: https://github.com/tqdm/tqdm/issues/1184
+[#1183]: https://github.com/tqdm/tqdm/issues/1183
+[#1176]: https://github.com/tqdm/tqdm/issues/1176
+[#1177]: https://github.com/tqdm/tqdm/issues/1177
+[#1180]: https://github.com/tqdm/tqdm/issues/1180
+
 ## [v4.61.1](https://github.com/tqdm/tqdm/releases/tag/v4.61.1) <small><small>(2021-06-12)</small></small>
 
 - 🧯 fix `utils._screen_shape_linux()` sometimes raising `ValueError` ([#1174])
