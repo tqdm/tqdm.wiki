@@ -1,5 +1,17 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.62.0](https://github.com/tqdm/tqdm/releases/tag/v4.62.0) <small><small>(2021-07-30)</small></small>
+
+- 🔨 `asyncio.gather` API consistency with stdlib ([#1212])
+- 🧯 fix shutdown exception ([#1209] <- [#1198])
+- 🛠 misc build framework updates ([#1209])
+- ⚡ add [GH Sponsors](https://github.com/sponsors/tqdm/dashboard/tiers?frequency=one-time) & [merch](https://tqdm.github.io/merch) links
+
+[#1212]: https://github.com/tqdm/tqdm/issues/1212
+[#1209]: https://github.com/tqdm/tqdm/issues/1209
+[#1198]: https://github.com/tqdm/tqdm/issues/1198
+[#1209]: https://github.com/tqdm/tqdm/issues/1209
+
 ## [v4.61.2](https://github.com/tqdm/tqdm/releases/tag/v4.61.2) <small><small>(2021-07-16)</small></small>
 
 - 🔨 install `colorama` on Windows ([#1139], [#454])
