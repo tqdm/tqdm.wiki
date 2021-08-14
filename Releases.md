@@ -1,5 +1,24 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.62.1](https://github.com/tqdm/tqdm/releases/tag/v4.62.1) <small><small>(2021-08-14)</small></small>
+
+- 🛠 `contrib.logging`: inherit existing handler output stream ([#1191])
+- 🧯 fix `PermissionError` by using `weakref` in `DisableOnWriteError` ([#1207])
+- 🧯 fix `contrib.telegram` creation rate limit handling ([#1223], [#1221] <- [#1220], [#1076])
+- 🧯 tests: fix py27 `keras` dependencies ([#1222])
+- 🧹 misc tidy: use relative imports ([#1222])
+- 📘 minor documentation updates ([#1222])
+
+[#1191]: https://github.com/tqdm/tqdm/issues/1191
+[#1207]: https://github.com/tqdm/tqdm/issues/1207
+[#1223]: https://github.com/tqdm/tqdm/issues/1223
+[#1221]: https://github.com/tqdm/tqdm/issues/1221
+[#1220]: https://github.com/tqdm/tqdm/issues/1220
+[#1076]: https://github.com/tqdm/tqdm/issues/1076
+[#1222]: https://github.com/tqdm/tqdm/issues/1222
+[#1222]: https://github.com/tqdm/tqdm/issues/1222
+[#1222]: https://github.com/tqdm/tqdm/issues/1222
+
 ## [v4.62.0](https://github.com/tqdm/tqdm/releases/tag/v4.62.0) <small><small>(2021-07-30)</small></small>
 
 - 🔨 `asyncio.gather` API consistency with stdlib ([#1212])
