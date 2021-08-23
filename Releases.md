@@ -1,5 +1,14 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.62.2](https://github.com/tqdm/tqdm/releases/tag/v4.62.2) <small><small>(2021-08-23)</small></small>
+
+- 🧯 fix notebook memory leak ([#1216])
+- 🧯 fix `contrib.concurrent` with generators ([#1233] <- [#1231])
+
+[#1216]: https://github.com/tqdm/tqdm/issues/1216
+[#1233]: https://github.com/tqdm/tqdm/issues/1233
+[#1231]: https://github.com/tqdm/tqdm/issues/1231
+
 ## [v4.62.1](https://github.com/tqdm/tqdm/releases/tag/v4.62.1) <small><small>(2021-08-14)</small></small>
 
 - 🛠 `contrib.logging`: inherit existing handler output stream ([#1191])
