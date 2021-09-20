@@ -1,5 +1,25 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.62.3](https://github.com/tqdm/tqdm/releases/tag/v4.62.3) <small><small>(2021-09-20)</small></small>
+
+- 🧯 fix minor typo ([#1246])
+- 🧯 minor example fix ([#1246])
+- ⚒ misc tidying & refactoring
+- 🛠 misc build/dev framework updates
+  + update dependencies
+  + update linters
+  + update docs deployment branches
+- 🛠 misc test/ci updates
+  + test forks
+  + tidy OS & Python version tests
+  + bump primary python version 3.7 => 3.8
+  + beta py3.10 testing
+  + fix py2.7 tests
+  + better timeout handling
+
+[#1246]: https://github.com/tqdm/tqdm/issues/1246
+[#1246]: https://github.com/tqdm/tqdm/issues/1246
+
 ## [v4.62.2](https://github.com/tqdm/tqdm/releases/tag/v4.62.2) <small><small>(2021-08-23)</small></small>
 
 - 🧯 fix notebook memory leak ([#1216])
