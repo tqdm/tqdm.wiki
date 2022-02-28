@@ -1,5 +1,24 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.63.0](https://github.com/tqdm/tqdm/releases/tag/v4.63.0) <small><small>(2022-02-28)</small></small>
+
+- 🎉 add `__reversed__()`
+- 🎉 add efficient `__contains__()`
+- ⚡ improve CLI startup time (replace `pkg_resources` => `importlib`)
+- ⚠️ `tqdm.autonotebook` warning & `std` fallback on missing `ipywidgets` ([#1218] <- [#1082], [#1217])
+- ⚠️ warn on positional CLI arguments
+- 🛠 misc build/test framework updates
+  + enable `py3.10` tests
+  + add `conda` dependencies
+  + update pre-commit hooks
+  + fix `pytest` config (`nbval`, `asyncio`)
+  + fix dependencies & tests
+  + fix site deployment
+
+[#1218]: https://github.com/tqdm/tqdm/issues/1218
+[#1082]: https://github.com/tqdm/tqdm/issues/1082
+[#1217]: https://github.com/tqdm/tqdm/issues/1217
+
 ## [v4.62.3](https://github.com/tqdm/tqdm/releases/tag/v4.62.3) <small><small>(2021-09-20)</small></small>
 
 - 🧯 fix minor typo ([#1246])
