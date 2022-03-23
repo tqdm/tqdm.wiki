@@ -1,5 +1,13 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.63.1](https://github.com/tqdm/tqdm/releases/tag/v4.63.1) <small><small>(2022-03-23)</small></small>
+
+- 🧯 fix stderr/stdout missing `flush()` ([#1248] <- [#1177])
+- ⚡ misc speed improvements/optimisations
+
+[#1248]: https://github.com/tqdm/tqdm/issues/1248
+[#1177]: https://github.com/tqdm/tqdm/issues/1177
+
 ## [v4.63.0](https://github.com/tqdm/tqdm/releases/tag/v4.63.0) <small><small>(2022-02-28)</small></small>
 
 - 🎉 add `__reversed__()`
