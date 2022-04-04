@@ -1,5 +1,11 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.64.0](https://github.com/tqdm/tqdm/releases/tag/v4.64.0) <small><small>(2022-04-04)</small></small>
+
+- 🎉 add `contrib.slack` ([#1313])
+
+[#1313]: https://github.com/tqdm/tqdm/issues/1313
+
 ## [v4.63.2](https://github.com/tqdm/tqdm/releases/tag/v4.63.2) <small><small>(2022-04-04)</small></small>
 
 - 🎉 `rich`: expose `options` kwargs ([#1282])
