@@ -1,5 +1,18 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.63.2](https://github.com/tqdm/tqdm/releases/tag/v4.63.2) <small><small>(2022-04-04)</small></small>
+
+- 🎉 `rich`: expose `options` kwargs ([#1282])
+- 🔨 `autonotebook`: re-enable VSCode ([#1309])
+- 📘 misc docs typos ([#1301], [#1299])
+- 🔨 update dev dependencies ([#1311])
+
+[#1282]: https://github.com/tqdm/tqdm/issues/1282
+[#1309]: https://github.com/tqdm/tqdm/issues/1309
+[#1301]: https://github.com/tqdm/tqdm/issues/1301
+[#1299]: https://github.com/tqdm/tqdm/issues/1299
+[#1311]: https://github.com/tqdm/tqdm/issues/1311
+
 ## [v4.63.1](https://github.com/tqdm/tqdm/releases/tag/v4.63.1) <small><small>(2022-03-23)</small></small>
 
 - 🧯 fix stderr/stdout missing `flush()` ([#1248] <- [#1177])
