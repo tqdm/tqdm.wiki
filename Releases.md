@@ -1,5 +1,16 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.64.1](https://github.com/tqdm/tqdm/releases/tag/v4.64.1) <small><small>(2022-09-03)</small></small>
+
+- 🧯 fix jupyter `ipywidgets>=8` display ([#1366], [#1361] <- [#1310], [#1359], [#1360], [#1364])
+
+[#1366]: https://github.com/tqdm/tqdm/issues/1366
+[#1361]: https://github.com/tqdm/tqdm/issues/1361
+[#1310]: https://github.com/tqdm/tqdm/issues/1310
+[#1359]: https://github.com/tqdm/tqdm/issues/1359
+[#1360]: https://github.com/tqdm/tqdm/issues/1360
+[#1364]: https://github.com/tqdm/tqdm/issues/1364
+
 ## [v4.64.0](https://github.com/tqdm/tqdm/releases/tag/v4.64.0) <small><small>(2022-04-04)</small></small>
 
 - 🎉 add `contrib.slack` ([#1313])
