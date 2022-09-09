@@ -2,7 +2,9 @@
 
 ## [v4.64.1](https://github.com/tqdm/tqdm/releases/tag/v4.64.1) <small><small>(2022-09-03)</small></small>
 
-- 🧯 fix jupyter `ipywidgets>=8` display ([#1366], [#1361] <- [#1310], [#1359], [#1360], [#1364])
+- 🎉 support `ipywidgets>=8`  ([#1366], [#1361] <- [#1310], [#1359], [#1360], [#1364])
+  + fix jupyter lab display
+  + update notebook tests
 
 [#1366]: https://github.com/tqdm/tqdm/issues/1366
 [#1361]: https://github.com/tqdm/tqdm/issues/1361
