@@ -1,5 +1,17 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.65.0](https://github.com/tqdm/tqdm/releases/tag/v4.65.0) <small><small>(2023-03-03)</small></small>
+
+- ⚠️ add Python 3.11 and drop Python 3.6 support ([#1439], [#1419], [#502] <- [#720], [#620])
+- 🧹 misc code & docs tidy
+- 🧯 fix & update CI workflows & tests
+
+[#1439]: https://github.com/tqdm/tqdm/issues/1439
+[#1419]: https://github.com/tqdm/tqdm/issues/1419
+[#502]: https://github.com/tqdm/tqdm/issues/502
+[#720]: https://github.com/tqdm/tqdm/issues/720
+[#620]: https://github.com/tqdm/tqdm/issues/620
+
 ## [v4.64.1](https://github.com/tqdm/tqdm/releases/tag/v4.64.1) <small><small>(2022-09-03)</small></small>
 
 - 🎉 support `ipywidgets>=8`  ([#1366], [#1361] <- [#1310], [#1359], [#1360], [#1364])
