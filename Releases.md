@@ -1,5 +1,20 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.65.1](https://github.com/tqdm/tqdm/releases/tag/v4.65.1) <small><small>(2023-08-08)</small></small>
+
+- 🔨 migrate `setup.{cfg,py}` => `pyproject.toml` ([#1490])
+  + fix `asv` benchmarks
+  + update docs
+- 🧯 fix snap build ([#1490])
+- 🧯 fix & update tests ([#1490])
+  + fix flaky notebook tests
+  + bump `pre-commit`
+  + bump workflow actions
+
+[#1490]: https://github.com/tqdm/tqdm/issues/1490
+[#1490]: https://github.com/tqdm/tqdm/issues/1490
+[#1490]: https://github.com/tqdm/tqdm/issues/1490
+
 ## [v4.65.0](https://github.com/tqdm/tqdm/releases/tag/v4.65.0) <small><small>(2023-03-03)</small></small>
 
 - ⚠️ add Python 3.11 and drop Python 3.6 support ([#1439], [#1419], [#502] <- [#720], [#620])
