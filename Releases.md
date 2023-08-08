@@ -1,5 +1,11 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.65.2](https://github.com/tqdm/tqdm/releases/tag/v4.65.2) <small><small>(2023-08-08)</small></small>
+
+- 📘 exclude `examples` from distributed wheel ([#1492])
+
+[#1492]: https://github.com/tqdm/tqdm/issues/1492
+
 ## [v4.65.1](https://github.com/tqdm/tqdm/releases/tag/v4.65.1) <small><small>(2023-08-08)</small></small>
 
 - 🔨 migrate `setup.{cfg,py}` => `pyproject.toml` ([#1490])
