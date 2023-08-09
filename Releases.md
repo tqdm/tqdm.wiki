@@ -1,5 +1,24 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.66.0](https://github.com/tqdm/tqdm/releases/tag/v4.66.0) <small><small>(2023-08-09)</small></small>
+
+- 🔨 environment variables to override defaults (`TQDM_*`) ([#1491] <- [#950], [#1061] <- [#370], [#612], [#619], [#1318])
+  + e.g. in CI jobs, `export TQDM_MININTERVAL=5` to avoid log spam
+  + add tests & docs for `tqdm.utils.envwrap`
+- 🧯 fix & update CLI completion
+- 🧯 fix & update API docs
+- 🧹 minor code tidy: replace `os.path` => `pathlib.Path`
+- 🧯 fix docs image hosting
+- 🛠 release with CI bot account again (https://github.com/cli/cli/issues/6680)
+
+[#1491]: https://github.com/tqdm/tqdm/issues/1491
+[#950]: https://github.com/tqdm/tqdm/issues/950
+[#1061]: https://github.com/tqdm/tqdm/issues/1061
+[#370]: https://github.com/tqdm/tqdm/issues/370
+[#612]: https://github.com/tqdm/tqdm/issues/612
+[#619]: https://github.com/tqdm/tqdm/issues/619
+[#1318]: https://github.com/tqdm/tqdm/issues/1318
+
 ## [v4.65.2](https://github.com/tqdm/tqdm/releases/tag/v4.65.2) <small><small>(2023-08-08)</small></small>
 
 - 📘 exclude `examples` from distributed wheel ([#1492])
