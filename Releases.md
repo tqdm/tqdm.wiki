@@ -1,8 +1,20 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.66.1](https://github.com/tqdm/tqdm/releases/tag/v4.66.1) <small><small>(2023-08-10)</small></small>
+
+- 🧯 fix `utils.envwrap` types ([#1493] <- [#1491], [#1320] <- [#966], [#1319])
+  + e.g. cloudwatch & kubernetes workaround: `export TQDM_POSITION=-1`
+- ⚠️ drop mentions of unsupported Python versions
+
+[#1493]: https://github.com/tqdm/tqdm/issues/1493
+[#1491]: https://github.com/tqdm/tqdm/issues/1491
+[#1320]: https://github.com/tqdm/tqdm/issues/1320
+[#966]: https://github.com/tqdm/tqdm/issues/966
+[#1319]: https://github.com/tqdm/tqdm/issues/1319
+
 ## [v4.66.0](https://github.com/tqdm/tqdm/releases/tag/v4.66.0) <small><small>(2023-08-09)</small></small>
 
-- 🔨 environment variables to override defaults (`TQDM_*`) ([#1491] <- [#950], [#1061] <- [#370], [#612], [#619], [#1318])
+- 🔨 environment variables to override defaults (`TQDM_*`) ([#1491] <- [#1061], [#950] <- [#614], [#1318], [#619], [#612], [#370])
   + e.g. in CI jobs, `export TQDM_MININTERVAL=5` to avoid log spam
   + add tests & docs for `tqdm.utils.envwrap`
 - 🧯 fix & update CLI completion
@@ -12,12 +24,13 @@
 - 🛠 release with CI bot account again (https://github.com/cli/cli/issues/6680)
 
 [#1491]: https://github.com/tqdm/tqdm/issues/1491
-[#950]: https://github.com/tqdm/tqdm/issues/950
 [#1061]: https://github.com/tqdm/tqdm/issues/1061
-[#370]: https://github.com/tqdm/tqdm/issues/370
-[#612]: https://github.com/tqdm/tqdm/issues/612
-[#619]: https://github.com/tqdm/tqdm/issues/619
+[#950]: https://github.com/tqdm/tqdm/issues/950
+[#614]: https://github.com/tqdm/tqdm/issues/614
 [#1318]: https://github.com/tqdm/tqdm/issues/1318
+[#619]: https://github.com/tqdm/tqdm/issues/619
+[#612]: https://github.com/tqdm/tqdm/issues/612
+[#370]: https://github.com/tqdm/tqdm/issues/370
 
 ## [v4.65.2](https://github.com/tqdm/tqdm/releases/tag/v4.65.2) <small><small>(2023-08-08)</small></small>
 
