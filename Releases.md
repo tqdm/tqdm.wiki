@@ -1,5 +1,28 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.66.2](https://github.com/tqdm/tqdm/releases/tag/v4.66.2) <small><small>(2024-02-10)</small></small>
+
+- 🎉 `pandas`: add `DataFrame.progress_map` ([#1549])
+- 🧯 `notebook`: fix HTML padding ([#1506])
+- 🧯 `keras`: fix resuming training when `verbose>=2` ([#1508])
+- 🧯 fix `format_num` negative fractions missing leading zero ([#1548])
+- 🧯 fix Python 3.12 `DeprecationWarning` on `import` ([#1519])
+- 🧹 linting: use f-strings ([#1549])
+- 🔍 update tests ([#1549])
+  + fix `pandas` warnings
+  + fix `asv` (https://github.com/airspeed-velocity/asv/issues/1323)
+  + fix macos `notebook` docstring indentation
+- 🛠 CI: bump actions ([#1549])
+
+[#1549]: https://github.com/tqdm/tqdm/issues/1549
+[#1506]: https://github.com/tqdm/tqdm/issues/1506
+[#1508]: https://github.com/tqdm/tqdm/issues/1508
+[#1548]: https://github.com/tqdm/tqdm/issues/1548
+[#1519]: https://github.com/tqdm/tqdm/issues/1519
+[#1549]: https://github.com/tqdm/tqdm/issues/1549
+[#1549]: https://github.com/tqdm/tqdm/issues/1549
+[#1549]: https://github.com/tqdm/tqdm/issues/1549
+
 ## [v4.66.1](https://github.com/tqdm/tqdm/releases/tag/v4.66.1) <small><small>(2023-08-10)</small></small>
 
 - 🧯 fix `utils.envwrap` types ([#1493] <- [#1491], [#1320] <- [#966], [#1319])
