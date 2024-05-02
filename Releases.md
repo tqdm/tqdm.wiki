@@ -1,5 +1,9 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.66.3](https://github.com/tqdm/tqdm/releases/tag/v4.66.3) <small><small>(2024-05-02)</small></small>
+
+- 🧯 `cli`: `eval` safety (fixes CVE-2024-34062, GHSA-g7vv-2v7x-gj9p)
+
 ## [v4.66.2](https://github.com/tqdm/tqdm/releases/tag/v4.66.2) <small><small>(2024-02-10)</small></small>
 
 - 🎉 `pandas`: add `DataFrame.progress_map` ([#1549])
