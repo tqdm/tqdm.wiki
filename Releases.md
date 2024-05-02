@@ -1,5 +1,14 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.66.4](https://github.com/tqdm/tqdm/releases/tag/v4.66.4) <small><small>(2024-05-02)</small></small>
+
+- 🧯 `rich`: fix completion ([#1395] <- [#1306])
+- 🧹 minor framework updates & code tidy ([#1578])
+
+[#1395]: https://github.com/tqdm/tqdm/issues/1395
+[#1306]: https://github.com/tqdm/tqdm/issues/1306
+[#1578]: https://github.com/tqdm/tqdm/issues/1578
+
 ## [v4.66.3](https://github.com/tqdm/tqdm/releases/tag/v4.66.3) <small><small>(2024-05-02)</small></small>
 
 - 🧯 `cli`: `eval` safety (fixes CVE-2024-34062, GHSA-g7vv-2v7x-gj9p)
