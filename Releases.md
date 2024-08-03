@@ -2,18 +2,22 @@
 
 ## [v4.66.5](https://github.com/tqdm/tqdm/releases/tag/v4.66.5) <small><small>(2024-08-03)</small></small>
 
-- 🎉 support `ncols` auto-detection on FreeBSD ([#1602] <- https://github.com/casperdcl/git-fame/issues/98)
+- 🎉 support `ncols` auto-detection on FreeBSD ([#1602] <- [casperdcl/git-fame#98])
 - 🧯 fix Python 3.13 CLI ([#1594] <- [#1585])
-- 🧯 fix Python 3.13 tests ([#1595] <- https://github.com/python/cpython/issues/117536#issuecomment-2036883124)
+- 🧯 fix Python 3.13 tests ([#1595] <- [python/cpython#117536#issuecomment-2036883124])
 - 🛠 misc framework updates ([#1602])
   + add official Python 3.12 support
-  + bump deps (https://github.com/NiklasRosenstein/pydoc-markdown/issues/329, https://github.com/tikitu/jsmin/pull/44)
+  + bump deps ([NiklasRosenstein/pydoc-markdown#329], [tikitu/jsmin#44])
 
 [#1602]: https://github.com/tqdm/tqdm/issues/1602
+[casperdcl/git-fame#98]: https://github.com/casperdcl/git-fame/issues/98
 [#1594]: https://github.com/tqdm/tqdm/issues/1594
 [#1585]: https://github.com/tqdm/tqdm/issues/1585
 [#1595]: https://github.com/tqdm/tqdm/issues/1595
+[python/cpython#117536#issuecomment-2036883124]: https://github.com/python/cpython/issues/117536#issuecomment-2036883124
 [#1602]: https://github.com/tqdm/tqdm/issues/1602
+[NiklasRosenstein/pydoc-markdown#329]: https://github.com/NiklasRosenstein/pydoc-markdown/issues/329
+[tikitu/jsmin#44]: https://github.com/tikitu/jsmin/issues/44
 
 ## [v4.66.4](https://github.com/tqdm/tqdm/releases/tag/v4.66.4) <small><small>(2024-05-02)</small></small>
 
@@ -38,7 +42,7 @@
 - 🧹 linting: use f-strings ([#1549])
 - 🔍 update tests ([#1549])
   + fix `pandas` warnings
-  + fix `asv` (https://github.com/airspeed-velocity/asv/issues/1323)
+  + fix `asv` ([airspeed-velocity/asv#1323])
   + fix macos `notebook` docstring indentation
 - 🛠 CI: bump actions ([#1549])
 
@@ -49,6 +53,7 @@
 [#1519]: https://github.com/tqdm/tqdm/issues/1519
 [#1549]: https://github.com/tqdm/tqdm/issues/1549
 [#1549]: https://github.com/tqdm/tqdm/issues/1549
+[airspeed-velocity/asv#1323]: https://github.com/airspeed-velocity/asv/issues/1323
 [#1549]: https://github.com/tqdm/tqdm/issues/1549
 
 ## [v4.66.1](https://github.com/tqdm/tqdm/releases/tag/v4.66.1) <small><small>(2023-08-10)</small></small>
@@ -72,7 +77,7 @@
 - 🧯 fix & update API docs
 - 🧹 minor code tidy: replace `os.path` => `pathlib.Path`
 - 🧯 fix docs image hosting
-- 🛠 release with CI bot account again (https://github.com/cli/cli/issues/6680)
+- 🛠 release with CI bot account again ([cli/cli#6680])
 
 [#1491]: https://github.com/tqdm/tqdm/issues/1491
 [#1061]: https://github.com/tqdm/tqdm/issues/1061
@@ -82,6 +87,7 @@
 [#619]: https://github.com/tqdm/tqdm/issues/619
 [#612]: https://github.com/tqdm/tqdm/issues/612
 [#370]: https://github.com/tqdm/tqdm/issues/370
+[cli/cli#6680]: https://github.com/cli/cli/issues/6680
 
 ## [v4.65.2](https://github.com/tqdm/tqdm/releases/tag/v4.65.2) <small><small>(2023-08-08)</small></small>
 
@@ -856,6 +862,7 @@
 - 📘 update CONTRIBUTING ([#84 (comment)](https://github.com/tqdm/tqdm/issues/84#issuecomment-167516992))
 
 [#859]: https://github.com/tqdm/tqdm/issues/859
+[travis-ci/dpl#914]: https://github.com/travis-ci/dpl/issues/914
 
 ## [v4.40.0](https://github.com/tqdm/tqdm/releases/tag/v4.40.0) <small><small>(2019-12-01)</small></small>
 
@@ -1333,14 +1340,13 @@
 - 🎉 Support pandas 0.23.0 `core.groupby` module layout ([#555] -> [#554])
 - 🎉 Add python_requires to help pip ([#557])
 - 🛠 minor maintenance updates
-  + CI updates: drop travis py33 due to `tox` ([tox-dev/tox#648])
+  + CI updates: drop travis py33 due to `tox` (tox-dev/tox[#648])
   + minor code tidy
 
 [#555]: https://github.com/tqdm/tqdm/issues/555
 [#554]: https://github.com/tqdm/tqdm/issues/554
 [#557]: https://github.com/tqdm/tqdm/issues/557
 [#648]: https://github.com/tqdm/tqdm/issues/648
-[tox-dev/tox#648]: https://github.com/tox-dev/tox/issues/648
 
 ## [v4.23.3](https://github.com/tqdm/tqdm/releases/tag/v4.23.3) <small><small>(2018-05-22)</small></small>
 
@@ -1625,12 +1631,13 @@ Related to:
 
 ## [v4.13.0](https://github.com/tqdm/tqdm/releases/tag/v4.13.0) <small><small>(2017-05-29)</small></small>
 
-- 🎉 support unknown systems https://github.com/warner/magic-wormhole/issues/158, [#76], [#344] -> [#390]
+- 🎉 support unknown systems [warner/magic-wormhole#158], [#76], [#344] -> [#390]
 - 🎉 support nested/multi-bars better [#384], [#285], [#329] -> [#385]
-- 🔨 ease redirection of output (default: `sys.stderr` -> `None`) https://github.com/xonsh/xonsh/issues/2058, [#329], [#275] -> [#293]
+- 🔨 ease redirection of output (default: `sys.stderr` -> `None`) [xonsh/xonsh#2058], [#329], [#275] -> [#293]
     + add [examples/redirect_print.py](https://github.com/tqdm/tqdm/blob/master/examples/redirect_print.py)
 - 📘 minor documentation updates
 
+[warner/magic-wormhole#158]: https://github.com/warner/magic-wormhole/issues/158
 [#76]: https://github.com/tqdm/tqdm/issues/76
 [#344]: https://github.com/tqdm/tqdm/issues/344
 [#390]: https://github.com/tqdm/tqdm/issues/390
@@ -1638,6 +1645,7 @@ Related to:
 [#285]: https://github.com/tqdm/tqdm/issues/285
 [#329]: https://github.com/tqdm/tqdm/issues/329
 [#385]: https://github.com/tqdm/tqdm/issues/385
+[xonsh/xonsh#2058]: https://github.com/xonsh/xonsh/issues/2058
 [#329]: https://github.com/tqdm/tqdm/issues/329
 [#275]: https://github.com/tqdm/tqdm/issues/275
 [#293]: https://github.com/tqdm/tqdm/issues/293
