@@ -44,7 +44,7 @@ cross-platform compatibility.
 Casper da Costa-Luis, 2019
 
 [![`@casperdcl`](https://img.shields.io/badge/GitHub-%40casperdcl-black.svg?style=social&logo=github)](https://github.com/casperdcl)
-[![](https://img.shields.io/badge/dynamic/json.svg?color=ff69b4&label=gifts%20received&prefix=%C2%A3&query=%24..sum&url=https%3A%2F%2Fcaspersci.uk.to%2Fgifts.json)](https://www.cdcl.ml/sponsor/)
+[![](https://img.shields.io/badge/dynamic/json.svg?color=ff69b4&label=gifts%20received&prefix=%C2%A3&query=%24..sum&url=https%3A%2F%2Fcaspersci.uk.to%2Fgifts.json)](https://cdcl.ml/sponsor/)
 
 ----
 

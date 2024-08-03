@@ -1,5 +1,11 @@
 # Download Statistics
 
+## Recent
+
+See <https://pypistats.org/packages/tqdm>.
+
+## Full
+
 Number of downloads vis. <https://packaging.python.org/guides/analyzing-pypi-package-downloads>.
 
 ```sql
