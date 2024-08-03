@@ -36,10 +36,6 @@ __licence__ = "MPLv2.0"
 __license__ = __licence__
 
 log = logging.getLogger(__name__)
-RE_NW = re.compile(r"\W+")
-RE_ISSUES = re.compile(r"(?<!\[)(#)([\d]+)(?![\]\d])", flags=re.M)
-RE_ISSUES_EXT = re.compile(
-    r"(?<!\[)([\w-]+\/[\w-]+)(#)([\d]+)(?![\]\d])", flags=re.M)
 RE_BULLET = re.compile(r"^( +)([-+*] )", flags=re.M)
 EMOJI_CLASSES = [
     (c + " ", re.compile("\\b(" + r + ")\\b", flags=re.I))
@@ -100,18 +96,16 @@ def format_release(data, repo, assets='none'):
     """
     data["body"] = data["body"].strip().replace("\r\n", "\n")
     data["body"] = emojify(data["body"])
-    issues = RE_ISSUES.findall(data["body"])
-    issues += RE_ISSUES_EXT.findall(data["body"])
-    if issues:
-        data["body"] = RE_ISSUES_EXT.sub(r"[\1\2\3]", data["body"])
-        data["body"] = RE_ISSUES.sub(r"[\1\2]", data["body"])
+    # repo issues
+    data["body"] = re.sub(r"(?<!\[)#(\d+)(?![\]\d])", r"[#\1]", data["body"], flags=re.M)
+    # external repo issues
+    data["body"] = re.sub(r"(?<!\[)([\w-]+/[\w-]+)#(\d+)(?![\]\d])", r"[\1#\2]", data["body"], flags=re.M)
+    # full issue URLs
+    data["body"] = re.sub(f"(?<!\]\()https://github.com/([\w-]+/[\w-]+)/(?:issues|pull)/(\d+)(#[\w-]+|)", r"[\1#\2\3]", data["body"], flags=re.M)
+    if issues := re.findall("\[([\w-]+/[\w-]+|)#(\d+)(#[\w-]+|)\]", data["body"]):
         data["body"] += "\n\n" + '\n'.join(
-            ("[{i[0]}{i[1]}]: " +
-             "https://github.com/{repo}/issues/{i[1]}").format(repo=repo, i=i)
-            if len(i) == 2 else
-            ("[{i[0]}{i[1]}{i[2]}]: " +
-             "https://github.com/{i[0]}/issues/{i[2]}").format(i=i)
-            for i in issues)
+            f"[{slug}#{num}{extra}]: https://github.com/{slug or repo}/issues/{num}{extra}"
+            for slug, num, extra in issues)
     assets = assets.lower()
     if assets == "ext":
         log.debug("ext: also doubling list indentation")
@@ -132,14 +126,13 @@ def format_release(data, repo, assets='none'):
 
 
 def run(args):
-    eg_link = args.url or \
-        "https://api.github.com/repos/{REPO}/releases?page="
+    eg_link = args.url or "https://api.github.com/repos/{REPO}/releases?page="
 
     login = args.login or getenv("GITHUB_API_TOKEN")
     log.debug("url:" + eg_link)
 
     eg_link = eg_link.format(REPO=args.repo)
-    repo_w = RE_NW.sub('_', args.repo)
+    repo_w = re.sub(r"\W+", "_", args.repo)
     eg_out = args.output or repo_w + ".md"
     log.info("output:" + eg_out)
 
