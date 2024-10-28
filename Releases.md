@@ -1,5 +1,19 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.66.6](https://github.com/tqdm/tqdm/releases/tag/v4.66.6) <small><small>(2024-10-28)</small></small>
+
+- ⛑ cli: zip-safe `--manpath`, `--comppath` ([#1627])
+- 🛠 misc framework updates ([#1627])
+  + fix `pytest` `DeprecationWarning`
+  + fix `snapcraft` build
+  + fix `nbval` `DeprecationWarning`
+  + update & tidy workflows
+  + bump pre-commit
+  + docs: update URLs
+
+[#1627]: https://github.com/tqdm/tqdm/issues/1627
+[#1627]: https://github.com/tqdm/tqdm/issues/1627
+
 ## [v4.66.5](https://github.com/tqdm/tqdm/releases/tag/v4.66.5) <small><small>(2024-08-03)</small></small>
 
 - 🎉 support `ncols` auto-detection on FreeBSD ([#1602] <- [casperdcl/git-fame#98])
