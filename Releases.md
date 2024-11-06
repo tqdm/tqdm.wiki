@@ -1,5 +1,11 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.67.0](https://github.com/tqdm/tqdm/releases/tag/v4.67.0) <small><small>(2024-11-06)</small></small>
+
+- 🔨 `contrib.discord`: replace `disco-py` with `requests` ([#1536])
+
+[#1536]: https://github.com/tqdm/tqdm/issues/1536
+
 ## [v4.66.6](https://github.com/tqdm/tqdm/releases/tag/v4.66.6) <small><small>(2024-10-28)</small></small>
 
 - ⛑ cli: zip-safe `--manpath`, `--comppath` ([#1627])
