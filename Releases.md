@@ -1,5 +1,17 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.67.1](https://github.com/tqdm/tqdm/releases/tag/v4.67.1) <small><small>(2024-11-27)</small></small>
+
+- 🧯 fix matplotlib GUI ([#1629])
+- 🛠 misc test & framework updates
+  - bump pytest-asyncio ([#1630])
+  - fix codecov rate limit
+  - fix pybuild
+  - sync dependencies
+
+[#1629]: https://github.com/tqdm/tqdm/issues/1629
+[#1630]: https://github.com/tqdm/tqdm/issues/1630
+
 ## [v4.67.0](https://github.com/tqdm/tqdm/releases/tag/v4.67.0) <small><small>(2024-11-06)</small></small>
 
 - 🔨 `contrib.discord`: replace `disco-py` with `requests` ([#1536])
