@@ -1,11 +1,32 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.67.2](https://github.com/tqdm/tqdm/releases/tag/v4.67.2) <small><small>(2026-01-30)</small></small>
+
+- 🎉 support `pandas>=3` ([#1703] <- [#1701], [#1650], [#1700])
+- 🧯 fix `format_interval` for negative numbers ([#1703])
+- 🧹 misc linting
+- 🛠 framework updates ([#1704])
+  + bump CI workflow & `pre-commit` dependencies
+  + add `pyupgrade`
+  + add py3.13 support
+  + fix py3.7 tests
+  + update `setuptools-scm` usage
+  + support auto-dedented docstring when building docs in py3.13
+- 🔍 tests: relax flaky benchmarks
+
+[#1703]: https://github.com/tqdm/tqdm/issues/1703
+[#1701]: https://github.com/tqdm/tqdm/issues/1701
+[#1650]: https://github.com/tqdm/tqdm/issues/1650
+[#1700]: https://github.com/tqdm/tqdm/issues/1700
+[#1703]: https://github.com/tqdm/tqdm/issues/1703
+[#1704]: https://github.com/tqdm/tqdm/issues/1704
+
 ## [v4.67.1](https://github.com/tqdm/tqdm/releases/tag/v4.67.1) <small><small>(2024-11-27)</small></small>
 
-- 🧯 fix matplotlib GUI ([#1629])
+- 🧯 fix `gui` (`matplotlib` syntax) ([#1629])
 - 🛠 misc test & framework updates
-  - bump pytest-asyncio ([#1630])
-  - fix codecov rate limit
+  - bump `pytest-asyncio` ([#1630])
+  - fix `codecov` rate limit
   - fix pybuild
   - sync dependencies
 
