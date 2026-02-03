@@ -1,5 +1,12 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.67.3](https://github.com/tqdm/tqdm/releases/tag/v4.67.3) <small><small>(2026-02-03)</small></small>
+
+- 🧯 fix py3.7 dependencies ([#1706] <- [#1705])
+
+[#1706]: https://github.com/tqdm/tqdm/issues/1706
+[#1705]: https://github.com/tqdm/tqdm/issues/1705
+
 ## [v4.67.2](https://github.com/tqdm/tqdm/releases/tag/v4.67.2) <small><small>(2026-01-30)</small></small>
 
 - 🎉 support `pandas>=3` ([#1703] <- [#1701], [#1650], [#1700])
