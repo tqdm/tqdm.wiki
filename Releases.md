@@ -1,10 +1,25 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.68.1](https://github.com/tqdm/tqdm/releases/tag/v4.68.1) <small><small>(2026-06-05)</small></small>
+
+- 🔨 set name of monitor thread ([#1669], [#1752] <- [#1435])
+- 🧯 fix monitor thread `atexit` deadlock ([#1751] <- [#528], [#627], [#1435], [#1564])
+- 📘 docs: minor copyediting
+
+[#1669]: https://github.com/tqdm/tqdm/issues/1669
+[#1752]: https://github.com/tqdm/tqdm/issues/1752
+[#1435]: https://github.com/tqdm/tqdm/issues/1435
+[#1751]: https://github.com/tqdm/tqdm/issues/1751
+[#528]: https://github.com/tqdm/tqdm/issues/528
+[#627]: https://github.com/tqdm/tqdm/issues/627
+[#1435]: https://github.com/tqdm/tqdm/issues/1435
+[#1564]: https://github.com/tqdm/tqdm/issues/1564
+
 ## [v4.68.0](https://github.com/tqdm/tqdm/releases/tag/v4.68.0) <small><small>(2026-06-05)</small></small>
 
-- 🔨 `util`: simplify terminal size detection ([#1760])
-- 🔨 `contrib` ([#1760])
-  + `itertools`
+- 🔨 `utils`: simplify terminal size detection ([#1760])
+- 🔨 `contrib`
+  + `itertools` ([#1760])
     * add `chain`, `permutations`, `combinations`, `combinations_with_replacement`, `batched`
     * add `product(repeat=1)` keyword argument ([#1428])
   + fix `discord`, `telegram` error handling
