@@ -1,5 +1,25 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.68.0](https://github.com/tqdm/tqdm/releases/tag/v4.68.0) <small><small>(2026-06-05)</small></small>
+
+- 🔨 `util`: simplify terminal size detection ([#1760])
+- 🔨 `contrib` ([#1760])
+  + `itertools`
+    * add `chain`, `permutations`, `combinations`, `combinations_with_replacement`, `batched`
+    * add `product(repeat=1)` keyword argument ([#1428])
+  + fix `discord`, `telegram` error handling
+  + fix `discord`, `slack`, `telegram` format for `total=None`
+- ⚠️ soft-deprecate `tqdm.utils.envwrap` -> [`envwrap`](https://github.com/tqdm/envwrap)
+- 🧯 benchmarks: fix `asv`
+- 🧹 misc linting
+- 🛠 misc framework updates
+  + CI: migrate manual job to `pre-commit.ci`
+  + bump workflow actions & pre-commit hooks
+
+[#1760]: https://github.com/tqdm/tqdm/issues/1760
+[#1760]: https://github.com/tqdm/tqdm/issues/1760
+[#1428]: https://github.com/tqdm/tqdm/issues/1428
+
 ## [v4.67.3](https://github.com/tqdm/tqdm/releases/tag/v4.67.3) <small><small>(2026-02-03)</small></small>
 
 - 🧯 fix py3.7 dependencies ([#1706] <- [#1705])
@@ -18,7 +38,7 @@
   + add py3.13 support
   + fix py3.7 tests
   + update `setuptools-scm` usage
-  + support auto-dedented docstring when building docs in py3.13
+  + support auto-dedented docstrings when building docs in py3.13
 - 🔍 tests: relax flaky benchmarks
 
 [#1703]: https://github.com/tqdm/tqdm/issues/1703
