@@ -1,5 +1,19 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.68.2](https://github.com/tqdm/tqdm/releases/tag/v4.68.2) <small><small>(2026-06-09)</small></small>
+
+- 🧯 revert accidental change to `ascii` default (fixes [#1760])
+  + `UnicodeEncodeError: 'charmap' codec can't encode characters in position 6-7: character maps to <undefined>` can be fixed by installing `tqdm!=4.68.0,!=4.68.1`
+- 📘 misc docs updates
+  + fix links
+  + replace stray `rst` -> `md` syntax
+  + consistent "progress bar" terminology ([#1737])
+- 🧯 tests: fix coverage (fixes [#1760])
+
+[#1760]: https://github.com/tqdm/tqdm/issues/1760
+[#1737]: https://github.com/tqdm/tqdm/issues/1737
+[#1760]: https://github.com/tqdm/tqdm/issues/1760
+
 ## [v4.68.1](https://github.com/tqdm/tqdm/releases/tag/v4.68.1) <small><small>(2026-06-05)</small></small>
 
 - 🔨 set name of monitor thread ([#1669], [#1752] <- [#1435])
