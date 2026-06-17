@@ -1,5 +1,28 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.68.3](https://github.com/tqdm/tqdm/releases/tag/v4.68.3) <small><small>(2026-06-17)</small></small>
+
+- 🔨 `utils`: delay `os.get_terminal_size` ([#1763] <- [#1760])
+- 🎉 `autonotebook`: support QtConsole, Spyder, JupyterLite ([#1763], [#1628], [#1559] <- [#1283], [#1098], [#512])
+- 📘 minor docs updates
+  + fix typo ([#1762])
+  + use `git-fame`
+- 🛠 misc minor framework updates
+  + fix & update CI build
+  + pre-commit: add docs & metadata generation
+  + move `tox.ini` -> `pyproject.toml`, move `tox-gh-actions` -> `tox-gh`
+  + add Python 3.14, drop 3.7 support
+
+[#1763]: https://github.com/tqdm/tqdm/issues/1763
+[#1760]: https://github.com/tqdm/tqdm/issues/1760
+[#1763]: https://github.com/tqdm/tqdm/issues/1763
+[#1628]: https://github.com/tqdm/tqdm/issues/1628
+[#1559]: https://github.com/tqdm/tqdm/issues/1559
+[#1283]: https://github.com/tqdm/tqdm/issues/1283
+[#1098]: https://github.com/tqdm/tqdm/issues/1098
+[#512]: https://github.com/tqdm/tqdm/issues/512
+[#1762]: https://github.com/tqdm/tqdm/issues/1762
+
 ## [v4.68.2](https://github.com/tqdm/tqdm/releases/tag/v4.68.2) <small><small>(2026-06-09)</small></small>
 
 - 🧯 revert accidental change to `ascii` default (fixes [#1760])
