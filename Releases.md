@@ -1,5 +1,15 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.68.4](https://github.com/tqdm/tqdm/releases/tag/v4.68.4) <small><small>(2026-07-07)</small></small>
+
+- 🔨 trim to `ncols` even when `'{bar}' not in bar_format` ([#1717], [#1767] <- [#1658])
+- 🧯 fix `tqdm.write` when `stdout=None` ([#1768])
+
+[#1717]: https://github.com/tqdm/tqdm/issues/1717
+[#1767]: https://github.com/tqdm/tqdm/issues/1767
+[#1658]: https://github.com/tqdm/tqdm/issues/1658
+[#1768]: https://github.com/tqdm/tqdm/issues/1768
+
 ## [v4.68.3](https://github.com/tqdm/tqdm/releases/tag/v4.68.3) <small><small>(2026-06-17)</small></small>
 
 - 🔨 `utils`: delay `os.get_terminal_size` ([#1763] <- [#1760])
