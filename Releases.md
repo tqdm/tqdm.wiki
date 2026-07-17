@@ -1,14 +1,25 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.69.0](https://github.com/tqdm/tqdm/releases/tag/v4.69.0) <small><small>(2026-07-17)</small></small>
+
+- 🎉 add `tqdm.asyncio.gather(..., return_exceptions=False)` ([#1776], [#1671] <- [#1286])
+- 🛠 misc minor framework updates
+  + bump workflow actions & pre-commit hooks
+
+[#1776]: https://github.com/tqdm/tqdm/issues/1776
+[#1671]: https://github.com/tqdm/tqdm/issues/1671
+[#1286]: https://github.com/tqdm/tqdm/issues/1286
+
 ## [v4.68.4](https://github.com/tqdm/tqdm/releases/tag/v4.68.4) <small><small>(2026-07-07)</small></small>
 
 - 🔨 trim to `ncols` even when `'{bar}' not in bar_format` ([#1717], [#1767] <- [#1658])
-- 🧯 fix `tqdm.write` when `stdout=None` ([#1768])
+- 🧯 fix `tqdm.write` when `stdout=None` ([#1768] <- [#1654])
 
 [#1717]: https://github.com/tqdm/tqdm/issues/1717
 [#1767]: https://github.com/tqdm/tqdm/issues/1767
 [#1658]: https://github.com/tqdm/tqdm/issues/1658
 [#1768]: https://github.com/tqdm/tqdm/issues/1768
+[#1654]: https://github.com/tqdm/tqdm/issues/1654
 
 ## [v4.68.3](https://github.com/tqdm/tqdm/releases/tag/v4.68.3) <small><small>(2026-06-17)</small></small>
 
