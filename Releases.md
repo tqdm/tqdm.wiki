@@ -1,5 +1,29 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.69.1](https://github.com/tqdm/tqdm/releases/tag/v4.69.1) <small><small>(2026-07-24)</small></small>
+
+- 🛠 `contrib.logging`: preserve filters ([#1775] <- [#1581])
+- 🧯 `rich`: misc fixes ([#1773])
+  + support generators (without `len`) ([#1391])
+  + fix potential `AttributeError` on exit ([#1674])
+- 🧯 fix `total=float('inf')` ([#1781] <- [#651])
+- 🧯 fix potential `AttributeError` on exit ([#1778] <- [#1668], [#1537], [#261])
+- 🧯 fix minor docs typos ([#1780], [#1746])
+
+[#1775]: https://github.com/tqdm/tqdm/issues/1775
+[#1581]: https://github.com/tqdm/tqdm/issues/1581
+[#1773]: https://github.com/tqdm/tqdm/issues/1773
+[#1391]: https://github.com/tqdm/tqdm/issues/1391
+[#1674]: https://github.com/tqdm/tqdm/issues/1674
+[#1781]: https://github.com/tqdm/tqdm/issues/1781
+[#651]: https://github.com/tqdm/tqdm/issues/651
+[#1778]: https://github.com/tqdm/tqdm/issues/1778
+[#1668]: https://github.com/tqdm/tqdm/issues/1668
+[#1537]: https://github.com/tqdm/tqdm/issues/1537
+[#261]: https://github.com/tqdm/tqdm/issues/261
+[#1780]: https://github.com/tqdm/tqdm/issues/1780
+[#1746]: https://github.com/tqdm/tqdm/issues/1746
+
 ## [v4.69.0](https://github.com/tqdm/tqdm/releases/tag/v4.69.0) <small><small>(2026-07-17)</small></small>
 
 - 🎉 add `tqdm.asyncio.gather(..., return_exceptions=False)` ([#1776], [#1671] <- [#1286])
