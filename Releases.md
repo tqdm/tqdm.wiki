@@ -1,5 +1,37 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.70.0](https://github.com/tqdm/tqdm/releases/tag/v4.70.0) <small><small>(2026-07-27)</small></small>
+
+- 🎉 `contrib.concurrent`: major improvements
+  + support `process_map(mp_context, max_tasks_per_child)`, `thread_map(thread_name_prefix)` ([#1265])
+  + fix total based on shortest length ([#1473])
+  + use default `max_workers` ([#1543] <- [#1530], [#1518])
+  + support `timeout`, `buffersize` ([#1576])
+  + improve ETA ([#1708] <- [#1161])
+  + update `as_completed` ([#1709] <- [#1565])
+  + add `tqdm.concurrent.intepreter_map` ([#1777])
+- 🎉 `asyncio`: support iterables with only __aiter__ ([#1714] <- [#1686])
+- 🎉 support `reset(float("inf"))` ([#1783] <- [#1781], [#651])
+- 🛠 framework: test & reduce wheel size ([#1782])
+
+[#1265]: https://github.com/tqdm/tqdm/issues/1265
+[#1473]: https://github.com/tqdm/tqdm/issues/1473
+[#1543]: https://github.com/tqdm/tqdm/issues/1543
+[#1530]: https://github.com/tqdm/tqdm/issues/1530
+[#1518]: https://github.com/tqdm/tqdm/issues/1518
+[#1576]: https://github.com/tqdm/tqdm/issues/1576
+[#1708]: https://github.com/tqdm/tqdm/issues/1708
+[#1161]: https://github.com/tqdm/tqdm/issues/1161
+[#1709]: https://github.com/tqdm/tqdm/issues/1709
+[#1565]: https://github.com/tqdm/tqdm/issues/1565
+[#1777]: https://github.com/tqdm/tqdm/issues/1777
+[#1714]: https://github.com/tqdm/tqdm/issues/1714
+[#1686]: https://github.com/tqdm/tqdm/issues/1686
+[#1783]: https://github.com/tqdm/tqdm/issues/1783
+[#1781]: https://github.com/tqdm/tqdm/issues/1781
+[#651]: https://github.com/tqdm/tqdm/issues/651
+[#1782]: https://github.com/tqdm/tqdm/issues/1782
+
 ## [v4.69.1](https://github.com/tqdm/tqdm/releases/tag/v4.69.1) <small><small>(2026-07-24)</small></small>
 
 - 🛠 `contrib.logging`: preserve filters ([#1775] <- [#1581])
