@@ -13,20 +13,20 @@ Here, have some impressive background:
 ### stats
 
 - [billions of downloads](./Download-Stats)
-    + (PyPI Downloads: ![tqdm](https://img.shields.io/pypi/dm/tqdm.svg?label=tqdm) versus
-      ![matplotlib](https://img.shields.io/pypi/dm/matplotlib.svg?label=matplotlib))
-- [~3M code inclusions](https://github.com/search?q=tqdm&type=Code)
-    + [~767k dependent repos](https://github.com/tqdm/tqdm/network/dependents)
-    + ![~12k dependant libraries](https://img.shields.io/librariesio/dependent-repos/pypi/tqdm.svg?label=dependent%20libs&logo=koding&logoColor=white)
-    + [~200 tagged topics](https://github.com/topics/tqdm)
-- [![sourcerank 26](https://img.shields.io/librariesio/sourcerank/pypi/tqdm.svg?logo=koding&logoColor=white)](https://libraries.io/pypi/tqdm) so in the
+    + (PyPI monthly downloads: [![tqdm](https://static.pepy.tech/personalized-badge/tqdm?left_text=tqdm)](https://pepy.tech/project/tqdm) versus
+      [![matplotlib](https://static.pepy.tech/personalized-badge/matplotlib?left_text=matplotlib)](https://pepy.tech/project/matplotlib))
+- [millions of code inclusions](https://github.com/search?q=tqdm&type=Code)
+    + [>1M dependent repos](https://github.com/tqdm/tqdm/network/dependents)
+    + ![dependent libraries](https://img.shields.io/librariesio/dependent-repos/pypi/tqdm.svg?label=dependent%20libs&logo=koding&logoColor=white)
+    + [~300 tagged topics](https://github.com/topics/tqdm)
+- [![sourcerank 28](https://img.shields.io/librariesio/sourcerank/pypi/tqdm.svg?logo=koding&logoColor=white)](https://libraries.io/pypi/tqdm) so in the
 [world's top 25](https://libraries.io/search?order=desc&platforms=PyPI&sort=rank)
-- [![~28k stars](https://img.shields.io/github/stars/tqdm/tqdm.svg?logo=github&logoColor=white)](https://github.com/tqdm/tqdm/stargazers)
+- [![~31k stars](https://img.shields.io/github/stars/tqdm/tqdm.svg?logo=github&logoColor=white)](https://github.com/tqdm/tqdm/stargazers)
     + [star history](https://star-history.t9t.io/#tqdm/tqdm)
     + [#1 trending on GitHub (Dec 2015)](https://github.com/nihey/trending-history/blob/master/histories/Python.md)
     + [#1 rated `tag:progressbar` on GitHub](https://github.com/topics/progressbar)
 - Estimated cost: ![OpenHub](https://www.openhub.net/p/tqdm/widgets/project_thin_badge?format=gif)
-- [![~10M documentation hits](https://cgi.cdcl.ml/hits?q=tqdm&style=social&r=https://github.com/tqdm/tqdm&l=https://img.tqdm.ml/favicon.png&f=https://img.tqdm.ml/logo.gif)](https://cgi.cdcl.ml/hits?q=tqdm&a=plot&r=https://github.com/tqdm/tqdm&l=https://img.tqdm.ml/favicon.png&f=https://img.tqdm.ml/logo.gif&style=social)
+- [![documentation hits](https://cgi.cdcl.ml/hits?q=tqdm&style=social&r=https://github.com/tqdm/tqdm&l=https://img.tqdm.ml/favicon.png&f=https://img.tqdm.ml/logo.gif)](https://cgi.cdcl.ml/hits?q=tqdm&a=plot&r=https://github.com/tqdm/tqdm&l=https://img.tqdm.ml/favicon.png&f=https://img.tqdm.ml/logo.gif&style=social)
 
 ### blogs
 
