@@ -1,16 +1,28 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.70.1](https://github.com/tqdm/tqdm/releases/tag/v4.70.1) <small><small>(2026-09-11)</small></small>
+
+- 🧯 `contrib.concurrent`: fix no-len iterables ([#1830] <- [#1828])
+- 🔍 tests: major overhaul ([#1819])
+- 🔨 update AI policy in PR template
+- 🧹 misc lint & tidy
+- 🛠 CI: bump workflow actions & pre-commit hooks
+
+[#1830]: https://github.com/tqdm/tqdm/issues/1830
+[#1828]: https://github.com/tqdm/tqdm/issues/1828
+[#1819]: https://github.com/tqdm/tqdm/issues/1819
+
 ## [v4.70.0](https://github.com/tqdm/tqdm/releases/tag/v4.70.0) <small><small>(2026-07-27)</small></small>
 
 - 🎉 `contrib.concurrent`: major improvements
   + support `process_map(mp_context, max_tasks_per_child)`, `thread_map(thread_name_prefix)` ([#1265])
-  + fix total based on shortest length ([#1473])
+  + fix `total` based on shortest iterable length ([#1473])
   + use default `max_workers` ([#1543] <- [#1530], [#1518])
   + support `timeout`, `buffersize` ([#1576])
   + improve ETA ([#1708] <- [#1161])
   + update `as_completed` ([#1709] <- [#1565])
   + add `tqdm.concurrent.intepreter_map` ([#1777])
-- 🎉 `asyncio`: support iterables with only __aiter__ ([#1714] <- [#1686])
+- 🎉 `asyncio`: support iterables with only `__aiter__` ([#1714] <- [#1686])
 - 🎉 support `reset(float("inf"))` ([#1783] <- [#1781], [#651])
 - 🛠 framework: test & reduce wheel size ([#1782])
 
