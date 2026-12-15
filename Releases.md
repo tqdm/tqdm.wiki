@@ -1,5 +1,38 @@
 # [tqdm/tqdm](https://github.com/tqdm/tqdm) Releases
 
+## [v4.70.2](https://github.com/tqdm/tqdm/releases/tag/v4.70.2) <small><small>(2026-12-15)</small></small>
+
+- 🧯 misc `envwrap` fixes
+  + positional overrides in  ([#1982] <- [#1980])
+  + test required parameters ([#1946])
+  + support for `TQDM_DISABLE=None` & misc fixes ([#1976])
+- 🛠 `contrib.logging` skip non-console handlers ([#1984], [#1807], [#1691] <- [#1501])
+- ⚠️ drop redundant `kwargs` copies ([#1976])
+- 🛠 misc docs & framework updates
+  + OSSF improvements & scorecard weekly cron
+  + explicit `contents` CI permissions
+  + `dist/*whl.intoto.jsonl` release attestation
+  + update security contact
+  + update badges
+  + rename `.meta` sources
+  + support Python 3.10-3.15 ([#1976])
+  + reduce test flakiness & patch `asv` ([#1976] <- [#1808])
+  + bump `tox`, `prospector`, `pre-commit` hooks
+  + fix `docker push`
+
+[#1982]: https://github.com/tqdm/tqdm/issues/1982
+[#1980]: https://github.com/tqdm/tqdm/issues/1980
+[#1946]: https://github.com/tqdm/tqdm/issues/1946
+[#1976]: https://github.com/tqdm/tqdm/issues/1976
+[#1984]: https://github.com/tqdm/tqdm/issues/1984
+[#1807]: https://github.com/tqdm/tqdm/issues/1807
+[#1691]: https://github.com/tqdm/tqdm/issues/1691
+[#1501]: https://github.com/tqdm/tqdm/issues/1501
+[#1976]: https://github.com/tqdm/tqdm/issues/1976
+[#1976]: https://github.com/tqdm/tqdm/issues/1976
+[#1976]: https://github.com/tqdm/tqdm/issues/1976
+[#1808]: https://github.com/tqdm/tqdm/issues/1808
+
 ## [v4.70.1](https://github.com/tqdm/tqdm/releases/tag/v4.70.1) <small><small>(2026-09-11)</small></small>
 
 - 🧯 `contrib.concurrent`: fix no-len iterables ([#1830] <- [#1828])
